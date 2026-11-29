@@ -29777,3 +29777,123 @@
 | pexels |  | MART  PRODUCTION | Pexels License | https://www.pexels.com/video/woman-working-in-call-center-7706748/ |
 | pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/woman-putting-on-a-headset-7592066/ |
 | pexels |  | Suarez Media | Pexels License | https://www.pexels.com/video/banana-processing-plant-workers-sorting-produce-40951869/ |
+| pexels |  | SHVETS production | Pexels License | https://www.pexels.com/video/elderly-woman-reading-book-7545722/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-person-reading-a-book-9709644/ |
+| pexels |  | MART  PRODUCTION | Pexels License | https://www.pexels.com/video/close-up-video-of-a-letter-7345199/ |
+| pexels |  | Thirdman | Pexels License | https://www.pexels.com/video/fashion-designer-discussing-about-work-8484897/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/people-talking-in-an-office-6248585/ |
+| pexels |  | Ketut Subiyanto | Pexels License | https://www.pexels.com/video/man-discussing-work-at-a-meeting-4629792/ |
+| pexels |  | Ron Lach | Pexels License | https://www.pexels.com/video/a-person-getting-a-textbook-from-the-table-8035627/ |
+| pexels |  | KoolShooters | Pexels License | https://www.pexels.com/video/close-up-video-of-a-typewriter-6980926/ |
+| pexels |  | Nothing Ahead | Pexels License | https://www.pexels.com/video/inspirational-video-typing-don-t-quit-33414466/ |
+| pexels |  | Ron Lach | Pexels License | https://www.pexels.com/video/a-woman-inside-a-fitting-room-8322295/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/a-female-fashion-designer-showing-shirt-to-a-woman-6459992/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/a-woman-choosing-a-dress-8217081/ |
+| pixabay | woman  red  hair  hairstyle  close  pains  face  pain  depre | 8682001 | Pixabay Content License | https://pixabay.com/videos/id-38170/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/a-man-using-braille-6964677/ |
+| pexels |  | Anh Nguyen | Pexels License | https://www.pexels.com/video/opening-a-mysterious-journal-in-low-light-32156317/ |
+| pixabay | silhouette  race  running woman  cycle  physical exercise  s | Cris_Loc | Pixabay Content License | https://pixabay.com/videos/id-149861/ |
+| pexels |  | SHVETS production | Pexels License | https://www.pexels.com/video/close-up-footage-of-a-woman-inserting-the-score-in-the-board-7548109/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/looking-among-files-6549976/ |
+| pixabay | playing guitar  music  guitar  instrument  musician  strings | fabriciosena2020 | Pixabay Content License | https://pixabay.com/videos/id-32615/ |
+| pexels |  | Tuti Isnawati | Pexels License | https://www.pexels.com/video/bride-getting-makeup-done-by-artist-in-studio-39885037/ |
+| pexels |  | Ahmed ؜ | Pexels License | https://www.pexels.com/video/reflection-of-high-speed-train-on-bridge-mirror-39627805/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/a-woman-reading-braille-6964486/ |
+| pexels |  | alleksana | Pexels License | https://www.pexels.com/video/a-hand-removing-gold-glitters-on-white-surface-7227557/ |
+| pexels |  | Cup of  Couple | Pexels License | https://www.pexels.com/video/person-using-colored-pencils-8014398/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/delivery-man-driving-a-motorcycle-7362583/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/woman-delivering-boxes-to-a-man-8926532/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/man-inside-a-van-looking-at-camera-7362615/ |
+| pexels |  | Monstera Production | Pexels License | https://www.pexels.com/video/man-and-woman-having-a-discussion-6980558/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/man-talking-on-the-phone-while-using-his-laptop-7821373/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/woman-sitting-and-holding-a-clipboard-while-writing-7490373/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/paper-stick-on-used-as-page-markers-in-a-book-3832198/ |
+| pexels |  | Matthias Groeneveld | Pexels License | https://www.pexels.com/video/piles-and-layers-of-book-for-reading-placed-in-a-book-shelves-3009667/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-person-browsing-through-a-magazine-3205625/ |
+| pexels |  | Altaf Shah | Pexels License | https://www.pexels.com/video/aerial-view-of-urban-parking-lot-at-night-35968688/ |
+| pexels |  | Wolfgang Weiser | Pexels License | https://www.pexels.com/video/modern-train-station-at-twilight-in-hamburg-40850300/ |
+| pexels |  | Altaf Shah | Pexels License | https://www.pexels.com/video/stunning-aerial-view-of-sunset-over-quiet-town-34209410/ |
+| pexels |  | Gustavo Fring | Pexels License | https://www.pexels.com/video/boy-reading-books-7101137/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/close-up-shot-of-a-woman-reading-a-book-6550138/ |
+| pexels |  | fauxels | Pexels License | https://www.pexels.com/video/group-of-people-clapping-their-hands-in-a-meeting-3255107/ |
+| pexels |  | Julia M Cameron | Pexels License | https://www.pexels.com/video/people-packing-goods-6893993/ |
+| pexels |  | Henri Mathieu-Saint-Laurent | Pexels License | https://www.pexels.com/video/colleagues-talking-about-a-document-8244405/ |
+| pixabay | sound  concert  technical  team  electronics  recording  mix | ToniDomingo | Pixabay Content License | https://pixabay.com/videos/id-27511/ |
+| pexels |  | Gustavo Fring | Pexels License | https://www.pexels.com/video/a-video-of-a-person-wearing-her-snowboard-boots-6637273/ |
+| pexels |  | Taryn Elliott | Pexels License | https://www.pexels.com/video/a-person-removing-shoes-and-socks-8677762/ |
+| pexels |  | Ümit Tektaş | Pexels License | https://www.pexels.com/video/dynamic-foundation-construction-work-41276996/ |
+| pexels |  | Đậu Photograph | Pexels License | https://www.pexels.com/video/aerial-view-of-forest-clearing-with-gathered-people-35005342/ |
+| pexels |  | Jaxon Matthew Willis | Pexels License | https://www.pexels.com/video/racecars-on-racetracks-18447369/ |
+| pexels |  | FREE VIDEO HAPPY | Pexels License | https://www.pexels.com/video/games-at-seoul-plaza-in-south-korea-11984488/ |
+| pexels |  | Parker Filme | Pexels License | https://www.pexels.com/video/wide-view-of-modern-factory-production-line-30715848/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/roller-chain-of-a-machine-9373206/ |
+| pexels |  | Amar  Preciado | Pexels License | https://www.pexels.com/video/tomatoes-on-a-moving-conveyor-belt-8675103/ |
+| pexels |  | Julia M Cameron | Pexels License | https://www.pexels.com/video/man-holding-box-of-clothes-6893155/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/man-starting-an-online-business-7287511/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/couple-as-business-partners-7287766/ |
+| pexels |  | Gustavo Fring | Pexels License | https://www.pexels.com/video/close-up-video-of-spinning-truck-wheel-6685034/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/close-up-of-car-engine-with-belt-9737950/ |
+| pexels |  | Usman AbdulrasheedGambo | Pexels License | https://www.pexels.com/video/close-up-of-industrial-machinery-in-action-32243771/ |
+| pexels |  | Erik Mclean | Pexels License | https://www.pexels.com/video/close-up-of-sander-polishing-a-wooden-surface-41120479/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-person-cutting-glass-7219283/ |
+| pexels |  | Ammad Rasool | Pexels License | https://www.pexels.com/video/wood-sheet-cutter-20523638/ |
+| pexels |  | Mahidul Islam Nakib | Pexels License | https://www.pexels.com/video/textile-factory-workers-operating-machines-41201850/ |
+| pexels |  | Cameron Gawn | Pexels License | https://www.pexels.com/video/a-man-sitting-on-a-couch-reading-a-book-16940172/ |
+| pexels |  | Santiago Balbuena | Pexels License | https://www.pexels.com/video/urban-street-view-with-parked-motorbike-38612345/ |
+| pexels |  | ArtHouse Studio | Pexels License | https://www.pexels.com/video/pressing-a-lever-with-his-shoes-7686507/ |
+| pexels |  | Usman AbdulrasheedGambo | Pexels License | https://www.pexels.com/video/textile-factory-worker-examining-machinery-32243782/ |
+| pexels |  | H.Espinosa Films | Pexels License | https://www.pexels.com/video/rusty-antiques-4327233/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/man-doing-arms-workout-in-a-gym-6390398/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/drone-footage-of-a-dilapitated-building-4252057/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/an-elderly-man-repairing-the-gold-thing-on-the-table-with-the-help-of-the-book-beside-him-8322151/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/rows-of-porcelain-bowls-7221522/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/architect-working-while-listening-to-music-6615305/ |
+| pexels |  | Elgiba Movie | Pexels License | https://www.pexels.com/video/grinding-metal-with-cutting-disc-sparks-in-action-30579358/ |
+| pexels |  | Deeana Arts 🇵🇷 | Pexels License | https://www.pexels.com/video/video-of-person-holding-a-palette-of-paint-4808090/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/a-person-holding-a-paintbrush-8037250/ |
+| pexels |  | Zlatin Georgiev | Pexels License | https://www.pexels.com/video/a-man-sitting-while-using-his-smartphone-6967148/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/a-couple-looking-at-each-other-while-wearing-a-rainbow-flag-10503743/ |
+| pexels |  | In Old News LLC | Pexels License | https://www.pexels.com/video/float-at-the-nyc-pride-parade-26837704/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-person-is-using-a-screwdriver-to-open-a-laptop-4708364/ |
+| pexels |  | Salih Sezgen | Pexels License | https://www.pexels.com/video/sewing-fabric-with-industrial-sewing-machine-40752102/ |
+| pexels |  | Aleksander Dumała | Pexels License | https://www.pexels.com/video/obrobka-modelu-gipsowego-przez-technika-ortodontycznego-20075998/ |
+| pexels |  | Usman AbdulrasheedGambo | Pexels License | https://www.pexels.com/video/modern-semiconductor-manufacturing-facility-32386530/ |
+| pexels |  | Vincuk Konan | Pexels License | https://www.pexels.com/video/female-handholding-anemometer-to-measure-wind-speed-10639707/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/a-smiling-cute-girl-looking-at-the-camera-8083509/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/young-girl-getting-dirty-while-eating-6299136/ |
+| pixabay | library  books  shelves  literature  parquet  reading  devel | klimkin | Pixabay Content License | https://pixabay.com/videos/id-1310/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/man-on-wheelchair-working-out-at-the-gym-7699862/ |
+| pexels |  | Matilda Wormwood | Pexels License | https://www.pexels.com/video/person-in-protective-suit-spraying-sanitizer-4145825/ |
+| pexels |  | Sururi Ballıdağ Director | Pexels License | https://www.pexels.com/video/industrial-worker-grinding-metal-pipe-31016922/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/aerial-view-of-college-football-field-with-marching-band-39316840/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/people-working-together-7655492/ |
+| pexels |  | Diva Plavalaguna | Pexels License | https://www.pexels.com/video/two-men-on-a-workplace-6193790/ |
+| pexels |  | fauxels | Pexels License | https://www.pexels.com/video/a-man-and-a-woman-in-discussio-while-working-3246356/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/a-female-employee-taking-notes-7655503/ |
+| pexels |  | Kuiyibo Campos | Pexels License | https://www.pexels.com/video/applying-adhesive-for-hardwood-floor-installation-40774383/ |
+| pexels |  | Juanjo Menta | Pexels License | https://www.pexels.com/video/man-walking-in-forest-trail-in-misty-woods-39876471/ |
+| pexels |  | Carbell Sarfo | Pexels License | https://www.pexels.com/video/nighttime-cement-spreading-on-construction-site-41308706/ |
+| pexels |  | Carbell Sarfo | Pexels License | https://www.pexels.com/video/dusty-industrial-workers-in-action-at-night-41308707/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/waitress-taking-orders-6327646/ |
+| pexels |  | Hugo Butery | Pexels License | https://www.pexels.com/video/person-using-a-laptop-7272375/ |
+| pexels |  | khanhhoangminh | Pexels License | https://www.pexels.com/video/a-person-taking-notes-and-using-a-laptop-15198034/ |
+| pexels |  | Efrem  Efre | Pexels License | https://www.pexels.com/video/aerial-view-of-frozen-lake-with-cracked-ice-36279024/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/vegetation-in-a-semi-desert-landscape-7895671/ |
+| pexels |  | Kenneth F | Pexels License | https://www.pexels.com/video/an-aerial-view-of-a-sand-dune-and-water-17306354/ |
+| pexels |  | Sunil Kingsley | Pexels License | https://www.pexels.com/video/scenic-aerial-view-of-mountain-switchback-road-41176193/ |
+| pexels |  | GIANG VU | Pexels License | https://www.pexels.com/video/live-band-performing-at-night-cafe-33014934/ |
+| pexels |  | Jari Lobo | Pexels License | https://www.pexels.com/video/a-close-up-of-a-broken-egg-shell-18818313/ |
+| pixabay | castle  trees  garden  palace  architecture  drone | fokus_media | Pixabay Content License | https://pixabay.com/videos/id-205194/ |
+| pixabay | dresden  palais  large garden  big garden  saxony  germany   | glorydays2012pro | Pixabay Content License | https://pixabay.com/videos/id-7992/ |
+| pexels |  | ArtHouse Studio | Pexels License | https://www.pexels.com/video/droplets-of-water-over-a-puddle-5155185/ |
+| pexels |  | StefWithAnF | Pexels License | https://www.pexels.com/video/vibrant-abstract-liquid-patterns-in-motion-29371973/ |
+| pexels |  | 정규송 Nui MALAMA | Pexels License | https://www.pexels.com/video/a-leaf-is-sitting-in-the-water-with-water-droplets-27895936/ |
+| pexels |  | RAJU THAPA | Pexels License | https://www.pexels.com/video/outdoor-vegetable-market-with-buyers-and-sellers-35878664/ |
+| pexels |  | Jelly Marketing | Pexels License | https://www.pexels.com/video/multigenerational-family-gardening-together-38875108/ |
+| pexels |  | Mario Spencer | Pexels License | https://www.pexels.com/video/preparing-homemade-tamales-in-outdoor-kitchen-38135032/ |
+| pexels |  | Pressmaster | Pexels License | https://www.pexels.com/video/cooking-a-squash-stick-dish-in-an-iron-pot-3195942/ |
+| pexels |  | fatiha maarouf | Pexels License | https://www.pexels.com/video/pouring-and-stirring-cream-in-decorative-teacup-33481749/ |
+| pexels |  | Eudes cs | Pexels License | https://www.pexels.com/video/close-up-of-cooking-stirring-in-silver-pot-39336858/ |
+| pexels |  | Marcel R. | Pexels License | https://www.pexels.com/video/stunning-sunset-over-scenic-mountain-range-41322884/ |
+| pexels |  | JIUN-JE LIN | Pexels License | https://www.pexels.com/video/stunning-ocean-sunrise-with-golden-reflection-33859173/ |
+| pexels |  | Altaf Shah | Pexels License | https://www.pexels.com/video/aerial-industrial-site-at-sunrise-31319195/ |
