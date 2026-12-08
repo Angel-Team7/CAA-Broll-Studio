@@ -32057,3 +32057,123 @@
 | pexels |  | SHOX ART | Pexels License | https://www.pexels.com/video/close-up-of-a-programmer-coding-at-a-desk-41386852/ |
 | pixabay | woman  rope  sport  closeup | ghasoub | Pixabay Content License | https://pixabay.com/videos/id-109413/ |
 | pixabay | hearts  umbrella  love  valentines  rain  cute  pouring  val | LifeSigner | Pixabay Content License | https://pixabay.com/videos/id-130394/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/women-in-corporate-attire-talking-7490392/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/woman-holding-the-hands-of-blind-man-while-using-braille-book-6964560/ |
+| pexels |  | Nova lv | Pexels License | https://www.pexels.com/video/industrial-film-production-process-in-action-30183302/ |
+| pixabay | cooking  cook  knife  chopping  tomato  onion  vegetable  fo | fabriciosena2020 | Pixabay Content License | https://pixabay.com/videos/id-33253/ |
+| pixabay | tomato  chopping  chef-knife  cutting-board  diced-tomato  c | fabriciosena2020 | Pixabay Content License | https://pixabay.com/videos/id-33254/ |
+| pixabay | sleep  nightmare  dream  sleep paralysis  bed  sleeping pers | cbolorinos | Pixabay Content License | https://pixabay.com/videos/id-39521/ |
+| pixabay | guitar  music  show  instrument  strings  sound  guitar play | fabriciosena2020 | Pixabay Content License | https://pixabay.com/videos/id-41188/ |
+| pexels |  | Joshua Malic | Pexels License | https://www.pexels.com/video/scanning-the-pages-of-the-bible-6866759/ |
+| pixabay | web webinar  application job  business ethnicity  businesswo | tomalauphi | Pixabay Content License | https://pixabay.com/videos/id-35070/ |
+| pixabay | couple  young  phones  lack of support  support  sad  disapp | DtheDelinquent | Pixabay Content License | https://pixabay.com/videos/id-50022/ |
+| pixabay | headphones  computer  person  typing  home  window  screen   | Hideaki_AnimeTH | Pixabay Content License | https://pixabay.com/videos/id-342901/ |
+| pexels |  | Leeloo The First | Pexels License | https://www.pexels.com/video/a-person-looking-at-pictures-cut-outs-7598766/ |
+| pexels |  | Thirdman | Pexels License | https://www.pexels.com/video/woman-reading-book-8011352/ |
+| pexels |  | kaboompics | Pexels License | https://www.pexels.com/video/woman-reading-a-book-7308313/ |
+| pixabay | talk  communication  conversation  chat  speech  talking  di | DEZYNE_3D | Pixabay Content License | https://pixabay.com/videos/id-296514/ |
+| pixabay | talk  communication  conversation  chat  speech  talking  di | DEZYNE_3D | Pixabay Content License | https://pixabay.com/videos/id-296672/ |
+| pixabay | people  urban  talk  talking  speaking  speaker  speech  man | sadekhusein | Pixabay Content License | https://pixabay.com/videos/id-269212/ |
+| pixabay | computer monitor  social-media  social-network  internet  co | HazarMan | Pixabay Content License | https://pixabay.com/videos/id-9721/ |
+| pixabay | DNA  double-helix  molecule  genetics  gene  biology  scienc | motionstock | Pixabay Content License | https://pixabay.com/videos/id-32667/ |
+| pixabay | park  walkway  tree  pedestrian  walking  boulevard  city  u | Coverr-Free-Footage | Pixabay Content License | https://pixabay.com/videos/id-142/ |
+| pixabay | Paris  Luxembourg Garden  Luxembourg Palace  France  city pa | caelan | Pixabay Content License | https://pixabay.com/videos/id-34665/ |
+| pexels |  | KoolShooters | Pexels License | https://www.pexels.com/video/a-woman-doing-a-leg-exercise-8520392/ |
+| pixabay | hand  chalk  blackboard  writing  marketing  customer  analy | RaniRamli | Pixabay Content License | https://pixabay.com/videos/id-22134/ |
+| pixabay | marketing  chalkboard  chalk  hand  writing  advertising  co | RaniRamli | Pixabay Content License | https://pixabay.com/videos/id-22135/ |
+| pexels |  | Hans Abdallah | Pexels License | https://www.pexels.com/video/casual-portrait-of-man-with-guitar-indoors-35552864/ |
+| pexels |  | Artem Podrez | Pexels License | https://www.pexels.com/video/man-and-woman-working-together-in-the-office-8519327/ |
+| pixabay | code  programming  source code  computer screen  terminal  c | Ceos_Stock | Pixabay Content License | https://pixabay.com/videos/id-27920/ |
+| pixabay | computer  source code  programming  software  terminal  warn | Ceos_Stock | Pixabay Content License | https://pixabay.com/videos/id-27876/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-man-in-a-business-meeting-about-to-write-on-his-his-appointment-book-3202048/ |
+| pexels |  | Yaroslav Shuraev | Pexels License | https://www.pexels.com/video/a-woman-with-makeup-and-red-lips-7042042/ |
+| pexels |  | Develop Ment | Pexels License | https://www.pexels.com/video/woman-close-up-5891756/ |
+| pexels |  | MART  PRODUCTION | Pexels License | https://www.pexels.com/video/a-close-up-of-student-writing-on-graphing-paper-8472395/ |
+| pexels |  | Anastasia  Shuraeva | Pexels License | https://www.pexels.com/video/colleagues-working-on-a-marketing-plan-on-the-floor-7279591/ |
+| pexels |  | Polina ⠀ | Pexels License | https://www.pexels.com/video/study-items-on-sofa-5546824/ |
+| pexels |  | ROMAN ODINTSOV | Pexels License | https://www.pexels.com/video/close-up-of-a-happy-woman-leaning-on-furniture-8347433/ |
+| pixabay | man  silhouette  window  curtain  bathrobe  standing  lookin | CycleZyklusCiclo | Pixabay Content License | https://pixabay.com/videos/id-39292/ |
+| pexels |  | Monstera Production | Pexels License | https://www.pexels.com/video/person-putting-notebook-on-a-flat-surface-5874528/ |
+| pixabay | roof coating  metal roof  roof  roof maintenance  roof resto | roofimages | Pixabay Content License | https://pixabay.com/videos/id-12437/ |
+| pixabay | office  office worker  computer  computer monitor  laptop  d | Coverr-Free-Footage | Pixabay Content License | https://pixabay.com/videos/id-6395/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/woman-going-inside-an-ambulance-6520251/ |
+| pexels |  | ROMAN ODINTSOV | Pexels License | https://www.pexels.com/video/woman-holding-yoga-mat-6151513/ |
+| pexels |  | vickie photography | Pexels License | https://www.pexels.com/video/person-wearing-a-wristwatch-5345975/ |
+| pexels |  | Yaroslav Shuraev | Pexels License | https://www.pexels.com/video/man-writing-in-paper-7668572/ |
+| pexels |  | Ivan S | Pexels License | https://www.pexels.com/video/woman-taking-notes-while-looking-at-her-laptop-8503448/ |
+| pixabay | person  silhouette  seated  cup  drink  prayer  Jesus  Chris | JESUS-CHRIST-IS-LORD | Pixabay Content License | https://pixabay.com/videos/id-31399/ |
+| pixabay | couple  walking  hand-in-hand  romance  alley  cobblestone   | sferrario1968 | Pixabay Content License | https://pixabay.com/videos/id-3974/ |
+| pixabay | book  paperback  reading  page-turning  page  hand  literatu | klimkin | Pixabay Content License | https://pixabay.com/videos/id-4878/ |
+| pexels |  | Ammad Rasool | Pexels License | https://www.pexels.com/video/a-man-with-a-beard-looking-at-a-laptop-20231494/ |
+| pexels |  | kaboompics | Pexels License | https://www.pexels.com/video/a-person-counting-money-using-a-calculator-4393592/ |
+| pixabay | landfill  drone  aerial view  waste  garbage  dump site  tru | thenickmurphy | Pixabay Content License | https://pixabay.com/videos/id-36472/ |
+| pexels |  | kaboompics | Pexels License | https://www.pexels.com/video/couple-seated-while-reading-6328434/ |
+| pexels |  | Oscar Rojas | Pexels License | https://www.pexels.com/video/close-up-of-an-identification-card-rotating-through-a-finger-tip-3147272/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/doing-sign-language-10373877/ |
+| pexels |  | Media Hopper Studio | Pexels License | https://www.pexels.com/video/collaborative-team-meeting-in-office-setting-38493703/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/people-working-together-7655490/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/a-man-and-woman-having-conversation-at-the-podium-8731440/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/close-up-of-pages-of-a-book-5283818/ |
+| pexels |  | Carlos Arribas | Pexels License | https://www.pexels.com/video/person-stirring-drink-946148/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-woman-covering-a-young-girl-a-blanket-5801276/ |
+| pixabay | newspaper  reading  reader  page-turning  print-media  news  | Maria_Briones | Pixabay Content License | https://pixabay.com/videos/id-2241/ |
+| pexels |  | KoolShooters | Pexels License | https://www.pexels.com/video/man-smoking-while-reads-letter-with-magnifying-glass-6980266/ |
+| pexels |  | KoolShooters | Pexels License | https://www.pexels.com/video/man-reading-letter-with-magnifying-glass-6979933/ |
+| pixabay | airport  terminal  corridor  gate  departure  passenger  tra | Expatsiam | Pixabay Content License | https://pixabay.com/videos/id-30875/ |
+| pexels |  | ArtHouse Studio | Pexels License | https://www.pexels.com/video/colleagues-working-together-8449335/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/people-brainstorming-during-the-conference-7647790/ |
+| pexels |  | MART  PRODUCTION | Pexels License | https://www.pexels.com/video/man-studying-at-school-8539665/ |
+| pixabay | handwashing  hand hygiene  soap  soap dispenser  sink  fauce | jLasWilson | Pixabay Content License | https://pixabay.com/videos/id-34730/ |
+| pixabay | analog clock  gear  cogwheel  clockwork  mechanism  time  ti | PIRO4D | Pixabay Content License | https://pixabay.com/videos/id-7417/ |
+| pixabay | school  drawing  hand  marker  illustration  animation  educ | RaniRamli | Pixabay Content License | https://pixabay.com/videos/id-22176/ |
+| pixabay | woman  portrait  blonde  bob haircut  green eye  turtleneck  | yeracastelan | Pixabay Content License | https://pixabay.com/videos/id-41130/ |
+| pixabay | motocross  jump  stunt  dirt bike  race  extreme  motorcycle | Coverr-Free-Footage | Pixabay Content License | https://pixabay.com/videos/id-10797/ |
+| pixabay | alarm clock  analog clock  clock  time  hour hand  minute ha | ha11ok | Pixabay Content License | https://pixabay.com/videos/id-21223/ |
+| pixabay | handwashing  hand  soap  lather  foam  water  faucet  sink   | josecr1920 | Pixabay Content License | https://pixabay.com/videos/id-34211/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/close-up-video-of-paper-on-a-table-7947398/ |
+| pexels |  | Stefan Vibes | Pexels License | https://www.pexels.com/video/opening-wooden-drawers-with-secret-message-40567547/ |
+| pexels |  | Richa  Sharma | Pexels License | https://www.pexels.com/video/recipe-book-4218154/ |
+| pixabay | denim  jeans  trousers  spray painting  spray gun  textile   | julianmolina | Pixabay Content License | https://pixabay.com/videos/id-20457/ |
+| pixabay | clock  analog clock  clock face  clock hand  roman numeral   | PIRO4D | Pixabay Content License | https://pixabay.com/videos/id-7548/ |
+| pixabay | book  page  page-turning  hand  reading  cookbook  illustrat | krzys16 | Pixabay Content License | https://pixabay.com/videos/id-8852/ |
+| pixabay | man  businessman  whiteboard  writing  drawing  planning  bu | Coverr-Free-Footage | Pixabay Content License | https://pixabay.com/videos/id-2303/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/conference-7647818/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/person-taking-notes-8370533/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/couple-using-laptop-7821139/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/person-looking-at-files-inside-a-cardboard-box-8371852/ |
+| pexels |  | Kit Senn | Pexels License | https://www.pexels.com/video/open-book-pages-turning-in-warm-lighting-39494117/ |
+| pexels |  | GR  Stocks | Pexels License | https://www.pexels.com/video/close-up-view-of-a-page-of-the-quran-13643583/ |
+| pixabay | crowd  people  music  drums  party  happy  life  daylight | Matthias_Groeneveld | Pixabay Content License | https://pixabay.com/videos/id-142035/ |
+| pixabay | cyclists  coast  zandvoort  nederlands  holland  dutch  peop | Matthias_Groeneveld | Pixabay Content License | https://pixabay.com/videos/id-217063/ |
+| pixabay | big city  tokyo station  high rise building  building  night | Kanenori | Pixabay Content License | https://pixabay.com/videos/id-246618/ |
+| pixabay | woman  reading  book  bed  bedroom  lying  relaxation  leisu | amuns99 | Pixabay Content License | https://pixabay.com/videos/id-34474/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/people-clapping-their-hands-7647783/ |
+| pexels |  | fauxels | Pexels License | https://www.pexels.com/video/people-in-a-gathering-clapping-their-hands-in-appreciation-3255224/ |
+| pexels |  | Alex Moliski | Pexels License | https://www.pexels.com/video/adventurer-trekking-through-mountainous-forest-creek-36690865/ |
+| pexels |  | Oğuzhan Kara | Pexels License | https://www.pexels.com/video/silhouetted-walk-at-industrial-sunset-39609957/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/aerial-view-of-road-marking-construction-34596561/ |
+| pexels |  | Capture Point | Pexels License | https://www.pexels.com/video/aerial-view-of-traditional-wedding-ceremony-40474047/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/a-couple-hanging-a-picture-frame-7554454/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/ice-hockey-players-cheering-6848070/ |
+| pixabay | potter  pottery  ceramic  clay  bowl  pottery-wheel  trimmin | Josh_Malic | Pixabay Content License | https://pixabay.com/videos/id-45456/ |
+| pixabay | coffee  espresso  barista  portafilter  tamper  tamping  gro | ThorstenF | Pixabay Content License | https://pixabay.com/videos/id-15484/ |
+| pixabay | tomato  cherry tomato  chopping  knife  cutting board  food  | lUQZ707 | Pixabay Content License | https://pixabay.com/videos/id-26731/ |
+| pexels |  | Marcus Aurelius | Pexels License | https://www.pexels.com/video/woman-laptop-computer-device-4107061/ |
+| pexels |  | MELQUIZEDEQUE ALMEIDA | Pexels License | https://www.pexels.com/video/intimate-moment-of-bible-study-and-reflection-32554213/ |
+| pixabay | drum  percussion  drumstick  drummer  hand  playing  rhythm  | Alessandro89 | Pixabay Content License | https://pixabay.com/videos/id-8173/ |
+| pexels |  | Taryn Elliott | Pexels License | https://www.pexels.com/video/a-woman-going-outside-a-house-3769967/ |
+| pixabay | fire  ember  glow  flame  charcoal  log  wood  burning  heat | KlausHausmann | Pixabay Content License | https://pixabay.com/videos/id-8625/ |
+| pexels |  | Marc Espejo | Pexels License | https://www.pexels.com/video/aerial-view-of-shipyard-with-old-rusty-ship-41228870/ |
+| pexels |  | Kaji Rimon | Pexels License | https://www.pexels.com/video/street-vendor-organizing-colorful-plastic-products-41354968/ |
+| pixabay | axe  firewood  wood  wood-splitting  chopping  birch  log  s | klimkin | Pixabay Content License | https://pixabay.com/videos/id-11001/ |
+| pixabay | coworkers  business  team  meeting  office  colleagues  peop | MuhammadAhmad10 | Pixabay Content License | https://pixabay.com/videos/id-377585/ |
+| pixabay | muslim  women  hijab  laptop  teamwork  office  business  st | AhmedAlMaslamani | Pixabay Content License | https://pixabay.com/videos/id-319171/ |
+| pexels |  | ArtHouse Studio | Pexels License | https://www.pexels.com/video/an-artist-painting-on-canvass-7686843/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/a-person-holding-a-paint-tube-8037251/ |
+| pexels |  | kaboompics | Pexels License | https://www.pexels.com/video/painting-tools-and-a-painting-7311343/ |
+| pexels |  | El Jundi | Pexels License | https://www.pexels.com/video/man-reading-in-cozy-home-library-35766192/ |
+| pexels |  | MART  PRODUCTION | Pexels License | https://www.pexels.com/video/a-man-using-a-laptop-while-sitting-on-a-bench-8120680/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/woman-using-laptop-8052718/ |
+| pexels |  | Nitin  Yadav | Pexels License | https://www.pexels.com/video/serene-sunset-at-the-beach-41131973/ |
+| pexels |  | Luis Quintero | Pexels License | https://www.pexels.com/video/a-worker-sharpening-a-knife-5735105/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/transferring-newly-roasted-coffee-beans-to-the-cooling-machine-4821685/ |
