@@ -32177,3 +32177,123 @@
 | pexels |  | Nitin  Yadav | Pexels License | https://www.pexels.com/video/serene-sunset-at-the-beach-41131973/ |
 | pexels |  | Luis Quintero | Pexels License | https://www.pexels.com/video/a-worker-sharpening-a-knife-5735105/ |
 | pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/transferring-newly-roasted-coffee-beans-to-the-cooling-machine-4821685/ |
+| pexels |  | Ivan S | Pexels License | https://www.pexels.com/video/a-woman-in-a-kimono-reading-a-magazine-on-the-floor-8503144/ |
+| pexels |  | kaboompics | Pexels License | https://www.pexels.com/video/woman-flipping-the-pages-of-the-notebook-4393231/ |
+| pixabay | Bible  book  reading  page-turning  hand  scripture  Christi | LionPhoto7 | Pixabay Content License | https://pixabay.com/videos/id-23879/ |
+| pexels |  | Everett Bumstead | Pexels License | https://www.pexels.com/video/industrial-printing-press-operating-in-slow-motion-29906414/ |
+| pixabay | walking  pedestrian  foot  shoe  street  sidewalk  cobblesto | SAHN_VIT | Pixabay Content License | https://pixabay.com/videos/id-21782/ |
+| pexels |  | Aamir Somewhere | Pexels License | https://www.pexels.com/video/solitary-walk-on-mountain-road-30046986/ |
+| pexels |  | SHVETS production | Pexels License | https://www.pexels.com/video/a-person-making-paper-boat-8928506/ |
+| pexels |  | ROMAN ODINTSOV | Pexels License | https://www.pexels.com/video/a-person-arranging-the-playing-cards-6813701/ |
+| pixabay | wonton  dumpling  wrapper  dough  filling  minced-meat  hand | XiaosKitchen | Pixabay Content License | https://pixabay.com/videos/id-11613/ |
+| pixabay | tree  forest  fog  mist  woodland  bare tree  branch  trunk  | Joe_hackney | Pixabay Content License | https://pixabay.com/videos/id-73290/ |
+| pixabay | Italy  Italian Riviera  Coastal village  Narrow street  Ston | caelan | Pixabay Content License | https://pixabay.com/videos/id-31363/ |
+| pixabay | autumn  village  trees  landscape | dlabiebrzy | Pixabay Content License | https://pixabay.com/videos/id-53281/ |
+| pixabay | euro banknote  five hundred euro  two hundred euro  five hun | Alexas_Fotos | Pixabay Content License | https://pixabay.com/videos/id-3816/ |
+| pixabay | woman  door  gate  light  heaven  experience  spiritual  spi | ChristianBodhi | Pixabay Content License | https://pixabay.com/videos/id-89530/ |
+| pixabay | lemon water  mint  lemon  pitcher  pouring  water  glass  dr | Coverr-Free-Footage | Pixabay Content License | https://pixabay.com/videos/id-2290/ |
+| pixabay | woman  florist  bouquet  flower  floral-arrangement  flowerp | kasunrangashan | Pixabay Content License | https://pixabay.com/videos/id-71555/ |
+| pixabay | airplane  passenger-aircraft  jet  aviation  airport  taxiin | Expatsiam | Pixabay Content License | https://pixabay.com/videos/id-29804/ |
+| pixabay | supermarket  grocery store  checkout  cashier  shopper  shop | RafterJr72 | Pixabay Content License | https://pixabay.com/videos/id-21117/ |
+| pixabay | coffee  coffee cup  black coffee  pouring  glass carafe  car | kelvinreislavras | Pixabay Content License | https://pixabay.com/videos/id-31673/ |
+| pexels |  | Arnold Betel | Pexels License | https://www.pexels.com/video/man-relaxing-on-park-bench-in-autumn-setting-41271611/ |
+| pixabay | fishing reel  spinning reel  fishing line  fishing  angling  | chayka1270 | Pixabay Content License | https://pixabay.com/videos/id-10008/ |
+| pixabay | sausage  meat  food  cooking  knife  fork  slicing  cutting- | RamonCliff | Pixabay Content License | https://pixabay.com/videos/id-41550/ |
+| pixabay | marketing  hand  marker  writing  animation  whiteboard-anim | RaniRamli | Pixabay Content License | https://pixabay.com/videos/id-22273/ |
+| pixabay | whiteboard animation  hand drawing  marketing  digital marke | RaniRamli | Pixabay Content License | https://pixabay.com/videos/id-22136/ |
+| pexels |  | Nawfalgram | Pexels License | https://www.pexels.com/video/cultural-portrait-of-child-in-traditional-attire-41375206/ |
+| pixabay | file  folder  document  cabinet  archive  spreadsheet  paper | MuhammadAhmad10 | Pixabay Content License | https://pixabay.com/videos/id-349087/ |
+| pixabay | train  passenger train  railway  railway track  rail transpo | VariousPhotography | Pixabay Content License | https://pixabay.com/videos/id-2213/ |
+| pexels |  | Sourabh Narwade | Pexels License | https://www.pexels.com/video/a-man-walking-down-a-path-in-the-fog-27305477/ |
+| pexels |  | Jay's Photography | Pexels License | https://www.pexels.com/video/winter-morning-walk-on-frosty-path-with-dogs-41526172/ |
+| pexels |  | ROMAN ODINTSOV | Pexels License | https://www.pexels.com/video/a-woman-s-face-8231628/ |
+| pixabay | writing  woman  hand  pen  notebook  journal  handwriting  n | thenickmurphy | Pixabay Content License | https://pixabay.com/videos/id-34258/ |
+| pixabay | farmer  rice field  rice  Vietnam  Mekong Delta  harvest  ag | MingMedia | Pixabay Content License | https://pixabay.com/videos/id-42085/ |
+| pexels |  | manas patra | Pexels License | https://www.pexels.com/video/an-aerial-view-of-a-field-with-rows-of-crops-18959024/ |
+| pixabay | shovel  spade  digging  soil  grass  lawn  shoe  foot  garde | Yoniteck | Pixabay Content License | https://pixabay.com/videos/id-6580/ |
+| pixabay | flower  to water  watering can  irrigation  wet  water  gard | NickyPe | Pixabay Content License | https://pixabay.com/videos/id-82188/ |
+| pixabay | coffee  coffee mug  office  desk | KIMDAEJEUNG | Pixabay Content License | https://pixabay.com/videos/id-133319/ |
+| pixabay | woman  model  portrait  posing  adjusting hair  brunette  me | 8682001 | Pixabay Content License | https://pixabay.com/videos/id-46948/ |
+| pixabay | woman  reading  book  bed  bedroom  lying down  relaxation   | amuns99 | Pixabay Content License | https://pixabay.com/videos/id-34473/ |
+| pixabay | child  silhouette  argument  disagreement  conflict  gesture | patw64 | Pixabay Content License | https://pixabay.com/videos/id-77923/ |
+| pexels |  | Jill Burrow | Pexels License | https://www.pexels.com/video/pink-liquid-dropping-on-the-water-7681593/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/strawberries-plunging-into-water-2583475/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/a-sparkle-of-liquid-2539564/ |
+| pixabay | coffee  pouring  coffee cup  white cup  ceramic  hot drink   | vkhima | Pixabay Content License | https://pixabay.com/videos/id-24882/ |
+| pixabay | smoothie  blender  pouring  glass  drink  mixing  blending   | fabriciosena2020 | Pixabay Content License | https://pixabay.com/videos/id-33250/ |
+| pixabay | coffee  moka pot  pouring  steam  mug  cup  ceramic  bear-fa | Alanchevereau | Pixabay Content License | https://pixabay.com/videos/id-22451/ |
+| pixabay | drink  refreshment  glass  tumbler  hand  holding  wooden-ta | sensorycznyTata | Pixabay Content License | https://pixabay.com/videos/id-57082/ |
+| pexels |  | Gustavo Fring | Pexels License | https://www.pexels.com/video/a-man-eating-fresh-produce-5104196/ |
+| pixabay | tea  stir  spoon  glass cup  saucer  hand  window  cityscape | xshmake12 | Pixabay Content License | https://pixabay.com/videos/id-50959/ |
+| pexels |  | KATRIN  BOLOVTSOVA | Pexels License | https://www.pexels.com/video/person-putting-cinnamon-powder-on-pancake-5615176/ |
+| pexels |  | Dan Cristian Pădureț | Pexels License | https://www.pexels.com/video/a-footage-of-an-ice-cream-slowly-melting-9808562/ |
+| pixabay | airport  baggage-claim  luggage-carousel  conveyor-belt  ter | GreenCardShow | Pixabay Content License | https://pixabay.com/videos/id-11119/ |
+| pixabay | train  railway  platform  Israel  Jerusalem  passenger-train | M_N_A | Pixabay Content License | https://pixabay.com/videos/id-32031/ |
+| pixabay | Germany  railway station  welcome  railway  train  passenger | Train_Video | Pixabay Content License | https://pixabay.com/videos/id-7502/ |
+| pexels |  | Marcel R. | Pexels License | https://www.pexels.com/video/scenic-aerial-view-of-french-atlantic-coastline-41323045/ |
+| pexels |  | DRONE ESTEPONA | Pexels License | https://www.pexels.com/video/two-people-walking-on-the-beach-at-sunrise-15867059/ |
+| pexels |  | Riki Risnandar | Pexels License | https://www.pexels.com/video/people-enjoying-the-beach-4002721/ |
+| pexels |  | Engin Akyurt | Pexels License | https://www.pexels.com/video/sparkling-drink-on-a-glass-10021873/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-feather-floating-on-a-glass-of-water-8145910/ |
+| pexels |  | TP Motion | Pexels License | https://www.pexels.com/video/filling-up-a-glass-with-water-8554345/ |
+| pexels |  | Martina Tomšič | Pexels License | https://www.pexels.com/video/woman-in-white-sweater-eating-biscuits-5043260/ |
+| pixabay | woman  chocolate-hazelnut-spread  hazelnut  chocolate  spoon | Engin_Akyurt | Pixabay Content License | https://pixabay.com/videos/id-61705/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/video-clip-of-indoor-plants-by-a-glass-window-5214749/ |
+| pixabay | Vienna  Austria  cafe  arcade  arch  vaulted-ceiling  histor | Neugiernase | Pixabay Content License | https://pixabay.com/videos/id-13392/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/a-person-putting-a-sticker-on-a-paper-bag-7308055/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/an-elderly-woman-opens-an-envelope-with-a-pair-of-socks-inside-6848729/ |
+| pexels |  | Ivan S | Pexels License | https://www.pexels.com/video/man-holding-a-gray-hoodie-7567992/ |
+| pexels |  | Nino Souza | Pexels License | https://www.pexels.com/video/person-cleaning-a-glass-9182382/ |
+| pexels |  | Ivan S | Pexels License | https://www.pexels.com/video/ingredients-on-the-wall-shelves-5515223/ |
+| pexels |  | Aida Shukuhi | Pexels License | https://www.pexels.com/video/copper-hookah-collection-in-smoky-lounge-31999445/ |
+| pixabay | wine  red wine  decanter  pouring  wine glass  glassware  be | OrcaTec | Pixabay Content License | https://pixabay.com/videos/id-13018/ |
+| pixabay | patient  hospital  stretcher  electrocardiogram  ECG  heartb | conolan | Pixabay Content License | https://pixabay.com/videos/id-22139/ |
+| pixabay | blood pressure  blood-pressure-monitor  cuff  measurement  p | Hassas_Arts | Pixabay Content License | https://pixabay.com/videos/id-49815/ |
+| pexels |  | Polina ⠀ | Pexels License | https://www.pexels.com/video/study-items-on-marble-table-5546842/ |
+| pexels |  | Jep Gambardella | Pexels License | https://www.pexels.com/video/close-up-video-of-pens-notebook-and-a-headset-7661473/ |
+| pexels |  | Kindel Media | Pexels License | https://www.pexels.com/video/stack-of-notebooks-on-the-desk-7054941/ |
+| pixabay | hospital  medical  clinic  health  doctor  patient  care  me | blackmarketmusic | Pixabay Content License | https://pixabay.com/videos/id-143988/ |
+| pixabay | hospital  medical  clinic  health  doctor  patient  care  me | blackmarketmusic | Pixabay Content License | https://pixabay.com/videos/id-144040/ |
+| pexels |  | Taryn Elliott | Pexels License | https://www.pexels.com/video/tied-rope-on-the-harbor-4812971/ |
+| pexels |  | Lay-Z Owl | Pexels License | https://www.pexels.com/video/properly-equipped-halyard-on-yacht-5389983/ |
+| pexels |  | Ricky Esquivel | Pexels License | https://www.pexels.com/video/christmas-lights-wrapped-around-an-abaca-rope-3752456/ |
+| pixabay | marketing  target market  marketing mix  business strategy   | RaniRamli | Pixabay Content License | https://pixabay.com/videos/id-22138/ |
+| pexels |  | Nova lv | Pexels License | https://www.pexels.com/video/close-up-of-textured-fabric-surface-30104817/ |
+| pexels |  | PNW Production | Pexels License | https://www.pexels.com/video/a-footage-of-a-white-dress-on-a-hanger-8997505/ |
+| pexels |  | Nova lv | Pexels License | https://www.pexels.com/video/close-up-textured-white-fabric-surface-30104843/ |
+| pixabay | exercise  fitness  group  woman  workout  stretching  exerci | AlexKopeykin | Pixabay Content License | https://pixabay.com/videos/id-44098/ |
+| pixabay | fitness  workout  gym  sport  equipment  healthy  lifestyle  | blackmarketmusic | Pixabay Content License | https://pixabay.com/videos/id-148203/ |
+| pixabay | gym  fitness  sport  workout  exercise  lifestyle  equipment | blackmarketmusic | Pixabay Content License | https://pixabay.com/videos/id-135162/ |
+| pexels |  | Aamir Somewhere | Pexels License | https://www.pexels.com/video/close-up-of-liquid-pouring-into-glass-34743483/ |
+| pexels |  | Srattha Nualsate | Pexels License | https://www.pexels.com/video/cold-snow-city-water-13005119/ |
+| pexels |  | Lindy Tang | Pexels License | https://www.pexels.com/video/a-person-holding-up-a-glass-of-water-16379893/ |
+| pexels |  | Ron Lach | Pexels License | https://www.pexels.com/video/a-person-holding-a-laundry-basket-and-picking-up-a-cleaning-product-10566665/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/close-up-video-of-a-clothes-and-laundry-basket-8756889/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/a-man-checking-the-grocery-bag-7362576/ |
+| pixabay | cross  christianity  faith  religion  worship  spiritual  sa | tommyvideo | Pixabay Content License | https://pixabay.com/videos/id-54979/ |
+| pixabay | church  interior  nave  altar  pew  aisle  baroque  architec | caelan | Pixabay Content License | https://pixabay.com/videos/id-42472/ |
+| pixabay | light  glow  blur  glowing  bright  lights  light-emitting d | tommyvideo | Pixabay Content License | https://pixabay.com/videos/id-121556/ |
+| pixabay | cafe  restaurant  interior  patron  man  woman  customer  ta | caelan | Pixabay Content License | https://pixabay.com/videos/id-34203/ |
+| pixabay | shopping-mall  escalator  shopper  atrium  interior  multile | Werni | Pixabay Content License | https://pixabay.com/videos/id-12876/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/human-fingers-rolling-coffee-beans-by-piece-2849948/ |
+| pexels |  | Eugene Lee | Pexels License | https://www.pexels.com/video/tranquil-ocean-waves-on-a-pebble-beach-35630988/ |
+| pexels |  | Engin Akyurt | Pexels License | https://www.pexels.com/video/dramatic-cloudy-horizon-over-pebbled-shore-34841408/ |
+| pixabay | money  cash  US dollar  banknote  currency  counting  hand   | Hassas_Arts | Pixabay Content License | https://pixabay.com/videos/id-59139/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-man-closing-the-curtain-6944084/ |
+| pexels |  | Ron Lach | Pexels License | https://www.pexels.com/video/a-woman-talking-on-the-telephone-10302758/ |
+| pixabay | curtain  light  stage  platform | UUzukiii | Pixabay Content License | https://pixabay.com/videos/id-188666/ |
+| pixabay | Barcelona  Spain  street  alley  old town  architecture  bui | caelan | Pixabay Content License | https://pixabay.com/videos/id-48686/ |
+| pixabay | fairground  amusement-park  carnival  crowd  visitor  ride   | tmeier1964 | Pixabay Content License | https://pixabay.com/videos/id-2402/ |
+| pixabay | daisy  yellow flower  flower  petal  hand  plucking  petal p | Coverr-Free-Footage | Pixabay Content License | https://pixabay.com/videos/id-3191/ |
+| pixabay | blanket flower  gaillardia  flower  wildflower  bloom  petal | KIMDAEJEUNG | Pixabay Content License | https://pixabay.com/videos/id-77306/ |
+| pixabay | daisy  flower  flowerbed  wind  breeze  swaying  plant  gree | Life-Of-Vids | Pixabay Content License | https://pixabay.com/videos/id-10879/ |
+| pixabay | meadow  clover  wildflower  grass  flower  bloom  breeze  na | KlausHausmann | Pixabay Content License | https://pixabay.com/videos/id-3559/ |
+| pixabay | vintage-car  speedster  roadster  sports-car  classic-car  s | wowfactorfilms | Pixabay Content License | https://pixabay.com/videos/id-28544/ |
+| pixabay | Earth  planet  space  outer space  astronomy  globe  rotatio | fernandozhiminaicela | Pixabay Content License | https://pixabay.com/videos/id-19119/ |
+| pixabay | Earth  Moon  space  planet  orbit  horizon  atmosphere  city | Photoman61 | Pixabay Content License | https://pixabay.com/videos/id-25663/ |
+| pixabay | planet Earth  outer space  night  city light  star  starfiel | 11514282 | Pixabay Content License | https://pixabay.com/videos/id-77823/ |
+| pixabay | forest  tree  autumn  aerial  canopy  foliage  woodland  dec | mariancroitoru | Pixabay Content License | https://pixabay.com/videos/id-53355/ |
+| pexels |  | Engin Akyurt | Pexels License | https://www.pexels.com/video/green-grass-swaying-in-the-wind-16415529/ |
+| pexels |  | Vung Nguyen | Pexels License | https://www.pexels.com/video/foxtail-grass-flower-isolated-on-blurred-background-27563948/ |
+| pexels |  | Tom Shutkin | Pexels License | https://www.pexels.com/video/scenic-cliffside-walk-overlooking-ocean-view-41439446/ |
+| pixabay | rain  raindrop  window  condensation  houseplant  pothos  pl | wonderlandwoo | Pixabay Content License | https://pixabay.com/videos/id-42420/ |
