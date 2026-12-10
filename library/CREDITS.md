@@ -32417,3 +32417,123 @@
 | pexels |  | Linus Hänni | Pexels License | https://www.pexels.com/video/serene-forest-path-in-vibrant-greenery-37786751/ |
 | pexels |  | Ambient_Nature_ Atmosphere | Pexels License | https://www.pexels.com/video/forest-with-fallen-leaves-during-the-autumn-5825746/ |
 | pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/young-woman-leaning-on-wooden-fence-5562223/ |
+| pexels |  | bada khalid | Pexels License | https://www.pexels.com/video/city-street-scene-with-traffic-light-and-pedestrians-40726778/ |
+| pexels |  | Sergei Skrynnik | Pexels License | https://www.pexels.com/video/back-view-of-a-man-walking-in-the-street-on-a-foggy-winter-night-11792115/ |
+| pexels |  | Ketut Subiyanto | Pexels License | https://www.pexels.com/video/a-man-and-a-woman-talking-5034318/ |
+| pexels |  | zeynep sipahi | Pexels License | https://www.pexels.com/video/outdoor-group-exercise-in-misty-field-41359376/ |
+| pexels |  | Sergei Starostin | Pexels License | https://www.pexels.com/video/aerial-view-of-snowy-outdoor-gathering-event-40303000/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/boy-and-a-girl-playing-in-a-gaming-machine-5780793/ |
+| pixabay | a anime girl  gamer girl  anime girl playing games  anime  a | Silenceboyv_3 | Pixabay Content License | https://pixabay.com/videos/id-319244/ |
+| pixabay | neurons  nerves  biology  network  thinking  axon  nerve  in | olenchic | Pixabay Content License | https://pixabay.com/videos/id-285357/ |
+| pixabay | brain  mind  thinking  technology  data  digital  communicat | Placidplace | Pixabay Content License | https://pixabay.com/videos/id-148749/ |
+| pexels |  | Ivan S | Pexels License | https://www.pexels.com/video/woman-looking-at-the-box-8961040/ |
+| pexels |  | Vlada Karpovich | Pexels License | https://www.pexels.com/video/man-putting-a-roll-of-leather-on-the-table-4456110/ |
+| pixabay | hand sanitizer  disinfectant  hygiene  hand  sanitizing  pum | Dx21 | Pixabay Content License | https://pixabay.com/videos/id-131714/ |
+| pixabay | fire  flame  burning  wood  log  firewood  ember  heat  blaz | FreeCreativeStuff | Pixabay Content License | https://pixabay.com/videos/id-51143/ |
+| pixabay | potter  pottery  pottery wheel  clay  hand  shaping  ceramic | Josh_Malic | Pixabay Content License | https://pixabay.com/videos/id-45455/ |
+| pixabay | DJ  techno  electronic music  nightclub  crowd  dance  party | Vimeo-Free-Videos | Pixabay Content License | https://pixabay.com/videos/id-1258/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-woman-sitting-at-a-desk-with-a-laptop-5076638/ |
+| pexels |  | Max Vakhtbovych | Pexels License | https://www.pexels.com/video/a-child-scrolling-on-the-tablet-7394180/ |
+| pexels |  | Townsend Walton | Pexels License | https://www.pexels.com/video/close-up-of-a-hummingbird-resting-on-a-wire-39452409/ |
+| pexels |  | H.Espinosa Films | Pexels License | https://www.pexels.com/video/stuff-in-a-scrapyard-4327248/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/metal-being-shaped-by-a-press-6046363/ |
+| pixabay | Hannover  Welfenschloss  university  campus  historic-buildi | wollschu | Pixabay Content License | https://pixabay.com/videos/id-90933/ |
+| pixabay | woman  painting  artist  painter  canvas  easel  art  studio | Solarselle77 | Pixabay Content License | https://pixabay.com/videos/id-324820/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/man-painting-on-a-canvas-5223097/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/a-person-painting-using-a-paintbrush-8037388/ |
+| pixabay | terror  aliens  observing  in a farm  in the countryside  at | ImagesInMotion | Pixabay Content License | https://pixabay.com/videos/id-126831/ |
+| pexels |  | Viktoria Stasik | Pexels License | https://www.pexels.com/video/pink-coat-woman-in-the-park-18657814/ |
+| pexels |  | JULLIAN PRODUCTION | Pexels License | https://www.pexels.com/video/intense-home-gym-workout-in-rustic-setting-38052326/ |
+| pexels |  | Usman AbdulrasheedGambo | Pexels License | https://www.pexels.com/video/urban-relaxation-on-park-bench-in-sunny-day-32744326/ |
+| pixabay | gas  stove  gas stove  burner  flame  blue flame  ignition   | wonderlandwoo | Pixabay Content License | https://pixabay.com/videos/id-51919/ |
+| pixabay | corn  corncob  boiling  cooking  water  steam  pot  food  ve | Engin_Akyurt | Pixabay Content License | https://pixabay.com/videos/id-95471/ |
+| pixabay | chive  garlic  chopping  knife  cutting-board  food-preparat | XiaosKitchen | Pixabay Content License | https://pixabay.com/videos/id-11597/ |
+| pixabay | boxer  boxing  boxing glove  punch  shadowboxing  training   | FITAHOLICLIFE | Pixabay Content License | https://pixabay.com/videos/id-52101/ |
+| pixabay | pineapple  fruit  peeling  cutting  knife  gloved hand  food | Bichhong | Pixabay Content License | https://pixabay.com/videos/id-133760/ |
+| pexels |  | IUNAV ‎ | Pexels License | https://www.pexels.com/video/close-up-of-drummers-playing-percussion-outdoors-29096381/ |
+| pexels |  | Yan Krukau | Pexels License | https://www.pexels.com/video/mom-helping-her-kid-to-wear-his-shoes-4978254/ |
+| pexels |  | Nothing Ahead | Pexels License | https://www.pexels.com/video/charming-child-playing-in-rustic-corridor-36906425/ |
+| pixabay | tractor  hay  hay baler  haymaking  agriculture  harvest  fi | Thomas-Ritter | Pixabay Content License | https://pixabay.com/videos/id-81238/ |
+| pexels |  | Alex Moliski | Pexels License | https://www.pexels.com/video/cozy-vanlife-retreat-in-the-wilderness-36431828/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/a-man-putting-on-hand-wraps-6296576/ |
+| pexels |  | ROMAN ODINTSOV | Pexels License | https://www.pexels.com/video/a-beekeeper-fixing-his-gloves-8189915/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/female-taking-down-notes-from-her-boss-at-a-call-center-7592013/ |
+| pexels |  | kaboompics | Pexels License | https://www.pexels.com/video/woman-cleaning-the-house-while-a-man-working-at-home-5970747/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-man-staring-at-his-colleagues-playing-foosball-6804659/ |
+| pixabay | beer  woman  drinking  beer-mug  glass  hand  table  outdoor | Engin_Akyurt | Pixabay Content License | https://pixabay.com/videos/id-98144/ |
+| pexels |  | Khanh Hoang Minh 2 | Pexels License | https://www.pexels.com/video/a-man-walking-on-a-hill-with-mountains-in-the-background-17968520/ |
+| pexels |  | Martina Tomšič | Pexels License | https://www.pexels.com/video/back-view-of-a-woman-walking-up-the-hill-with-her-dog-6189366/ |
+| pexels |  | Jay's Photography | Pexels License | https://www.pexels.com/video/winter-morning-walk-with-dogs-on-frosty-path-41526175/ |
+| pexels |  | Airlangga Jati | Pexels License | https://www.pexels.com/video/call-center-staff-focused-night-shift-operations-41537044/ |
+| pixabay | soccer  football  goal  goalkeeper  player  team  match  sco | Gjermundsaeboe | Pixabay Content License | https://pixabay.com/videos/id-27070/ |
+| pixabay | cafe  coffee-shop  barista  coffee  counter  employee  beani | 3632036 | Pixabay Content License | https://pixabay.com/videos/id-33703/ |
+| pexels |  | Andry Sasongko | Pexels License | https://www.pexels.com/video/silhouette-of-salt-farmer-at-sunset-reflection-41484621/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/two-men-in-the-office-during-christmas-season-6396255/ |
+| pexels |  | Yaroslav Shuraev | Pexels License | https://www.pexels.com/video/people-in-the-corporate-wellness-room-7668944/ |
+| pixabay | hand  towel  drying  hygiene  bathroom  fabric  textile  was | josecr1920 | Pixabay Content License | https://pixabay.com/videos/id-34327/ |
+| pexels |  | Manish jadhav | Pexels License | https://www.pexels.com/video/woman-fetching-water-from-dry-riverbed-38994414/ |
+| pexels |  | Serg Alesenko | Pexels License | https://www.pexels.com/video/an-aerial-view-of-a-river-and-dirt-17283596/ |
+| pexels |  | Mahmut Yılmaz | Pexels License | https://www.pexels.com/video/aerial-shot-of-desert-landforms-from-above-38477727/ |
+| pixabay | meat patty  frying  meat  skillet  gas stove  cooking  kitch | AlekseiyPovar | Pixabay Content License | https://pixabay.com/videos/id-14151/ |
+| pixabay | clock  time  analog  clock face  clock hand  second hand  mi | JustYøu | Pixabay Content License | https://pixabay.com/videos/id-68062/ |
+| pixabay | beer  beer mug  lager  pint glass  foam  hand  woman  holdin | Engin_Akyurt | Pixabay Content License | https://pixabay.com/videos/id-98127/ |
+| pexels |  | Sai zainalin ZN | Pexels License | https://www.pexels.com/video/raindrops-glistening-on-leaves-in-forest-37831396/ |
+| pexels |  | Any Lane | Pexels License | https://www.pexels.com/video/a-berries-in-the-water-5944620/ |
+| pexels |  | Tom Fisk | Pexels License | https://www.pexels.com/video/trees-swaying-in-the-wind-on-a-stormy-day-3864101/ |
+| pixabay | fried rice  shrimp  chicken  rice  pea  carrot  vegetable  c | XiaosKitchen | Pixabay Content License | https://pixabay.com/videos/id-11668/ |
+| pexels |  | MART  PRODUCTION | Pexels License | https://www.pexels.com/video/hands-moving-sliced-figs-on-a-plate-7889386/ |
+| pexels |  | Gustavo Fring | Pexels License | https://www.pexels.com/video/a-woman-transferring-her-shopped-fruits-inside-a-cloth-bag-4818259/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/people-walking-on-the-mountain-8346106/ |
+| pexels |  | Alex Moliski | Pexels License | https://www.pexels.com/video/solo-hiker-exploring-desert-canyon-landscape-36448054/ |
+| pixabay | hiking  walking  trail  man  alone  single  middle-aged  adu | Matthias_Groeneveld | Pixabay Content License | https://pixabay.com/videos/id-282999/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/a-close-up-of-a-bowl-of-sauce-19286021/ |
+| pexels |  | Ron Lach | Pexels License | https://www.pexels.com/video/a-man-tapping-a-woman-s-shoulder-10284643/ |
+| pixabay | cup  coffee  fireplace  fire  house  home  relax  cold  hand | JosepMonter | Pixabay Content License | https://pixabay.com/videos/id-50308/ |
+| pexels |  | Serg Alesenko | Pexels License | https://www.pexels.com/video/a-kite-is-flying-over-the-ocean-near-the-beach-16547564/ |
+| pexels |  | Marina Endzhirgli | Pexels License | https://www.pexels.com/video/serene-timelapse-of-cloudy-sea-at-dusk-31960277/ |
+| pexels |  | Peggy Anke | Pexels License | https://www.pexels.com/video/big-rocks-on-the-beachfront-5093711/ |
+| pexels |  | Kenan Turguç | Pexels License | https://www.pexels.com/video/aerial-view-of-dense-green-crops-in-rows-41473642/ |
+| pixabay | barley  cereal  grain  ear  field  crop  agriculture  farmin | NickyPe | Pixabay Content License | https://pixabay.com/videos/id-119320/ |
+| pexels |  | Alex Moisieiev | Pexels License | https://www.pexels.com/video/pouring-paint-to-water-11866140/ |
+| pexels |  | Omar Ramadan | Pexels License | https://www.pexels.com/video/raindrops-over-glass-12789101/ |
+| pexels |  | Sergei Starostin | Pexels License | https://www.pexels.com/video/a-footage-of-a-glass-of-water-6381726/ |
+| pexels |  | Matheus Bertelli | Pexels License | https://www.pexels.com/video/village-among-trees-13869664/ |
+| pexels |  | ad urpina | Pexels License | https://www.pexels.com/video/close-up-shot-of-a-beer-glass-5877072/ |
+| pexels |  | Waqas Ahmad Wicky | Pexels License | https://www.pexels.com/video/bubbly-reaction-of-liquid-in-melting-a-chemical-4122174/ |
+| pexels |  | Engin Akyurt | Pexels License | https://www.pexels.com/video/the-washing-machine-washes-dirty-colored-clothes-27374418/ |
+| pexels |  | Rene Strgar | Pexels License | https://www.pexels.com/video/authentic-italian-margherita-pizza-preparation-39446124/ |
+| pexels |  | PinkWitch 诸葛筱暖 | Pexels License | https://www.pexels.com/video/creative-gift-wrapping-with-christmas-paper-41432523/ |
+| pexels |  | Yan Krukau | Pexels License | https://www.pexels.com/video/a-person-cutting-a-string-7234575/ |
+| pixabay | finance  accounting  spreadsheet  revenue  gross revenue  fi | tommyvideo | Pixabay Content License | https://pixabay.com/videos/id-5441/ |
+| pixabay | cup  saucer  porcelain  ceramic  white  empty  overhead  pat | GreenCardShow | Pixabay Content License | https://pixabay.com/videos/id-19159/ |
+| pixabay | woman  yoga  meditation  lotus-position  sitting  mindfulnes | Amorn_mimi | Pixabay Content License | https://pixabay.com/videos/id-124251/ |
+| pexels |  | Harshal  . | Pexels License | https://www.pexels.com/video/off-road-suv-driving-in-dry-terrain-41422953/ |
+| pexels |  | Luis Quintero | Pexels License | https://www.pexels.com/video/a-person-cleaning-the-coffee-maker-4557381/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/woman-cleaning-countertop-with-a-tissue-5592522/ |
+| pixabay | planning  plan  hand  writing  drawing  business  strategy   | RaniRamli | Pixabay Content License | https://pixabay.com/videos/id-22130/ |
+| pixabay | book  literature  reading  paper  page  writer  writing  for | stefaniejockschat | Pixabay Content License | https://pixabay.com/videos/id-141514/ |
+| pexels |  | Claudia | Pexels License | https://www.pexels.com/video/girl-writing-on-her-notebook-2086113/ |
+| pexels |  | Yasin Koçtepe | Pexels License | https://www.pexels.com/video/an-aerial-view-of-a-beach-with-sun-loungers-27740850/ |
+| pexels |  | João  Pavese | Pexels License | https://www.pexels.com/video/tropical-palapa-retreat-on-tranquil-waters-38629989/ |
+| pexels |  | Baran Robin | Pexels License | https://www.pexels.com/video/the-sun-sets-over-a-patio-with-orange-and-yellow-lights-27727827/ |
+| pexels |  | ArtHouse Studio | Pexels License | https://www.pexels.com/video/watercrafts-on-the-ocean-4571674/ |
+| pexels |  | Kindel Media | Pexels License | https://www.pexels.com/video/rope-tied-around-a-log-of-wood-8352812/ |
+| pexels |  | KoolShooters | Pexels License | https://www.pexels.com/video/a-man-touching-a-woman-s-shoulder-9756922/ |
+| pexels |  | AP Vibes | Pexels License | https://www.pexels.com/video/swaying-golden-reeds-against-blue-sky-35551386/ |
+| pexels |  | Mehmet Karadayi | Pexels License | https://www.pexels.com/video/a-field-of-tall-grass-blowing-in-the-wind-28170108/ |
+| pexels |  | Adrian  Hoparda | Pexels License | https://www.pexels.com/video/a-close-up-shot-of-grass-blowing-by-the-wind-4076000/ |
+| pexels |  | Monstera Production | Pexels License | https://www.pexels.com/video/white-paper-7792934/ |
+| pexels |  | khanhhoangminh | Pexels License | https://www.pexels.com/video/close-up-on-working-on-weaving-machine-11355799/ |
+| pexels |  | Kowsar  Ahmed | Pexels License | https://www.pexels.com/video/traditional-weaving-process-close-up-41357740/ |
+| pexels |  | Marc Espejo | Pexels License | https://www.pexels.com/video/urban-nature-scene-with-abandoned-building-41118073/ |
+| pexels |  | Altaf Shah | Pexels License | https://www.pexels.com/video/aerial-view-of-windmill-in-open-field-39675940/ |
+| pexels |  | K2 Production | Pexels License | https://www.pexels.com/video/a-view-of-an-open-roof-from-the-ground-9658975/ |
+| pixabay | stream  creek  water  cascade  forest  woodland  tree  moss  | BlackPyBeats | Pixabay Content License | https://pixabay.com/videos/id-123425/ |
+| pixabay | forest  stream  footbridge  rock  water  mist  fog  woodland | Joe_hackney | Pixabay Content License | https://pixabay.com/videos/id-108826/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/close-up-footage-of-the-river-water-4174019/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/people-doing-clay-pottery-6694359/ |
+| pexels |  | doğa babasi | Pexels License | https://www.pexels.com/video/a-woman-is-making-a-pottery-bowl-with-a-wooden-spoon-16709909/ |
+| pixabay | woman  money  cash  banknote  US-dollar  counting  finance   | Rich123454 | Pixabay Content License | https://pixabay.com/videos/id-144453/ |
+| pexels |  | KATRIN  BOLOVTSOVA | Pexels License | https://www.pexels.com/video/a-mother-and-her-son-unpacking-groceries-4860368/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/man-leaning-against-a-washing-machine-8756714/ |
+| pexels |  | Gustavo Fring | Pexels License | https://www.pexels.com/video/women-checking-out-clothes-5892551/ |
