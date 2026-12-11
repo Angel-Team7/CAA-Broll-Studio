@@ -32537,3 +32537,123 @@
 | pexels |  | KATRIN  BOLOVTSOVA | Pexels License | https://www.pexels.com/video/a-mother-and-her-son-unpacking-groceries-4860368/ |
 | pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/man-leaning-against-a-washing-machine-8756714/ |
 | pexels |  | Gustavo Fring | Pexels License | https://www.pexels.com/video/women-checking-out-clothes-5892551/ |
+| pixabay | stone  relief  carving  inscription  sculpture  wall  archit | caelan | Pixabay Content License | https://pixabay.com/videos/id-46347/ |
+| pixabay | cash  US dollar  banknote  dollar bill  hundred-dollar bill  | rashed7671 | Pixabay Content License | https://pixabay.com/videos/id-172888/ |
+| pixabay | spice  herb  seasoning  market  bazaar  souq  food  ingredie | floridaflyfisher | Pixabay Content License | https://pixabay.com/videos/id-134607/ |
+| pexels |  | Melike | Pexels License | https://www.pexels.com/video/colorful-abstract-art-book-with-geometric-patterns-41473044/ |
+| pexels |  | Tom Shutkin | Pexels License | https://www.pexels.com/video/motorcycle-engine-polishing-and-maintenance-40347386/ |
+| pixabay | money  cash  banknote  dollar  counting  hand  person  finan | rashidatila | Pixabay Content License | https://pixabay.com/videos/id-69627/ |
+| pixabay | euro  banknote  cash  money  currency  counting  hand  stack | frycyk01 | Pixabay Content License | https://pixabay.com/videos/id-9728/ |
+| pixabay | cash  banknote  euro  currency  money-counting-machine  bank | AHAHase | Pixabay Content License | https://pixabay.com/videos/id-51721/ |
+| pexels |  | LayG Traveller | Pexels License | https://www.pexels.com/video/scenic-aerial-view-of-geelong-sports-grounds-41424298/ |
+| pexels |  | kaboompics | Pexels License | https://www.pexels.com/video/a-person-picking-up-paint-using-a-paint-brush-6957787/ |
+| pexels |  | Tom Shutkin | Pexels License | https://www.pexels.com/video/vibrant-asian-night-market-storefront-scene-41473760/ |
+| pixabay | woman  niqab  abaya  headscarf  veil  modest fashion  embroi | rayan_mal1996 | Pixabay Content License | https://pixabay.com/videos/id-148044/ |
+| pixabay | woman  yoga  child-pose  balasana  kneeling  stretching  med | patw64 | Pixabay Content License | https://pixabay.com/videos/id-134467/ |
+| pixabay | hooded warrior  dark fantasy  fire  flame  magic  sorcerer   | redzy | Pixabay Content License | https://pixabay.com/videos/id-175947/ |
+| pixabay | pendulum  metal-ball  oscillation  physics  gravity  kinetic | Engin_Akyurt | Pixabay Content License | https://pixabay.com/videos/id-63039/ |
+| pixabay | shipping container  cargo  freight  container yard  port  re | u_0z9uzdkpqb | Pixabay Content License | https://pixabay.com/videos/id-141462/ |
+| pexels |  | MART  PRODUCTION | Pexels License | https://www.pexels.com/video/tilt-shot-of-drawing-materials-7744196/ |
+| pexels |  | Adis Resic | Pexels License | https://www.pexels.com/video/futuristic-spaceship-orbiting-earth-with-moon-38786670/ |
+| pexels |  | ArtHouse Studio | Pexels License | https://www.pexels.com/video/papers-taped-on-a-flat-surface-8480241/ |
+| pixabay | motorway  bridge  aerial-view  drone  traffic  Essen  German | tmeier1964 | Pixabay Content License | https://pixabay.com/videos/id-109756/ |
+| pexels |  | Tom Shutkin | Pexels License | https://www.pexels.com/video/bicycles-passing-construction-site-in-urban-setting-41473513/ |
+| pexels |  | Erik Mclean | Pexels License | https://www.pexels.com/video/driving-safety-and-smartphone-use-warning-41269609/ |
+| pixabay | robot  car  convertible  autonomous  self-driving  artificia | julientromeur | Pixabay Content License | https://pixabay.com/videos/id-119848/ |
+| pixabay | abandoned  ruin  building  stone  wall  rubble  decay  overg | Matthias_Groeneveld | Pixabay Content License | https://pixabay.com/videos/id-125251/ |
+| pixabay | woman  smartphone  mobile phone  wireless earbud  smile  che | Amorn_mimi | Pixabay Content License | https://pixabay.com/videos/id-154833/ |
+| pexels |  | Jakub Zerdzicki | Pexels License | https://www.pexels.com/video/cozy-winter-moments-with-hot-drink-by-the-fireplace-34784504/ |
+| pexels |  | Kindel Media | Pexels License | https://www.pexels.com/video/hands-resting-on-a-sink-8164977/ |
+| pexels |  | MART  PRODUCTION | Pexels License | https://www.pexels.com/video/man-is-waiting-for-the-bus-at-the-waiting-shed-7251413/ |
+| pexels |  | Gustavo Fring | Pexels License | https://www.pexels.com/video/man-wearing-sunglasses-drinking-coffee-from-a-cup-8781644/ |
+| pexels |  | Hữu Thịnh 79 | Pexels License | https://www.pexels.com/video/solitary-figure-sitting-by-the-seaside-at-dusk-34333581/ |
+| pexels |  | melbourne ross | Pexels License | https://www.pexels.com/video/scenic-stone-bridge-over-riverside-landscape-39303674/ |
+| pexels |  | Kristina Shtern | Pexels License | https://www.pexels.com/video/scenic-wooden-bridge-over-river-in-lush-forest-39240551/ |
+| pexels |  | Matthias Groeneveld | Pexels License | https://www.pexels.com/video/aerial-view-of-bridge-over-serene-river-39842584/ |
+| pexels |  | Ravi Kant | Pexels License | https://www.pexels.com/video/a-person-cutting-plant-sprout-4171676/ |
+| pexels |  | fauxels | Pexels License | https://www.pexels.com/video/two-women-having-a-conversation-while-walking-inside-a-building-3045067/ |
+| pexels |  | Felicity Tai | Pexels License | https://www.pexels.com/video/office-team-walking-on-the-park-7963621/ |
+| pixabay | cardboard box  moving  relocation  packing  package  carton  | Naaimkn | Pixabay Content License | https://pixabay.com/videos/id-169000/ |
+| pexels |  | Tom Fisk | Pexels License | https://www.pexels.com/video/aerial-view-of-vast-green-cornfields-at-sunset-33838782/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/video-of-a-bucket-wheel-excavator-6618330/ |
+| pexels |  | Tom Schönmann | Pexels License | https://www.pexels.com/video/aerial-view-of-a-field-with-a-sun-setting-in-the-background-17129073/ |
+| pixabay | supermarket  shopping  checkout  customer  cashier  shopping | DocumentaciónAudiovisual | Pixabay Content License | https://pixabay.com/videos/id-159164/ |
+| pixabay | industrial robot  robotic arm  conveyor belt  factory  autom | lino123abc | Pixabay Content License | https://pixabay.com/videos/id-3372/ |
+| pixabay | Zollverein  Essen  coal mine  industrial architecture  indus | Peggy_Marco | Pixabay Content License | https://pixabay.com/videos/id-1589/ |
+| pixabay | woman  camera  film camera  compact camera  photography  pho | blackmarketmusic | Pixabay Content License | https://pixabay.com/videos/id-184133/ |
+| pixabay | woman  smartphone  photography  tourist  architecture  build | blackmarketmusic | Pixabay Content License | https://pixabay.com/videos/id-133743/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/cutting-wood-using-table-saw-6790000/ |
+| pexels |  | iddea photo | Pexels License | https://www.pexels.com/video/oil-filter-replacement-in-car-engine-41531980/ |
+| pexels |  | Pixabay | Pexels License | https://www.pexels.com/video/paint-buckets-854837/ |
+| pixabay | blacksmith  anvil  hammer  horseshoe  lucky charm  metalwork | Nightwolfone | Pixabay Content License | https://pixabay.com/videos/id-144317/ |
+| pexels |  | Jędrzej Koralewski | Pexels License | https://www.pexels.com/video/solo-walk-on-tranquil-rural-path-at-sunset-32362445/ |
+| pixabay | skeleton  human skeleton  bone  anatomy  skeletal system  3D | NickiAnimations | Pixabay Content License | https://pixabay.com/videos/id-84707/ |
+| pixabay | woman  smartphone  sitting  staircase  concrete  handrail  g | SYG_Anime | Pixabay Content License | https://pixabay.com/videos/id-83869/ |
+| pixabay | pilot  cockpit  aviation  aircraft  airplane  headset  aviat | Josh_Malic | Pixabay Content License | https://pixabay.com/videos/id-51016/ |
+| pexels |  | Andrew Kota | Pexels License | https://www.pexels.com/video/a-person-breaking-a-pencil-in-half-3933594/ |
+| pixabay | audio mixer  mixing console  sound mixing  audio production  | blackmarketmusic | Pixabay Content License | https://pixabay.com/videos/id-122737/ |
+| pixabay | road  highway  bridge  streetlight  guardrail  lane-marking  | LaurencD | Pixabay Content License | https://pixabay.com/videos/id-19055/ |
+| pixabay | dollar  US dollar  banknote  currency  cash  paper money  ba | olenchic | Pixabay Content License | https://pixabay.com/videos/id-173613/ |
+| pexels |  | Bilal Moazzam | Pexels License | https://www.pexels.com/video/a-bearded-man-hammering-a-big-nail-5493407/ |
+| pixabay | woman  driver  car  rearview mirror  reflection  driving  ro | blackmarketmusic | Pixabay Content License | https://pixabay.com/videos/id-133707/ |
+| pexels |  | ANTONI SHKRABA production | Pexels License | https://www.pexels.com/video/workmates-teasing-a-colleague-in-the-work-8135919/ |
+| pexels |  | Aleson Padilha | Pexels License | https://www.pexels.com/video/serene-beach-walk-at-sunset-34338234/ |
+| pexels |  | Yaşar Başkurt | Pexels License | https://www.pexels.com/video/sunset-stroll-by-the-waterfront-pathway-39668392/ |
+| pexels |  | ArtHouse Studio | Pexels License | https://www.pexels.com/video/drone-footage-of-a-person-walking-in-the-desert-6573931/ |
+| pexels |  | Yasin Onuş | Pexels License | https://www.pexels.com/video/lush-greenery-with-fall-leaves-in-forest-41576615/ |
+| pexels |  | Pixabay | Pexels License | https://www.pexels.com/video/empty-bottles-on-shore-856644/ |
+| pexels |  | Scott M. Graves | Pexels License | https://www.pexels.com/video/aerial-shot-of-a-landscape-5980984/ |
+| pexels |  | Athena Sandrini | Pexels License | https://www.pexels.com/video/old-photo-negatives-1908630/ |
+| pexels |  | SHVETS production | Pexels License | https://www.pexels.com/video/empty-plastic-7551087/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/plastic-filled-environment-can-cause-suffocation-3754909/ |
+| pexels |  | Sergei Starostin | Pexels License | https://www.pexels.com/video/scenic-jet-ski-adventure-on-open-water-40304538/ |
+| pexels |  | Aaron Chibuzor | Pexels License | https://www.pexels.com/video/vibrant-cultural-festival-parade-in-nigeria-41467820/ |
+| pixabay | netherlands  renewable energy  clean energy  emmen  drenthe  | Matthias_Groeneveld | Pixabay Content License | https://pixabay.com/videos/id-388849/ |
+| pexels |  | Thierry Rossier | Pexels License | https://www.pexels.com/video/ruissellement-25636616/ |
+| pixabay | Roman  ancient  ruin  archaeology  architecture  stone  bric | caelan | Pixabay Content License | https://pixabay.com/videos/id-33241/ |
+| pexels |  | Levi Wedge | Pexels License | https://www.pexels.com/video/people-throwing-trash-to-dustcart-13258686/ |
+| pexels |  | kaboompics | Pexels License | https://www.pexels.com/video/hands-with-paint-7716437/ |
+| pexels |  | Julia M Cameron | Pexels License | https://www.pexels.com/video/women-recycling-garbage-6894187/ |
+| pixabay | Roman  ruin  archaeology  ancient  architecture  column  arc | caelan | Pixabay Content License | https://pixabay.com/videos/id-33239/ |
+| pixabay | man  parking garage  underground  concrete  pillar  yellow s | josalem | Pixabay Content License | https://pixabay.com/videos/id-85427/ |
+| pexels |  | Monstera Production | Pexels License | https://www.pexels.com/video/a-person-doing-a-hand-gesture-7123947/ |
+| pexels |  | Henri Mathieu-Saint-Laurent | Pexels License | https://www.pexels.com/video/person-spraying-sanitizer-on-hands-4215713/ |
+| pixabay | construction  building  mall  commercial-building  high-rise | muhammadawaisjutt | Pixabay Content License | https://pixabay.com/videos/id-134506/ |
+| pixabay | construction  construction worker  building renovation  bric | tvpco | Pixabay Content License | https://pixabay.com/videos/id-116763/ |
+| pixabay | tomato  slicing  knife  hand  cutting-board  kitchen  food-p | fabriciosena2020 | Pixabay Content License | https://pixabay.com/videos/id-33252/ |
+| pixabay | strawberry  apple  fruit  fruit-preparation  slicing  knife  | fabriciosena2020 | Pixabay Content License | https://pixabay.com/videos/id-33249/ |
+| pixabay | table  outdoor dining  table setting  cutlery  fork  knife   | Engin_Akyurt | Pixabay Content License | https://pixabay.com/videos/id-88189/ |
+| pixabay | candle  flame  book  page-turning  heart  wooden-heart  wood | Joe_hackney | Pixabay Content License | https://pixabay.com/videos/id-102430/ |
+| pexels |  | David Pickup |  Advertising & Marketing  🇬🇧 | Pexels License | https://www.pexels.com/video/aerial-view-of-a-tractor-in-a-field-28540435/ |
+| pixabay | airplane  wreckage  aircraft  abandoned  crash-site  Iceland | kastaniubrunn | Pixabay Content License | https://pixabay.com/videos/id-47613/ |
+| pixabay | fortress  castle  Crusader  medieval  ruin  stone-architectu | samirsmier | Pixabay Content License | https://pixabay.com/videos/id-128150/ |
+| pexels |  | Ashish Jatiani | Pexels License | https://www.pexels.com/video/mechanic-prepares-for-bicycle-repair-in-workshop-40301262/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/a-person-cleaning-while-wearing-personal-protective-equipment-6197566/ |
+| pexels |  | Taryn Elliott | Pexels License | https://www.pexels.com/video/aerial-footage-of-a-dirty-pond-7490423/ |
+| pexels |  | aero yx | Pexels License | https://www.pexels.com/video/drone-footage-of-bodies-of-water-in-a-rural-area-14579692/ |
+| pexels |  | Videas Cl | Pexels License | https://www.pexels.com/video/calm-pond-reflecting-the-sky-5132081/ |
+| pexels |  | Samar Layek | Pexels License | https://www.pexels.com/video/aerial-view-of-autumn-yard-work-with-tractor-29765830/ |
+| pexels |  | Arnold Betel | Pexels License | https://www.pexels.com/video/peaceful-autumn-park-with-walking-people-41271626/ |
+| pixabay | tennis  sport  tennis-ball  tennis-racket  woman  athlete  p | lumosajans | Pixabay Content License | https://pixabay.com/videos/id-74670/ |
+| pixabay | woman  smartphone  mobile-phone  texting  smile  eyeglasses  | SYG_Anime | Pixabay Content License | https://pixabay.com/videos/id-83868/ |
+| pixabay | kids  friends  running  alley  alleyway  excited  nigeria  n | santosjesus90 | Pixabay Content License | https://pixabay.com/videos/id-187690/ |
+| pixabay | meerkat  pack  group  cute  furry  sweet  family  africa  de | RoyBuri | Pixabay Content License | https://pixabay.com/videos/id-26815/ |
+| pexels |  | Tom Shutkin | Pexels License | https://www.pexels.com/video/scenic-park-view-from-vehicle-in-daylight-41473124/ |
+| pexels |  | Arnold Betel | Pexels License | https://www.pexels.com/video/urban-winter-scene-with-building-and-trees-41271644/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/man-shaping-wooden-piece-in-circular-shape-5214808/ |
+| pixabay | magnifying glass  model making  miniature model  handcraft   | Matias_Luge | Pixabay Content License | https://pixabay.com/videos/id-123839/ |
+| pexels |  | Mike S | Pexels License | https://www.pexels.com/video/drone-aerial-view-of-wisconsin-marshland-in-spring-31936247/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/aerial-view-of-forest-workers-in-action-31361442/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/the-drying-river-in-the-middle-of-a-dense-forest-2973328/ |
+| pixabay | model airplane  jet aircraft  fighter jet  scale model  airb | Matias_Luge | Pixabay Content License | https://pixabay.com/videos/id-131669/ |
+| pixabay | model-aircraft  F-104  Starfighter  scale-model  miniature   | Matias_Luge | Pixabay Content License | https://pixabay.com/videos/id-131657/ |
+| pixabay | scale model  model airplane  aircraft  miniature  hobby  mod | Matias_Luge | Pixabay Content License | https://pixabay.com/videos/id-142801/ |
+| pexels |  | Serg Alesenko | Pexels License | https://www.pexels.com/video/rock-formations-over-road-13883955/ |
+| pexels |  | Ahmet Yüksek ✪ | Pexels License | https://www.pexels.com/video/aerial-view-of-eroded-badlands-in-turkey-40867398/ |
+| pexels |  | SweeMing YOUNG | Pexels License | https://www.pexels.com/video/aerial-footage-of-deforested-plantation-area-36458216/ |
+| pixabay | student  girl  child  globe  Earth  geography  classroom  sc | sikomukhametalin | Pixabay Content License | https://pixabay.com/videos/id-89066/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/blue-garbage-bin-on-the-street-3150387/ |
+| pexels |  | EqualStock IN | Pexels License | https://www.pexels.com/video/textile-worker-operating-machinery-in-factory-31006555/ |
+| pexels |  | Everett Bumstead | Pexels License | https://www.pexels.com/video/a-person-walking-while-wearing-a-hard-hat-5434219/ |
+| pexels |  | Sasha Poberailo | Pexels License | https://www.pexels.com/video/hand-touching-buttons-12213089/ |
+| pixabay | astronaut  spacesuit  robot  spacecraft  space station  scie | spacetrip | Pixabay Content License | https://pixabay.com/videos/id-173103/ |
