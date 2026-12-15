@@ -33377,3 +33377,123 @@
 | pexels |  | Yusuf Çelik | Pexels License | https://www.pexels.com/video/a-person-removing-tires-8316568/ |
 | pexels |  | K | Pexels License | https://www.pexels.com/video/a-man-using-a-pen-for-writing-2849987/ |
 | pexels |  | Mesut  Yalçın | Pexels License | https://www.pexels.com/video/inserting-sd-card-into-digital-camera-close-up-41542263/ |
+| pixabay | port  harbor  cargo ship  crane  dock  aerial view  industri | mariancroitoru | Pixabay Content License | https://pixabay.com/videos/id-59267/ |
+| pixabay | aerial view  drone  railway  rail yard  highway  road  car   | useche360 | Pixabay Content License | https://pixabay.com/videos/id-210123/ |
+| pixabay | neighborhood  aerial-view  drone  cityscape  urban-area  res | AVISOtaON | Pixabay Content License | https://pixabay.com/videos/id-274236/ |
+| pixabay | container ship  port  cargo  container  port crane  gantry c | conghuynh8 | Pixabay Content License | https://pixabay.com/videos/id-264433/ |
+| pixabay | container ship  cargo ship  aerial view  port  seaport  ship | Radds | Pixabay Content License | https://pixabay.com/videos/id-216315/ |
+| pexels |  | Altaf Shah | Pexels License | https://www.pexels.com/video/aerial-view-of-suburban-construction-site-41673542/ |
+| pexels |  | tunnel motions | Pexels License | https://www.pexels.com/video/3d-animation-of-automated-smart-factory-41565197/ |
+| pexels |  | Toàn BDS | Pexels License | https://www.pexels.com/video/aerial-view-of-expansive-cemetery-landscape-31083313/ |
+| pexels |  | Anna Shvets | Pexels License | https://www.pexels.com/video/a-person-arranging-a-decorative-plant-5893690/ |
+| pexels |  | Salim Da | Pexels License | https://www.pexels.com/video/man-relaxing-outdoors-using-smartphone-39509441/ |
+| pexels |  | Videas Cl | Pexels License | https://www.pexels.com/video/carpenter-using-router-on-wooden-plank-outdoors-33185986/ |
+| pexels |  | PNW Production | Pexels License | https://www.pexels.com/video/a-man-sitting-on-the-rock-8979111/ |
+| pixabay | recording-studio  audio-control-room  audio-mixing  mixing-c | ilbellodelweb | Pixabay Content License | https://pixabay.com/videos/id-33517/ |
+| pixabay | scientist  laboratory  woman  lab coat  laboratory technicia | EqualStock | Pixabay Content License | https://pixabay.com/videos/id-262464/ |
+| pixabay | industrial machinery  machine tool  automation  manufacturin | PIRO4D | Pixabay Content License | https://pixabay.com/videos/id-3980/ |
+| pexels |  | G media | Pexels License | https://www.pexels.com/video/a-concrete-building-under-the-blue-sky-7507829/ |
+| pexels |  | Samed Gojak | Pexels License | https://www.pexels.com/video/a-river-flowing-in-the-middle-of-the-forest-5504111/ |
+| pexels |  | Street Donkey | Pexels License | https://www.pexels.com/video/forest-path-in-the-middle-of-the-woodland-4342611/ |
+| pixabay | scientist  researcher  laboratory  chemistry  science  exper | Roque_dg | Pixabay Content License | https://pixabay.com/videos/id-197483/ |
+| pexels |  | PNW Production | Pexels License | https://www.pexels.com/video/video-of-a-three-people-walking-together-8275755/ |
+| pexels |  | aksinfo7 universe | Pexels License | https://www.pexels.com/video/solo-walk-through-golden-field-in-summer-29677688/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/rear-view-on-man-and-woman-walking-on-grass-10651010/ |
+| pexels |  | Denis Zhyravlev | Pexels License | https://www.pexels.com/video/aerial-view-of-a-combine-harvester-in-a-field-18668145/ |
+| pexels |  | Tom Fisk | Pexels License | https://www.pexels.com/video/scenic-aerial-view-of-vast-green-fields-at-sunset-33638624/ |
+| pexels |  | MD. Raktim Raze | Pexels License | https://www.pexels.com/video/silhouetted-people-and-motorcycle-at-sunrise-35561922/ |
+| pixabay | engine  piston  cylinder  combustion  internal-combustion  m | tommyvideo | Pixabay Content License | https://pixabay.com/videos/id-5497/ |
+| pixabay | woman  photographer  camera  compact camera  film camera  po | blackmarketmusic | Pixabay Content License | https://pixabay.com/videos/id-184132/ |
+| pexels |  | Tom Schönmann | Pexels License | https://www.pexels.com/video/scenic-aerial-view-of-vineyards-in-autumn-light-17128863/ |
+| pexels |  | Los Muertos Crew | Pexels License | https://www.pexels.com/video/woman-walking-in-a-vineyard-8849159/ |
+| pexels |  | Baran Robin | Pexels License | https://www.pexels.com/video/a-man-walking-with-a-backpack-on-a-grassy-field-28178567/ |
+| pexels |  | khanhhoangminh | Pexels License | https://www.pexels.com/video/a-worker-shoveling-salt-into-a-wheelbarrow-15574396/ |
+| pexels |  | Pixabay | Pexels License | https://www.pexels.com/video/fidget-spinner-856256/ |
+| pexels |  | Ron Lach | Pexels License | https://www.pexels.com/video/a-hand-dropping-blue-circle-rubbers-on-a-surface-8752632/ |
+| pexels |  | Ranjeet  Chauhan | Pexels License | https://www.pexels.com/video/close-up-view-of-lush-green-grass-blades-34514286/ |
+| pexels |  | Ahmet Kurt | Pexels License | https://www.pexels.com/video/landscape-architecture-workers-19850957/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-man-is-sewing-in-a-factory-4622337/ |
+| pexels |  | Ron Lach | Pexels License | https://www.pexels.com/video/seamstress-working-with-sewing-machine-9850286/ |
+| pexels |  | Yaroslav Shuraev | Pexels License | https://www.pexels.com/video/a-man-working-in-a-workshop-making-skateboards-4889138/ |
+| pexels |  | Thirdman | Pexels License | https://www.pexels.com/video/top-view-of-blueprint-with-measuring-tape-8471078/ |
+| pexels |  | ArtHouse Studio | Pexels License | https://www.pexels.com/video/drone-footage-of-a-person-walking-in-the-desert-6573928/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/people-smiling-at-the-camera-5439246/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/women-talking-near-the-window-7581270/ |
+| pixabay | Beijing  Wangfujing  China  Pedestrian street  Shopping stre | deluxtrade | Pixabay Content License | https://pixabay.com/videos/id-1914/ |
+| pexels |  | Evgenij Mikhailov | Pexels License | https://www.pexels.com/video/pebble-beach-fish-fossil-discovery-at-sunset-40175605/ |
+| pexels |  | Mehmet Ali Turan | Pexels License | https://www.pexels.com/video/a-mirror-reflection-of-a-person-walking-7631221/ |
+| pixabay | sake  bottle  pouring  beverage  alcohol  drinking glass  Ja | Coverr-Free-Footage | Pixabay Content License | https://pixabay.com/videos/id-7263/ |
+| pixabay | piano  upright piano  piano mechanism  hammer  damper  strin | ElenLackner | Pixabay Content License | https://pixabay.com/videos/id-16178/ |
+| pixabay | guitar  electric guitar  guitarist  guitar playing  musician | Surprise | Pixabay Content License | https://pixabay.com/videos/id-2662/ |
+| pexels |  | Yasin Onuş | Pexels License | https://www.pexels.com/video/outdoor-contemplation-on-a-rainy-day-41600393/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-family-is-moving-into-a-new-home-4569931/ |
+| pexels |  | Ketut Subiyanto | Pexels License | https://www.pexels.com/video/a-couple-carrying-boxes-moving-in-to-their-new-home-4277738/ |
+| pixabay | video game  science fiction  spaceship  spaceship interior   | jan_net_tv | Pixabay Content License | https://pixabay.com/videos/id-72488/ |
+| pexels |  | dharmesh wadhwani | Pexels License | https://www.pexels.com/video/vibrant-kite-flying-festival-in-india-35740287/ |
+| pexels |  | Ammad Rasool | Pexels License | https://www.pexels.com/video/a-black-spider-crawling-on-the-ground-in-the-desert-20523581/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/aerial-shot-of-a-landscape-8239245/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/computers-on-a-table-8347236/ |
+| pexels |  | ŠIBaj TV | Pexels License | https://www.pexels.com/video/drone-view-of-building-with-bins-10170441/ |
+| pexels |  | Thanh-Thang Phan | Pexels License | https://www.pexels.com/video/rainy-vietnam-street-scene-with-garbage-truck-28752573/ |
+| pixabay | DJ  silhouette  disc jockey  music  dance  party  performanc | patw64 | Pixabay Content License | https://pixabay.com/videos/id-115113/ |
+| pixabay | woman  face  fear  anxiety  stress  panic  shock  worry  emo | Engin_Akyurt | Pixabay Content License | https://pixabay.com/videos/id-44646/ |
+| pixabay | woman  dance  dancer  solo-dance  movement  performance  rhy | Engin_Akyurt | Pixabay Content License | https://pixabay.com/videos/id-50473/ |
+| pixabay | building block  plastic brick  toy  white  hand  assembly  b | Dx21 | Pixabay Content License | https://pixabay.com/videos/id-131159/ |
+| pexels |  | Peter | Pexels License | https://www.pexels.com/video/drone-footage-of-a-field-7653958/ |
+| pixabay | coffee  barista  espresso  portafilter  grinder  coffee grin | MahmurMarganti | Pixabay Content License | https://pixabay.com/videos/id-69546/ |
+| pexels |  | Eudes cs | Pexels License | https://www.pexels.com/video/a-close-up-of-a-rusty-metal-gate-with-a-chain-27732551/ |
+| pexels |  | Pilan Filmes | Pexels License | https://www.pexels.com/video/welder-working-with-metal-11914077/ |
+| pexels |  | Kushie In Vietnam | Pexels License | https://www.pexels.com/video/aerial-view-of-cargo-ship-on-calm-waters-41596546/ |
+| pixabay | woman  runner  running  jogging  fitness  exercise  athlete  | VanzetPictures | Pixabay Content License | https://pixabay.com/videos/id-215946/ |
+| pexels |  | LayG Traveller | Pexels License | https://www.pexels.com/video/the-view-from-the-air-of-a-lake-and-surrounding-area-26555231/ |
+| pixabay | student  education  school  classroom  study  learning  writ | padmajatutorials40 | Pixabay Content License | https://pixabay.com/videos/id-296169/ |
+| pexels |  | Thái Trường Giang | Pexels License | https://www.pexels.com/video/green-leaves-on-chain-link-fence-in-sunlight-35246438/ |
+| pexels |  | Dan Cristian Pădureț | Pexels License | https://www.pexels.com/video/city-and-motor-vehicles-lights-as-backdrop-in-an-out-of-focus-footage-3175517/ |
+| pexels |  | Bakhtiar Abdullah | Pexels License | https://www.pexels.com/video/boeing-747-takeoff-behind-barbed-wire-fence-34439306/ |
+| pexels |  | Özgür Sürmeli | Pexels License | https://www.pexels.com/video/playful-puppy-resting-in-sunny-park-36746545/ |
+| pexels |  | wal_ 172619 | Pexels License | https://www.pexels.com/video/serene-forest-glade-with-sunlit-trees-37871722/ |
+| pexels |  | David Pickup |  Advertising & Marketing  🇬🇧 | Pexels License | https://www.pexels.com/video/a-car-tracks-in-the-sand-on-a-field-28242130/ |
+| pexels |  | Jeremy Hardin | Pexels License | https://www.pexels.com/video/drone-footage-of-construction-site-earthwork-37520345/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/aerial-view-of-river-and-industrial-area-39083525/ |
+| pexels |  | Kevin Krämer | Pexels License | https://www.pexels.com/video/drone-footage-of-a-truck-driving-on-a-mining-site-9310149/ |
+| pixabay | dollar bill  US dollar  banknote  cash  money  currency  pap | Gam-Ol | Pixabay Content License | https://pixabay.com/videos/id-91260/ |
+| pixabay | man  stress  sadness  worry  bill  unpaid-bill  debt  financ | DespiertaYa | Pixabay Content License | https://pixabay.com/videos/id-272633/ |
+| pixabay | fire  flame  burning  paper  document  fire pit  blaze  comb | nurdle368 | Pixabay Content License | https://pixabay.com/videos/id-165790/ |
+| pexels |  | NGUYỄN HỮU ĐỨC | Pexels License | https://www.pexels.com/video/lush-green-field-with-palm-trees-outdoors-41638840/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/drone-shot-of-an-empty-cropland-4380419/ |
+| pexels |  | Matthias Groeneveld | Pexels License | https://www.pexels.com/video/unfinished-abandoned-building-14865453/ |
+| pixabay | historic office  Victorian  antique  vintage  typewriter  de | LisaRedfern | Pixabay Content License | https://pixabay.com/videos/id-19685/ |
+| pexels |  | Kindel Media | Pexels License | https://www.pexels.com/video/a-sliced-tuna-on-a-plastic-tray-8351850/ |
+| pexels |  | aksinfo7 universe | Pexels License | https://www.pexels.com/video/busy-street-scene-with-vehicles-and-motorbikes-30103976/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/top-view-footage-of-the-vehicles-crossing-the-roads-3696015/ |
+| pexels |  | Cesar Gonzalo Fuenzalida | Pexels License | https://www.pexels.com/video/close-up-video-of-a-tree-5331460/ |
+| pexels |  | Sabbir Bhuiyan | Pexels License | https://www.pexels.com/video/serene-morning-sunlight-through-forest-trees-40060082/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/a-shot-of-the-trees-in-the-forest-4405587/ |
+| pexels |  | Orhan Pergel | Pexels License | https://www.pexels.com/video/a-sunset-over-a-field-with-a-tree-in-the-middle-25405403/ |
+| pexels |  | KoolShooters | Pexels License | https://www.pexels.com/video/embraced-couple-walking-in-the-garage-8101866/ |
+| pexels |  | ilayda 0700 | Pexels License | https://www.pexels.com/video/family-enjoying-evening-stroll-in-park-34788450/ |
+| pixabay | euro  euro banknote  banknote  cash  currency  money  five h | Alexas_Fotos | Pixabay Content License | https://pixabay.com/videos/id-3819/ |
+| pixabay | concerto  music  people  dance  latino  drone | norbertodominguez | Pixabay Content License | https://pixabay.com/videos/id-11832/ |
+| pexels |  | Thuan Phat | Pexels License | https://www.pexels.com/video/aerial-view-of-urban-development-area-41620491/ |
+| pixabay | office  man  employee  work  laptop  computer  desk  documen | ugotronic74 | Pixabay Content License | https://pixabay.com/videos/id-170068/ |
+| pixabay | Santa Claus  Christmas  Christmas tree  computer  typing  ke | xat-ch | Pixabay Content License | https://pixabay.com/videos/id-74719/ |
+| pixabay | man  person  long hair  mug  drink  office  workplace  desk  | blackmarketmusic | Pixabay Content License | https://pixabay.com/videos/id-136272/ |
+| pexels |  | Videas Cl | Pexels License | https://www.pexels.com/video/tree-being-felled-using-rope-10151960/ |
+| pexels |  | Kiwi and Camera | Pexels License | https://www.pexels.com/video/modern-control-room-monitoring-operations-38779102/ |
+| pixabay | chainsaw  man  wood  tree  log  cutting  sawing  forestry  g | blackmarketmusic | Pixabay Content License | https://pixabay.com/videos/id-118595/ |
+| pixabay | data-chart  pie-chart  bar-chart  graph  statistic  data  an | devidbrosme | Pixabay Content License | https://pixabay.com/videos/id-51927/ |
+| pixabay | blackboard  chalk  bar-chart  graph  percentage  data  stati | athree23 | Pixabay Content License | https://pixabay.com/videos/id-18440/ |
+| pixabay | woman  man  colleague  smartphone  mobile phone  communicati | u_xhp5h45w73 | Pixabay Content License | https://pixabay.com/videos/id-210573/ |
+| pexels |  | Piotr Wojnowski | Pexels License | https://www.pexels.com/video/aerial-view-of-industrial-area-and-fields-at-dusk-31253977/ |
+| pexels |  | Altaf Shah | Pexels License | https://www.pexels.com/video/aerial-view-of-urban-landscape-in-black-and-white-39644122/ |
+| pixabay | woman  scientist  chemist  laboratory  chemistry  experiment | Roque_dg | Pixabay Content License | https://pixabay.com/videos/id-197489/ |
+| pexels |  | Travelling Tourist | Pexels License | https://www.pexels.com/video/scenic-countryside-path-on-overcast-day-35445666/ |
+| pexels |  | Doğan Alpaslan  Demir | Pexels License | https://www.pexels.com/video/serene-forest-road-with-passing-car-30000102/ |
+| pexels |  | Altaf Shah | Pexels License | https://www.pexels.com/video/aerial-view-of-rural-dirt-road-intersection-41586962/ |
+| pixabay | traffic  car  vehicle  street  city  urban  road  transporta | josemdelaa | Pixabay Content License | https://pixabay.com/videos/id-3517/ |
+| pixabay | Bangkok  Thailand  traffic  traffic-jam  city  street  car   | Expatsiam | Pixabay Content License | https://pixabay.com/videos/id-31787/ |
+| pixabay | urban alley  police van  animation  city  street  building   | ssuperman746 | Pixabay Content License | https://pixabay.com/videos/id-172779/ |
+| pixabay | aerial view  drone  village  church  residential area  house | Matthias_Groeneveld | Pixabay Content License | https://pixabay.com/videos/id-282084/ |
+| pixabay | aerial view  drone  suburb  residential area  street  inters | JamesBarley1985 | Pixabay Content License | https://pixabay.com/videos/id-215262/ |
+| pixabay | Giethoorn  Netherlands  canal  village  aerial view  drone   | Matthias_Groeneveld | Pixabay Content License | https://pixabay.com/videos/id-227044/ |
+| pexels |  | Antoni Shkraba | Pexels License | https://www.pexels.com/video/a-tennis-player-changing-a-serve-into-volley-4902151/ |
