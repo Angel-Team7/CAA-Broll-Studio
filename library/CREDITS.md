@@ -33497,3 +33497,123 @@
 | pixabay | aerial view  drone  suburb  residential area  street  inters | JamesBarley1985 | Pixabay Content License | https://pixabay.com/videos/id-215262/ |
 | pixabay | Giethoorn  Netherlands  canal  village  aerial view  drone   | Matthias_Groeneveld | Pixabay Content License | https://pixabay.com/videos/id-227044/ |
 | pexels |  | Antoni Shkraba | Pexels License | https://www.pexels.com/video/a-tennis-player-changing-a-serve-into-volley-4902151/ |
+| pexels |  | David Roberts | Pexels License | https://www.pexels.com/video/close-up-video-of-a-grass-5071854/ |
+| pexels |  | Engin Akyurt | Pexels License | https://www.pexels.com/video/close-up-of-vibrant-green-grass-on-sunny-day-35575738/ |
+| pexels |  | Samuel Sweet | Pexels License | https://www.pexels.com/video/close-up-video-of-grass-6189551/ |
+| pixabay | wooden bridge  footbridge  stream  forest stream  flowing wa | NT_BIH | Pixabay Content License | https://pixabay.com/videos/id-222629/ |
+| pexels |  | Muhammad Sajjad Ahmad | Pexels License | https://www.pexels.com/video/scenic-boardwalk-through-lush-mangrove-forest-41053222/ |
+| pexels |  | Marek Piwnicki | Pexels License | https://www.pexels.com/video/scenic-icelandic-mountain-path-in-summer-41667629/ |
+| pexels |  | utopia 36 | Pexels License | https://www.pexels.com/video/a-person-holding-a-glove-with-a-blue-paw-print-26790986/ |
+| pexels |  | Orhan Pergel | Pexels License | https://www.pexels.com/video/walking-on-a-forest-path-in-white-sneakers-32496529/ |
+| pixabay | woman  walking  back-view  dress  colorful  geometric-patter | chayka1270 | Pixabay Content License | https://pixabay.com/videos/id-10120/ |
+| pixabay | skincare  cleansing  face  facial-treatment  beauty  spa  es | lhernandezph502 | Pixabay Content License | https://pixabay.com/videos/id-204214/ |
+| pixabay | steak  beef  meat  dinner  dining  dining-table  plate  knif | StefWithAnF | Pixabay Content License | https://pixabay.com/videos/id-14394/ |
+| pixabay | harvest  combine harvester  agriculture  field  grain  cerea | Thomas-Ritter | Pixabay Content License | https://pixabay.com/videos/id-86120/ |
+| pixabay | tulip  flower  field  farm  spring  aerial  drone  landscape | Matthias_Groeneveld | Pixabay Content License | https://pixabay.com/videos/id-161807/ |
+| pexels |  | Noor Zaman | Pexels License | https://www.pexels.com/video/twilight-road-scene-with-passing-vehicles-39241045/ |
+| pexels |  | Dominik Zítka | Pexels License | https://www.pexels.com/video/colorful-neon-tunnel-with-family-at-night-31687956/ |
+| pexels |  | Pixabay | Pexels License | https://www.pexels.com/video/time-lapse-video-of-highway-cars-854615/ |
+| pixabay | coffee bean  roasted coffee  coffee grinder  espresso machin | Pentapfel | Pixabay Content License | https://pixabay.com/videos/id-72492/ |
+| pixabay | coffee  cafe  espresso machine  coffee cup  counter  interio | BackgroundsCHAIR | Pixabay Content License | https://pixabay.com/videos/id-200260/ |
+| pexels |  | KoolShooters | Pexels License | https://www.pexels.com/video/close-up-video-of-a-silly-girl-7327606/ |
+| pixabay | fog  rain  mist  candle  book  cup  armchair  wind chime  po | Joe_hackney | Pixabay Content License | https://pixabay.com/videos/id-130876/ |
+| pixabay | man  speaking  conversation  gesture  wine-glass  outdoor-di | u_ugm5y49j1g | Pixabay Content License | https://pixabay.com/videos/id-370568/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-woman-drinking-water-from-a-glass-on-a-table-4877883/ |
+| pixabay | couple  love  romance  relationship  bedroom  bed  breakfast | Yasir1120 | Pixabay Content License | https://pixabay.com/videos/id-233399/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-woman-caresses-her-neck-6560040/ |
+| pixabay | vinyl record  turntable  record player  spinning  rotation   | Matthias_Groeneveld | Pixabay Content License | https://pixabay.com/videos/id-65390/ |
+| pixabay | library  archive  book  bookshelf  aisle  librarian  man  se | u_8gsy6544ad | Pixabay Content License | https://pixabay.com/videos/id-329307/ |
+| pixabay | law  legal  legislation  statute  regulation  justice  juris | geralt | Pixabay Content License | https://pixabay.com/videos/id-547/ |
+| pexels |  | Burak Bahadır  Büyükkılınç | Pexels License | https://www.pexels.com/video/german-shepherd-walking-in-outdoor-kennel-area-41644664/ |
+| pexels |  | Burak Bahadır  Büyükkılınç | Pexels License | https://www.pexels.com/video/man-contemplating-by-rustic-abandoned-farmhouse-34374700/ |
+| pexels |  | Burak Bahadır  Büyükkılınç | Pexels License | https://www.pexels.com/video/reflective-man-looking-out-window-with-trees-41644064/ |
+| pexels |  | Marian Croitoru | Pexels License | https://www.pexels.com/video/indulge-in-the-romantic-ambiance-of-an-italian-villa-adorned-with-exquisite-wedding-decor-this-stock-footage-captures-the-charm-and-elegance-of-a-dreamy-celebration-amidst-the-scenic-beau-20203962/ |
+| pixabay | fountain  water  park  family  woman  child  play  splash  s | AlexKopeykin | Pixabay Content License | https://pixabay.com/videos/id-40352/ |
+| pexels |  | Ketut Subiyanto | Pexels License | https://www.pexels.com/video/couple-lying-down-on-bed-while-talking-to-each-other-4790646/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/creepy-clown-laughing-and-looking-at-camera-5427405/ |
+| pixabay | Australian dollar  banknote  money  cash  currency  finance  | Joshua_Willson | Pixabay Content License | https://pixabay.com/videos/id-3758/ |
+| pixabay | tulip  flower  flower-field  Netherlands  Alkmaar  spring  a | Quankawa | Pixabay Content License | https://pixabay.com/videos/id-114974/ |
+| pixabay | tulip  flower  tulip field  flower field  aerial  drone  far | Matthias_Groeneveld | Pixabay Content License | https://pixabay.com/videos/id-161818/ |
+| pixabay | woman  colleague  tablet  office  collaboration  technology  | kelvinmedia | Pixabay Content License | https://pixabay.com/videos/id-108640/ |
+| pixabay | ice skating  ice skate  boot  ice  ice rink  winter  sport   | Coverr-Free-Footage | Pixabay Content License | https://pixabay.com/videos/id-2286/ |
+| pixabay | forest  tree  fog  mist  sunbeam  sunlight  woodland  nature | adege | Pixabay Content License | https://pixabay.com/videos/id-227318/ |
+| pexels |  | Efrem C. | Pexels License | https://www.pexels.com/video/farmer-walking-in-field-with-green-boots-37654540/ |
+| pexels |  | Yusuf Yılmaz | Pexels License | https://www.pexels.com/video/aerial-view-of-rustic-farm-with-red-roofs-41041885/ |
+| pixabay | aerial view  drone  Netherlands  Drenthe  countryside  farm  | Matthias_Groeneveld | Pixabay Content License | https://pixabay.com/videos/id-282453/ |
+| pixabay | Bible  tea  cup  steam  prayer  Christianity  religion  wood | Joe_hackney | Pixabay Content License | https://pixabay.com/videos/id-98036/ |
+| pixabay | aerial  drone  overhead  road  rural-road  vehicle  van  dri | tkhondokar | Pixabay Content License | https://pixabay.com/videos/id-213507/ |
+| pexels |  | Marcel R. | Pexels License | https://www.pexels.com/video/lisbon-harbor-sunset-aerial-view-41326253/ |
+| pexels |  | Ricardo Audiovisuais | Pexels License | https://www.pexels.com/video/serene-beach-sunset-with-rolling-waves-29475710/ |
+| pexels |  | Alejandro JV | Pexels License | https://www.pexels.com/video/colorful-beach-umbrellas-on-a-sunny-day-37423865/ |
+| pixabay | corn  maize  corn-cob  boiling  steaming  pot  cooking  food | Engin_Akyurt | Pixabay Content License | https://pixabay.com/videos/id-95108/ |
+| pixabay | dictionary  book  page  page-turning  wind  paper  printed-t | ElenLackner | Pixabay Content License | https://pixabay.com/videos/id-21941/ |
+| pixabay | video camera  camcorder  camera lens  hand  adjustment  zoom | ninosouza | Pixabay Content License | https://pixabay.com/videos/id-24496/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/group-of-friends-talking-while-eating-snacks-6961592/ |
+| pexels |  | Kabiur Rahman  Riyad | Pexels License | https://www.pexels.com/video/silhouettes-on-bridge-at-sunset-in-bangladesh-41357381/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/men-drinking-5530020/ |
+| pixabay | audio compressor  VU meter  audio equipment  recording studi | Bastien86 | Pixabay Content License | https://pixabay.com/videos/id-27467/ |
+| pixabay | man  headphone  listening  audio  music  sound engineer  por | tommyvideo | Pixabay Content License | https://pixabay.com/videos/id-171598/ |
+| pixabay | birthday  candle  number-candle  two  numeral  flame  fire   | Engin_Akyurt | Pixabay Content License | https://pixabay.com/videos/id-145486/ |
+| pexels |  | Tom Shutkin | Pexels License | https://www.pexels.com/video/relaxed-evening-indoor-hookah-session-41115763/ |
+| pixabay | fire  flame  firewood  log  burning  heat  ember  wood  fire | Yulia_Repnikova | Pixabay Content License | https://pixabay.com/videos/id-123193/ |
+| pexels |  | Eren Ataselim | Pexels License | https://www.pexels.com/video/gentle-snowfall-on-a-winter-day-30833332/ |
+| pixabay | satellite  space  orbit  Earth  planet  globe  solar-panel   | tommyvideo | Pixabay Content License | https://pixabay.com/videos/id-5377/ |
+| pexels |  | Burak Bahadır  Büyükkılınç | Pexels License | https://www.pexels.com/video/water-dripping-from-a-ceiling-pipe-41644066/ |
+| pexels |  | Luis Quintero | Pexels License | https://www.pexels.com/video/an-old-faucet-2236002/ |
+| pixabay | roadwork  roadwork sign  traffic barrier  road closure  warn | AlexKopeykin | Pixabay Content License | https://pixabay.com/videos/id-40821/ |
+| pixabay | treehouse  wooden cabin  rainforest  rain  lantern  glowing  | Phile-Rain | Pixabay Content License | https://pixabay.com/videos/id-152972/ |
+| pixabay | living room  fireplace  fire  flame  bookshelf  book  sofa   | mrBanerjee6789 | Pixabay Content License | https://pixabay.com/videos/id-154140/ |
+| pixabay | woman  cabin  interior  window  autumn  forest  foliage  con | Shayea_Kim | Pixabay Content License | https://pixabay.com/videos/id-170301/ |
+| pexels |  | Hanna Pad | Pexels License | https://www.pexels.com/video/young-woman-doing-exercise-on-bed-6602891/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/close-up-view-of-woman-waking-up-5983697/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/a-woman-lying-on-her-bed-while-wearing-pajamas-6446126/ |
+| pixabay | corn  maize  corn-cob  kernel  harvest  agriculture  crop  g | Kmeel_com | Pixabay Content License | https://pixabay.com/videos/id-86628/ |
+| pexels |  | Cameron Basson | Pexels License | https://www.pexels.com/video/surfers-walking-along-a-tranquil-beach-at-sunset-41217227/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/man-teaching-a-boy-in-waxing-a-surfboard-6299788/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/men-carrying-surfboards-walking-on-the-beach-6299836/ |
+| pixabay | dolmen  megalith  prehistoric monument  archaeological site  | Matthias_Groeneveld | Pixabay Content License | https://pixabay.com/videos/id-167772/ |
+| pexels |  | Magda Ehlers | Pexels License | https://www.pexels.com/video/man-riding-a-horse-in-an-open-grass-field-3765280/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/a-man-riding-a-horse-8624829/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/man-standing-beside-the-pony-8624827/ |
+| pixabay | Cape Kaliakra  Bulgaria  Black Sea  aerial view  drone  clif | Frabull | Pixabay Content License | https://pixabay.com/videos/id-200446/ |
+| pixabay | man  hiker  walking  backpack  forest  forest-trail  dirt-pa | Matthias_Groeneveld | Pixabay Content License | https://pixabay.com/videos/id-47886/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/couple-hiking-together-5945576/ |
+| pixabay | woman  strawberry  fruit  holding  examining  fresh  red  fo | Eaktas06 | Pixabay Content License | https://pixabay.com/videos/id-149480/ |
+| pexels |  | Ivan S | Pexels License | https://www.pexels.com/video/people-mixing-the-ingredients-5515111/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/person-mixing-eggs-and-flour-6949442/ |
+| pixabay | Earth  hand  seedling  plant  growth  sustainability  enviro | ChristianBodhi | Pixabay Content License | https://pixabay.com/videos/id-34119/ |
+| pixabay | android  robot  post-apocalyptic  wasteland  ruin  city  rub | TonyDias7 | Pixabay Content License | https://pixabay.com/videos/id-275842/ |
+| pixabay | Morocco  Essaouira  souk  medina  shop interior  handicraft  | Natures_Embrace | Pixabay Content License | https://pixabay.com/videos/id-137604/ |
+| pexels |  | Los Muertos Crew | Pexels License | https://www.pexels.com/video/a-person-grabbing-a-chili-pepper-10039774/ |
+| pixabay | escalator  shopping mall  interior  person  crowd  shopping  | Coverr-Free-Footage | Pixabay Content License | https://pixabay.com/videos/id-1016/ |
+| pexels |  | Konstantinos Linardos | Pexels License | https://www.pexels.com/video/a-racing-car-speeding-on-a-dirt-road-at-dusk-15017360/ |
+| pixabay | ferris wheel  architecture  cityscape  downtown  dusk  eveni | Nature-Stock-Footage | Pixabay Content License | https://pixabay.com/videos/id-18386/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/cheerful-mommy-playing-with-toddler-6181416/ |
+| pexels |  | Burak Bahadır  Büyükkılınç | Pexels License | https://www.pexels.com/video/ambient-orchard-scene-with-bountiful-apple-trees-41389644/ |
+| pixabay | pineapple  pineapple-slice  fruit  tropical-fruit  food  fal | motionstock | Pixabay Content License | https://pixabay.com/videos/id-103210/ |
+| pexels |  | ArtHouse Studio | Pexels License | https://www.pexels.com/video/young-people-sitting-around-fire-pit-in-backyard-6017617/ |
+| pexels |  | Mouad Hassari | Pexels License | https://www.pexels.com/video/campfire-in-lush-forest-clearing-36930529/ |
+| pexels |  | addy dajah | Pexels License | https://www.pexels.com/video/close-up-of-burning-wood-fire-11051513/ |
+| pixabay | wineglass  red wine  wine  glass  pouring  liquid  splash  s | Silaeff | Pixabay Content License | https://pixabay.com/videos/id-45978/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-couple-preparing-food-and-pruning-a-plant-7418403/ |
+| pexels |  | Orhan Pergel | Pexels License | https://www.pexels.com/video/a-room-with-a-table-chairs-and-a-rug-27258269/ |
+| pixabay | artificial intelligence  AI  microchip  processor  circuit b | olenchic | Pixabay Content License | https://pixabay.com/videos/id-203986/ |
+| pixabay | woman  prayer  praying  clasped hands  faith  spirituality   | JESUS_is_our_only_HOPE | Pixabay Content License | https://pixabay.com/videos/id-389660/ |
+| pixabay | woman  portrait  close-up  fashion  model  blue-light  cyan- | santosjesus90 | Pixabay Content License | https://pixabay.com/videos/id-185790/ |
+| pixabay | forest  conifer  pine  spruce  tree  sapling  autumn  foliag | Matthias_Groeneveld | Pixabay Content License | https://pixabay.com/videos/id-19400/ |
+| pixabay | candle  pillow  spa  wellness  meditation  relaxation  house | BackgroundsCHAIR | Pixabay Content License | https://pixabay.com/videos/id-207499/ |
+| pixabay | woman  portrait  close-up  brunette  short-hair  face  eye   | Engin_Akyurt | Pixabay Content License | https://pixabay.com/videos/id-79386/ |
+| pexels |  | Burak Bahadır  Büyükkılınç | Pexels License | https://www.pexels.com/video/man-enters-blue-doorway-in-urban-scene-41644062/ |
+| pixabay | rain  wet-street  cobblestone  old-town  historic-architectu | Joe_hackney | Pixabay Content License | https://pixabay.com/videos/id-122300/ |
+| pexels |  | Ron Lach | Pexels License | https://www.pexels.com/video/headshot-portrait-of-boy-lit-by-lights-9783949/ |
+| pexels |  | Engin Akyurt | Pexels License | https://www.pexels.com/video/close-up-video-of-a-woman-s-face-6466355/ |
+| pixabay | programmer  laptop  coding  typing  hand  software developme | blackmarketmusic | Pixabay Content License | https://pixabay.com/videos/id-136268/ |
+| pixabay | coffee  mug  steam  hot-drink  beverage  cup  book  wooden-t | Life-Of-Vids | Pixabay Content License | https://pixabay.com/videos/id-3595/ |
+| pexels |  | Ahmed ؜ | Pexels License | https://www.pexels.com/video/refreshing-cold-beverage-with-ice-40403180/ |
+| pixabay | beer  alcohol  bar  pub  beverage  cup  foam  glass  thirst  | Engin_Akyurt | Pixabay Content License | https://pixabay.com/videos/id-24916/ |
+| pixabay | icicle  ice  frost  winter  cold  frozen  stream  water  flo | adege | Pixabay Content License | https://pixabay.com/videos/id-252819/ |
+| pixabay | bride  wedding  woman  wedding-dress  curtain  window  openi | hatimadafah | Pixabay Content License | https://pixabay.com/videos/id-110492/ |
+| pixabay | breakfast  food  table  meal  fruit  orange  toast  bread  b | flutie8211 | Pixabay Content License | https://pixabay.com/videos/id-312856/ |
+| pexels |  | Talha Uğuz | Pexels License | https://www.pexels.com/video/horseback-riding-in-scenic-rocky-landscape-34889552/ |
+| pexels |  | Herve Traisnel | Pexels License | https://www.pexels.com/video/horses-3-19130349/ |
+| pexels |  | Zeynep Sude  Emek | Pexels License | https://www.pexels.com/video/a-man-in-a-cowboy-hat-rides-a-horse-at-sunset-26625196/ |
