@@ -34337,3 +34337,123 @@
 | pexels |  | Monstera Production | Pexels License | https://www.pexels.com/video/a-woman-sweeping-the-floor-5356941/ |
 | pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/person-delivering-a-package-7835657/ |
 | pexels |  | Erkan Avanoğlu | Pexels License | https://www.pexels.com/video/a-man-loading-cargos-in-a-cargo-truck-4855587/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/a-woman-taking-photos-of-the-food-while-another-woman-is-sitting-and-waiting-6327118/ |
+| pexels |  | Jep Gambardella | Pexels License | https://www.pexels.com/video/couple-looking-at-the-menu-5101157/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/a-man-handing-a-document-and-pen-to-a-woman-7426417/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/aerial-view-of-lush-english-garden-and-castle-grounds-39229066/ |
+| pexels |  | Rahime Gül | Pexels License | https://www.pexels.com/video/close-up-of-pink-oleander-flowers-in-sunlight-38903488/ |
+| pixabay | watering can  watering  garden  gardening  geranium  flower  | Coverr-Free-Footage | Pixabay Content License | https://pixabay.com/videos/id-10804/ |
+| pexels |  | Polina Tankilevitch | Pexels License | https://www.pexels.com/video/mother-and-daughter-on-a-video-call-using-a-laptop-6073801/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/a-realtor-handing-a-key-to-a-man-8726911/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/realtor-with-his-clients-8814517/ |
+| pexels |  | Yaroslav Shuraev | Pexels License | https://www.pexels.com/video/a-woman-holding-an-incesnce-6792564/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/people-standing-in-front-of-a-food-truck-5920179/ |
+| pexels |  | KoolShooters | Pexels License | https://www.pexels.com/video/a-person-holding-a-plate-9736770/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/elderly-man-sitting-on-the-floor-while-playing-a-board-game-6970335/ |
+| pexels |  | Rohan Batra | Pexels License | https://www.pexels.com/video/aerial-view-of-road-construction-in-india-40686513/ |
+| pexels |  | alleksana | Pexels License | https://www.pexels.com/video/a-person-putting-mushrooms-on-a-plate-5950768/ |
+| pexels |  | Tri Bo | Pexels License | https://www.pexels.com/video/hand-garnishing-dish-with-fresh-red-chilies-40347009/ |
+| pexels |  | kaboompics | Pexels License | https://www.pexels.com/video/person-slicing-a-food-4238262/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/person-lighting-a-lighter-on-the-belt-6661921/ |
+| pexels |  | Vlada Karpovich | Pexels License | https://www.pexels.com/video/a-man-tracing-a-template-onto-the-leather-4452786/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/man-using-laptop-while-working-7580446/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/aerial-view-of-the-basilica-of-saints-cosmas-and-damian-in-alberobello-italy-15547408/ |
+| pexels |  | Los Muertos Crew | Pexels License | https://www.pexels.com/video/close-up-of-woman-with-face-painting-14318237/ |
+| pexels |  | Earth Photart | Pexels License | https://www.pexels.com/video/charming-blue-alleys-of-chefchaouen-morocco-34755702/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/aerial-view-of-modern-office-building-in-chattanooga-33241042/ |
+| pexels |  | Stephen Pierce | Pexels License | https://www.pexels.com/video/shot-of-a-us-flag-waving-on-top-of-a-football-field-6982416/ |
+| pexels |  | Thirdman | Pexels License | https://www.pexels.com/video/woman-dancing-casually-while-drinking-water-7218657/ |
+| pexels |  | Faisal Ibne Kalam | Pexels License | https://www.pexels.com/video/bustling-market-scene-in-south-asia-41338718/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/slicing-a-watermelon-for-the-customer-3978651/ |
+| pixabay | funchal  madeira  portugal  city  people  daylight  building | Matthias_Groeneveld | Pixabay Content License | https://pixabay.com/videos/id-126840/ |
+| pexels |  | PNW Production | Pexels License | https://www.pexels.com/video/a-happy-man-talking-while-using-a-laptop-8275856/ |
+| pexels |  | fauxels | Pexels License | https://www.pexels.com/video/two-woman-talking-while-walking-in-an-aisle-3044784/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/man-following-her-boss-8344920/ |
+| pexels |  | D Goug | Pexels License | https://www.pexels.com/video/construction-site-with-bulldozer-operating-39988417/ |
+| pexels |  | Tom Jurman | Pexels License | https://www.pexels.com/video/off-road-adventure-with-motorbike-on-dirt-path-38288387/ |
+| pexels |  | Braeson Holland | Pexels License | https://www.pexels.com/video/bird-s-eye-view-of-a-farm-field-5466910/ |
+| pexels |  | Diva Plavalaguna | Pexels License | https://www.pexels.com/video/close-up-shot-of-happy-men-6194804/ |
+| pexels |  | Kindel Media | Pexels License | https://www.pexels.com/video/a-family-embracing-together-while-smiling-at-the-camera-8551305/ |
+| pexels |  | KoolShooters | Pexels License | https://www.pexels.com/video/a-woman-with-a-short-hair-9736915/ |
+| pixabay | church  stained-glass  window  glass  religious  Christianit | caelan | Pixabay Content License | https://pixabay.com/videos/id-46348/ |
+| pexels |  | KoolShooters | Pexels License | https://www.pexels.com/video/girl-holding-doughnuts-7329051/ |
+| pexels |  | Colin Jones | Pexels License | https://www.pexels.com/video/the-nebula-in-space-with-blue-and-orange-clouds-27440647/ |
+| pexels |  | Sambhaji Gaikwad | Pexels License | https://www.pexels.com/video/vintage-typewriter-animation-keep-smiling-34815933/ |
+| pexels |  | Bonus Studio | Pexels License | https://www.pexels.com/video/people-preparing-food-on-the-outdoors-5032255/ |
+| pexels |  | LayG Traveller | Pexels License | https://www.pexels.com/video/street-vendor-prepares-traditional-dumplings-39429031/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/colleagues-eating-noodles-during-breaktime-8102986/ |
+| pixabay | road works  construction site  street  bypass  detour  block | Life-Of-Vids | Pixabay Content License | https://pixabay.com/videos/id-270/ |
+| pexels |  | Liza Summer | Pexels License | https://www.pexels.com/video/woman-with-afro-hair-staring-at-a-woman-6381258/ |
+| pexels |  | Budgeron Bach | Pexels License | https://www.pexels.com/video/people-holding-hands-while-walking-6521449/ |
+| pexels |  | RECALL FROM THE FUTURE  :) | Pexels License | https://www.pexels.com/video/bustling-flower-market-in-kerala-india-34905725/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/people-working-at-the-office-7593578/ |
+| pexels |  | Gustavo Fring | Pexels License | https://www.pexels.com/video/coworkers-brainstorming-in-the-conference-room-6285665/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/a-man-reading-braille-6964590/ |
+| pexels |  | Tom Fisk | Pexels License | https://www.pexels.com/video/wooden-buildings-and-wind-turbine-11958395/ |
+| pexels |  | Altaf Shah | Pexels License | https://www.pexels.com/video/drone-footage-of-an-agricultural-land-9303854/ |
+| pexels |  | Federico Molina | Pexels License | https://www.pexels.com/video/aerial-night-view-of-cityscape-illuminated-with-lights-40437625/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/carpenters-using-laptop-6789914/ |
+| pexels |  | ArtHouse Studio | Pexels License | https://www.pexels.com/video/back-view-of-a-man-7686712/ |
+| pexels |  | Burak Bahadır  Büyükkılınç | Pexels License | https://www.pexels.com/video/skilled-craftsman-cutting-wood-with-bandsaw-35323768/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/person-talking-at-a-conference-8716444/ |
+| pexels |  | Felicity Tai | Pexels License | https://www.pexels.com/video/people-having-business-meeting-7953575/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/an-upset-man-breaking-a-wooden-letter-6670606/ |
+| pexels |  | Budgeron Bach | Pexels License | https://www.pexels.com/video/a-young-man-resting-alone-on-a-wooden-bench-5156196/ |
+| pexels |  | Ali  Alcántara | Pexels License | https://www.pexels.com/video/a-man-sitting-on-a-bench-in-front-of-a-field-17966200/ |
+| pexels |  | kaboompics | Pexels License | https://www.pexels.com/video/a-scientist-putting-a-binder-on-a-shelf-8539782/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/a-woman-writing-braille-on-a-whiteboard-6964488/ |
+| pexels |  | Yan Krukau | Pexels License | https://www.pexels.com/video/colleagues-having-meeting-7792332/ |
+| pexels |  | Street Donkey | Pexels License | https://www.pexels.com/video/footage-of-the-river-in-the-forest-4398663/ |
+| pexels |  | 대정 김 | Pexels License | https://www.pexels.com/video/people-walking-on-bridge-11567910/ |
+| pexels |  | Adriaan Westra | Pexels License | https://www.pexels.com/video/serene-foggy-lake-and-curved-boardwalk-aerial-view-40731385/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/a-man-and-woman-talking-while-looking-at-the-documents-8298340/ |
+| pexels |  | Khanh Hoang Minh 2 | Pexels License | https://www.pexels.com/video/a-man-is-working-on-a-machine-in-a-sand-pit-19115718/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/athletic-team-having-a-photo-shoot-outdoors-5319444/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/low-angle-shot-of-ice-hockey-players-huddling-6848061/ |
+| pexels |  | Jose Lorenzo Muñoz | Pexels License | https://www.pexels.com/video/video-of-a-lamb-on-field-6213727/ |
+| pexels |  | Videas Cl | Pexels License | https://www.pexels.com/video/a-tractor-is-driving-through-a-field-of-hay-25975325/ |
+| pexels |  | Boti Von | Pexels License | https://www.pexels.com/video/aerial-view-of-sunflower-field-at-golden-hour-33087075/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/elderly-man-working-at-home-6970372/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/man-bored-while-working-on-laptop-10374906/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/woman-using-a-laptop-and-drinking-in-a-mug-6406080/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/women-working-together-8102825/ |
+| pexels |  | Yan Krukau | Pexels License | https://www.pexels.com/video/young-men-at-a-gaming-tournament-9071405/ |
+| pixabay | photographer  man  camera  digital camera  DSLR camera  came | ninosouza | Pixabay Content License | https://pixabay.com/videos/id-189979/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/group-of-people-working-on-project-5923494/ |
+| pexels |  | Yan Krukau | Pexels License | https://www.pexels.com/video/coworkers-celebrating-at-the-office-7791920/ |
+| pexels |  | ANTONI SHKRABA production | Pexels License | https://www.pexels.com/video/people-working-at-the-office-8685432/ |
+| pexels |  | celal keser | Pexels License | https://www.pexels.com/video/construction-site-with-worker-and-dump-truck-41028739/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/male-dancer-spinning-and-posing-8713949/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/a-man-signing-a-contract-7735487/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/women-remote-working-in-a-coffee-shop-8639264/ |
+| pexels |  | Tom Shutkin | Pexels License | https://www.pexels.com/video/street-life-in-a-vibrant-asian-market-41473138/ |
+| pexels |  | Norma Mortenson | Pexels License | https://www.pexels.com/video/man-delivering-pizza-contactless-4169882/ |
+| pexels |  | Airam Dato-on | Pexels License | https://www.pexels.com/video/bustling-market-scene-in-metro-manila-36024523/ |
+| pexels |  | Özgür Sürmeli | Pexels License | https://www.pexels.com/video/casual-office-meeting-at-computer-desk-36893199/ |
+| pexels |  | PNW Production | Pexels License | https://www.pexels.com/video/woman-holding-and-looking-at-pictures-9218237/ |
+| pexels |  | Ümit Tektaş | Pexels License | https://www.pexels.com/video/outdoor-construction-site-with-workers-41276995/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/people-doing-hand-gestures-7130214/ |
+| pexels |  | Hanna Pad | Pexels License | https://www.pexels.com/video/two-hands-holding-together-8055710/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/an-asian-family-staying-together-at-home-5998011/ |
+| pexels |  | MART  PRODUCTION | Pexels License | https://www.pexels.com/video/a-man-using-a-vacuum-7641368/ |
+| pexels |  | MART  PRODUCTION | Pexels License | https://www.pexels.com/video/a-man-fixing-his-bed-7641367/ |
+| pexels |  | Anna Shvets | Pexels License | https://www.pexels.com/video/a-man-using-a-sewing-machine-5759089/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/man-using-a-chisel-4957780/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/people-busy-working-in-the-office-8102897/ |
+| pexels |  | Lisandro G Aguilar | Pexels License | https://www.pexels.com/video/serving-lager-4426550/ |
+| pexels |  | ROMAN ODINTSOV | Pexels License | https://www.pexels.com/video/a-person-holding-a-jigger-while-pouring-liquid-on-a-shaker-7593526/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-man-mixing-drinks-using-a-stainless-shaker-8941862/ |
+| pexels |  | SweeMing YOUNG | Pexels License | https://www.pexels.com/video/aerial-view-of-overgrown-field-and-pathway-28863129/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/drone-footage-of-a-family-walking-on-mountain-8346124/ |
+| pexels |  | Martina Tomšič | Pexels License | https://www.pexels.com/video/woman-walking-and-skipping-in-sand-piles-with-a-dog-following-her-6861069/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/man-drinking-whiskey-9198377/ |
+| pexels |  | Thirdman | Pexels License | https://www.pexels.com/video/man-wearing-face-mask-ordering-at-a-coffee-shop-8936503/ |
+| pexels |  | Anastasia  Shuraeva | Pexels License | https://www.pexels.com/video/grandmother-and-granddaughter-spending-time-together-5705019/ |
+| pexels |  | FÁBIO REIS DE ABREU (PORTUGA) | Pexels License | https://www.pexels.com/video/uma-tampinha-plastica-sendo-recolhida-18150094/ |
+| pexels |  | Los Muertos Crew | Pexels License | https://www.pexels.com/video/baby-turtles-crawling-on-the-sand-10041562/ |
+| pexels |  | David Pickup |  Advertising & Marketing  🇬🇧 | Pexels License | https://www.pexels.com/video/aerial-view-of-a-large-estate-with-a-large-house-27682517/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/people-walking-through-an-airport-terminal-with-luggage-19959357/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/people-inside-the-airport-3740038/ |
+| pexels |  | Raphael Kim | Pexels License | https://www.pexels.com/video/traveler-on-moving-walkway-in-modern-airport-36017340/ |
+| pexels |  | Juan Camilo Trujillo  Botero 🇨🇴📸 | Pexels License | https://www.pexels.com/video/aerial-view-of-winding-road-in-scenic-park-40369412/ |
+| pexels |  | Gustavo Fring | Pexels License | https://www.pexels.com/video/people-holding-save-the-planet-and-no-plastic-poster-8829377/ |
