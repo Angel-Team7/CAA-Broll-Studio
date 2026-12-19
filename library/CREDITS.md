@@ -34817,3 +34817,123 @@
 | pexels |  | K | Pexels License | https://www.pexels.com/video/aerial-view-of-urban-community-gathering-in-park-38874664/ |
 | pexels |  | WeStarMoney  Rec | Pexels License | https://www.pexels.com/video/serene-landscape-with-river-and-trees-34941017/ |
 | pexels |  | Engin Akyurt | Pexels License | https://www.pexels.com/video/devastated-forest-landscape-reflects-climate-impact-28689413/ |
+| pexels |  | Matthias Groeneveld | Pexels License | https://www.pexels.com/video/people-running-on-the-beach-at-sunrise-14458143/ |
+| pexels |  | KoolShooters | Pexels License | https://www.pexels.com/video/a-man-stretching-his-leg-on-a-hurdle-8533158/ |
+| pexels |  | Jean  Verschaeren | Pexels License | https://www.pexels.com/video/man-in-black-coat-walking-on-field-13853773/ |
+| pexels |  | Kiwi and Camera | Pexels License | https://www.pexels.com/video/automated-beer-bottle-production-line-in-brewery-38806019/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/women-holding-each-others-hand-8343854/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/a-man-and-a-woman-having-a-conversation-inside-a-conference-room-8716884/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/couple-holding-hands-while-looking-at-each-other-8343442/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/a-woman-looking-out-the-window-8775553/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/little-girl-looking-out-the-window-6183073/ |
+| pixabay | canal  boat  house  village  Netherlands  Giethoorn  aerial  | Matthias_Groeneveld | Pixabay Content License | https://pixabay.com/videos/id-227046/ |
+| pexels |  | Ketut Subiyanto | Pexels License | https://www.pexels.com/video/man-and-woman-jogging-5034574/ |
+| pexels |  | MART  PRODUCTION | Pexels License | https://www.pexels.com/video/two-businesswomen-talking-outdoors-8121191/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/group-of-friends-on-an-iron-bridge-5244445/ |
+| pexels |  | Andy Barbour | Pexels License | https://www.pexels.com/video/woman-looking-at-camera-and-blinking-5336774/ |
+| pexels |  | Nicole Michalou | Pexels License | https://www.pexels.com/video/group-of-people-in-a-christmas-gathering-5754813/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/a-boy-giving-a-potted-plat-to-his-mother-8050777/ |
+| pexels |  | Dr. Mohammad  Hoque | Pexels License | https://www.pexels.com/video/rural-farm-building-reflection-in-quiet-pond-32063955/ |
+| pexels |  | Braeson Holland | Pexels License | https://www.pexels.com/video/drone-video-of-silos-and-barns-under-a-cloudy-sky-13529947/ |
+| pexels |  | Piotr Wojnowski | Pexels License | https://www.pexels.com/video/aerial-night-view-of-small-town-with-illuminated-streets-31182418/ |
+| pexels |  | Nothing Ahead | Pexels License | https://www.pexels.com/video/man-making-a-facial-expression-4954377/ |
+| pexels |  | ArtHouse Studio | Pexels License | https://www.pexels.com/video/extreme-close-up-of-an-eye-opening-and-closing-7229591/ |
+| pexels |  | José Lizardo | Pexels License | https://www.pexels.com/video/extreme-close-up-shot-of-a-person-wearing-mask-4982591/ |
+| pexels |  | Burak Bahadır  Büyükkılınç | Pexels License | https://www.pexels.com/video/silhouetted-figures-in-nighttime-forest-scene-34659660/ |
+| pixabay | female-doctor  pediatrician  child  boy  patient  stethoscop | Hassas_Arts | Pixabay Content License | https://pixabay.com/videos/id-49808/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/close-up-video-of-a-hand-using-a-marker-pen-6432884/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/person-writing-on-paper-9063504/ |
+| pixabay | zombie  female character  red hair  long hair  back view  st | NickiAnimations | Pixabay Content License | https://pixabay.com/videos/id-101824/ |
+| pexels |  | ROMAN ODINTSOV | Pexels License | https://www.pexels.com/video/a-woman-drinking-tea-at-home-7592581/ |
+| pexels |  | Ivan S | Pexels License | https://www.pexels.com/video/a-man-walking-by-a-big-window-8496807/ |
+| pexels |  | Özgür Sürmeli | Pexels License | https://www.pexels.com/video/silhouette-of-a-person-by-a-window-indoors-35356565/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/two-women-talking-business-5717542/ |
+| pexels |  | Jack Sparrow | Pexels License | https://www.pexels.com/video/a-woman-in-a-video-call-while-having-snack-5977264/ |
+| pexels |  | MART  PRODUCTION | Pexels License | https://www.pexels.com/video/businesswomen-working-in-the-office-7643326/ |
+| pexels |  | 素材王国 Footage Kingdom | Pexels License | https://www.pexels.com/video/man-in-hood-reading-12463590/ |
+| pexels |  | Los Muertos Crew | Pexels License | https://www.pexels.com/video/a-woman-writing-about-a-book-7260660/ |
+| pexels |  | Ron Lach | Pexels License | https://www.pexels.com/video/woman-fell-asleep-on-the-table-while-working-8086498/ |
+| pixabay | woman  applause  clapping  window  balcony  apartment  build | lauraunpiinguino | Pixabay Content License | https://pixabay.com/videos/id-35025/ |
+| pixabay | Earth  globe  planet  world  hand  palm  business-suit  rota | TBIT | Pixabay Content License | https://pixabay.com/videos/id-2188/ |
+| pixabay | hand  gesture  handclasp  holding-hands  touch  connection   | Anilsharma26 | Pixabay Content License | https://pixabay.com/videos/id-105758/ |
+| pexels |  | Anna Shvets | Pexels License | https://www.pexels.com/video/people-woman-books-macbook-pro-5493076/ |
+| pexels |  | Thirdman | Pexels License | https://www.pexels.com/video/a-woman-using-a-laptop-8011363/ |
+| pexels |  | KoolShooters | Pexels License | https://www.pexels.com/video/video-of-a-woman-smiling-6628116/ |
+| pexels |  | Martina Tomšič | Pexels License | https://www.pexels.com/video/woman-hiking-with-a-dog-8608625/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/woman-jogging-in-a-park-8456941/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/elderly-person-exercising-outdoors-8636886/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/men-shaking-hands-at-a-meeting-9365452/ |
+| pexels |  | Antoni Shkraba | Pexels License | https://www.pexels.com/video/man-and-woman-working-in-a-office-7165705/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/friends-playing-beer-pong-6806101/ |
+| pexels |  | kaboompics | Pexels License | https://www.pexels.com/video/woman-talking-on-her-phone-4531587/ |
+| pixabay | computer keyboard  typing  hand  woman  finger  black nail p | berealistic7 | Pixabay Content License | https://pixabay.com/videos/id-12794/ |
+| pixabay | writing  hand  pen  ballpoint pen  paper  handwriting  note  | u_ptap8vcm8a | Pixabay Content License | https://pixabay.com/videos/id-170117/ |
+| pixabay | rush  business  work  professional  background  hurry  perso | blackmarketmusic | Pixabay Content License | https://pixabay.com/videos/id-251222/ |
+| pexels |  | Vitaly Gariev | Pexels License | https://www.pexels.com/video/close-up-portrait-with-vibrant-lighting-39758764/ |
+| pexels |  | Ketut Subiyanto | Pexels License | https://www.pexels.com/video/a-woman-wiping-her-tears-4587905/ |
+| pixabay | laptop  typing  hand  keyboard  computer  computer mouse  of | blackmarketmusic | Pixabay Content License | https://pixabay.com/videos/id-136284/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/woman-writing-in-notebook-7490444/ |
+| pexels |  | Yaroslav Shuraev | Pexels License | https://www.pexels.com/video/woman-using-bath-bomb-while-bathing-6810940/ |
+| pexels |  | Михаил Косолапович | Pexels License | https://www.pexels.com/video/massage-therapist-massaging-woman-11492239/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/floor-being-mopped-6195524/ |
+| pexels |  | utopia 36 | Pexels License | https://www.pexels.com/video/close-up-of-a-person-typing-on-a-laptop-and-using-a-smartphone-12283369/ |
+| pixabay | smartphone  mobile phone  cellphone  texting  text message   | conte_public | Pixabay Content License | https://pixabay.com/videos/id-204526/ |
+| pexels |  | Ivan S | Pexels License | https://www.pexels.com/video/a-woman-meditating-at-home-7191270/ |
+| pexels |  | Сергей | Pexels License | https://www.pexels.com/video/woman-pouring-a-cocktail-on-a-glass-6654965/ |
+| pexels |  | ArtHouse Studio | Pexels License | https://www.pexels.com/video/a-bartender-pouring-a-shot-of-vermouth-in-a-glass-with-ice-7219295/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-person-pouring-ice-into-a-glass-4667112/ |
+| pexels |  | Ba Tik | Pexels License | https://www.pexels.com/video/a-woman-behind-the-wall-looking-at-the-camera-3753689/ |
+| pexels |  | Ashish Jatiani | Pexels License | https://www.pexels.com/video/vibrant-hanging-basket-with-acalypha-flowers-40057571/ |
+| pixabay | Christmas  woman  Christmas tree  decoration  Christmas orna | Amorn_mimi | Pixabay Content License | https://pixabay.com/videos/id-186533/ |
+| pixabay | spaghetti  pasta  woman  white hair  eating  fork  tomato sa | malik81 | Pixabay Content License | https://pixabay.com/videos/id-158597/ |
+| pixabay | pumpkin  vegetables  harvest  a vegetable  autumn  nature  f | krzys16 | Pixabay Content License | https://pixabay.com/videos/id-12498/ |
+| pexels |  | Salih Sezgen | Pexels License | https://www.pexels.com/video/man-working-late-at-desk-in-cozy-home-office-38908710/ |
+| pexels |  | Kiwi and Camera | Pexels License | https://www.pexels.com/video/university-students-collaborating-in-computer-lab-39080394/ |
+| pexels |  | Max Medyk | Pexels License | https://www.pexels.com/video/business-conference-16873592/ |
+| pexels |  | Emrul Kausar Emon | Pexels License | https://www.pexels.com/video/bangkok-airport-trolley-queue-in-terminal-39290131/ |
+| pexels |  | Vlada Karpovich | Pexels License | https://www.pexels.com/video/man-in-the-airport-taking-photo-8046399/ |
+| pexels |  | Damrongsak Sattabut | Pexels License | https://www.pexels.com/video/people-waiting-in-baggage-claim-12087939/ |
+| pixabay | nha trang  traffic  bike  people  street  vietnam  asia  tra | sharaed | Pixabay Content License | https://pixabay.com/videos/id-35835/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/books-office-computer-interior-4170231/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/a-boy-coloring-his-drawing-on-a-notepad-6183156/ |
+| pexels |  | LayG Traveller | Pexels License | https://www.pexels.com/video/bustling-chinese-restaurant-at-night-38287109/ |
+| pexels |  | SHEMÁ    . | Pexels License | https://www.pexels.com/video/engaged-students-attending-classroom-lecture-32113820/ |
+| pexels |  | kaboompics | Pexels License | https://www.pexels.com/video/a-woman-applying-a-lipstick-7311590/ |
+| pexels |  | Kiwi and Camera | Pexels License | https://www.pexels.com/video/diverse-group-attending-outdoor-event-39004798/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/paramedics-entering-an-ambulance-van-8943640/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/people-entering-a-conference-room-8716446/ |
+| pexels |  | olia danilevich | Pexels License | https://www.pexels.com/video/a-woman-presenting-documents-5311281/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/birthday-celebration-of-younger-sibling-7254285/ |
+| pexels |  | Ron Lach | Pexels License | https://www.pexels.com/video/a-religious-woman-lighting-a-candle-in-a-church-10627041/ |
+| pexels |  | Connor Scott McManus | Pexels License | https://www.pexels.com/video/a-view-of-the-outside-through-a-window-18500568/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/video-of-a-blurred-lights-6443880/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/a-sommelier-meeting-people-8764340/ |
+| pixabay | fireplace  flame  restaurant  dining room  table  tablecloth | Krikas | Pixabay Content License | https://pixabay.com/videos/id-141253/ |
+| pexels |  | PNW Production | Pexels License | https://www.pexels.com/video/pair-of-rings-on-top-of-love-letters-8997516/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-pen-and-notebook-on-a-table-with-a-guitar-4708935/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/a-woman-writing-on-a-birthday-card-5529463/ |
+| pexels |  | Ketut Subiyanto | Pexels License | https://www.pexels.com/video/a-person-pouring-milk-into-a-cup-of-coffee-4377325/ |
+| pexels |  | Airam Dato-on | Pexels License | https://www.pexels.com/video/artisan-pour-over-coffee-brewing-techniques-40047520/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/a-coffee-machine-is-being-used-to-make-coffee-26986953/ |
+| pexels |  | Project 633 | Pexels License | https://www.pexels.com/video/bible-in-hebrew-12896155/ |
+| pexels |  | Thirdman | Pexels License | https://www.pexels.com/video/group-of-people-in-mask-rubbing-elbows-as-a-greeting-5961047/ |
+| pexels |  | Ivan S | Pexels License | https://www.pexels.com/video/people-passing-a-sticky-note-8125998/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/a-man-reading-while-in-his-clinic-6763239/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/healthcare-workers-talking-6130025/ |
+| pexels |  | kaboompics | Pexels License | https://www.pexels.com/video/doctor-and-nurse-discussing-6631455/ |
+| pexels |  | Alena Darmel | Pexels License | https://www.pexels.com/video/a-realtor-explaining-documents-to-his-client-7646683/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/woman-doing-dumbbell-curl-6390394/ |
+| pexels |  | MART  PRODUCTION | Pexels License | https://www.pexels.com/video/a-woman-drinking-water-7884000/ |
+| pexels |  | Antoni Shkraba | Pexels License | https://www.pexels.com/video/a-nurse-putting-the-vase-on-the-table-and-getting-the-patient-s-cup-7475245/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/person-inserting-a-dextrose-injection-on-a-patient-6687719/ |
+| pexels |  | Thirdman | Pexels License | https://www.pexels.com/video/woman-taking-blood-from-a-person-using-a-syringe-7659143/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/women-stroking-their-baby-bump-5853844/ |
+| pexels |  | Nothing Ahead | Pexels License | https://www.pexels.com/video/dramatic-cloudscape-with-blue-overtones-40305032/ |
+| pexels |  | KATRIN  BOLOVTSOVA | Pexels License | https://www.pexels.com/video/man-turning-off-a-phone-alarm-went-back-to-sleep-4052920/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/an-elderly-woman-looking-around-at-a-grocery-store-8420771/ |
+| pexels |  | Cedric Fauntleroy | Pexels License | https://www.pexels.com/video/dentist-checking-her-patient-4489256/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/happy-elderly-woman-showing-appreciation-as-a-customer-8830804/ |
+| pixabay | woman  face mask  surgical mask  medical mask  blue  protect | Engin_Akyurt | Pixabay Content License | https://pixabay.com/videos/id-34803/ |
+| pexels |  | Ron Lach | Pexels License | https://www.pexels.com/video/ceremony-of-baptism-at-orthodox-church-10634732/ |
+| pexels |  | Almas | Pexels License | https://www.pexels.com/video/close-up-on-quran-in-arabic-10661535/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/man-with-prosthesis-exercising-while-a-female-spots-him-6111019/ |
