@@ -36977,3 +36977,123 @@
 | pexels |  | LayG Traveller | Pexels License | https://www.pexels.com/video/scenic-stone-bridge-in-hangzhou-china-40123016/ |
 | pexels |  | Jay's Photography | Pexels License | https://www.pexels.com/video/medevial-bridge-27911200/ |
 | pixabay | canal  drone  aerial  lock  barge  waterway  navigation  gre | Matthias_Groeneveld | Pixabay Content License | https://pixabay.com/videos/id-370693/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/a-fencer-practicing-on-a-dummy-6536658/ |
+| pexels |  | Ahmet Kurt | Pexels License | https://www.pexels.com/video/dynamic-indoor-fencing-match-in-gym-28753011/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/men-playing-table-football-6804650/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/girl-model-young-face-4153811/ |
+| pexels |  | ArtHouse Studio | Pexels License | https://www.pexels.com/video/person-in-a-stripped-hammock-5114834/ |
+| pexels |  | Los Muertos Crew | Pexels License | https://www.pexels.com/video/an-elderly-woman-using-a-laptop-7261083/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/elderly-man-using-a-laptop-while-sitting-on-sofa-5708839/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-person-putting-tape-on-a-picture-in-an-album-6132795/ |
+| pexels |  | SALAR ♛ | Pexels License | https://www.pexels.com/video/aerial-view-of-snow-covered-frozen-lake-29513396/ |
+| pexels |  | Philipp Kappler | Pexels License | https://www.pexels.com/video/aerial-view-of-scenic-dam-and-river-bend-37533776/ |
+| pexels |  | Sergey Guk | Pexels License | https://www.pexels.com/video/berca-mud-volcanoes-aerial-view-in-romania-37556484/ |
+| pexels |  | Gabe Hollis | Pexels License | https://www.pexels.com/video/rain-on-flowers-in-a-barrel-15502783/ |
+| pexels |  | Ch.Suleman Ali | Pexels License | https://www.pexels.com/video/vibrant-spring-flowers-in-full-bloom-outdoors-37336313/ |
+| pexels |  | Be The Observer | Pexels License | https://www.pexels.com/video/black-butterfly-flying-17981352/ |
+| pexels |  | ArtHouse Studio | Pexels License | https://www.pexels.com/video/a-reflection-of-a-hand-in-the-glass-7292664/ |
+| pexels |  | Nothing Ahead | Pexels License | https://www.pexels.com/video/macro-view-of-water-droplets-on-leaf-41766681/ |
+| pexels |  | Polina ⠀ | Pexels License | https://www.pexels.com/video/dropping-petals-on-water-6965643/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-salesperson-selling-a-product-7223593/ |
+| pexels |  | SHVETS production | Pexels License | https://www.pexels.com/video/eggplants-on-a-purple-background-7198797/ |
+| pexels |  | Yaroslav Shuraev | Pexels License | https://www.pexels.com/video/a-person-holding-cherries-8845149/ |
+| pexels |  | Vietnam Street Food TV | Pexels License | https://www.pexels.com/video/preparing-authentic-vietnamese-street-food-30319061/ |
+| pexels |  | PinkWitch 诸葛筱暖 | Pexels License | https://www.pexels.com/video/woman-pouring-cosmetic-on-mirror-10097635/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/putting-herbs-and-spices-into-a-boiling-pot-5491478/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/foods-prepared-on-persian-new-year-7157385/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/drone-view-of-the-basilica-of-saints-cosmas-and-damian-in-alberobello-italy-15547409/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/white-architecture-of-seaside-city-12575768/ |
+| pexels |  | JIUN-JE LIN | Pexels License | https://www.pexels.com/video/aerial-view-of-traditional-asian-temple-and-surroundings-34372704/ |
+| pexels |  | Jacob Ure | Pexels License | https://www.pexels.com/video/aerial-view-of-tranquil-ocean-waves-40617929/ |
+| pexels |  | Porfirio  Trinidad Matos | Pexels License | https://www.pexels.com/video/scenery-of-a-beach-during-daytime-5210825/ |
+| pexels |  | Cameron Basson | Pexels License | https://www.pexels.com/video/surfers-riding-waves-at-sunset-on-ocean-beach-41217222/ |
+| pexels |  | ROMAN ODINTSOV | Pexels License | https://www.pexels.com/video/macro-shot-of-ice-cubes-in-the-drinking-glass-7593544/ |
+| pexels |  | aidin gheshlaghi | Pexels License | https://www.pexels.com/video/a-person-preparing-a-glass-of-coffee-soda-16612913/ |
+| pexels |  | Be The Observer | Pexels License | https://www.pexels.com/video/sparkling-blueberry-water-17967514/ |
+| pexels |  | Ammad Rasool | Pexels License | https://www.pexels.com/video/a-man-walking-down-a-dirt-road-in-the-woods-26964861/ |
+| pexels |  | Travelling Tourist | Pexels License | https://www.pexels.com/video/scenic-country-path-in-springtime-37492555/ |
+| pexels |  | K | Pexels License | https://www.pexels.com/video/a-property-abandoned-of-gardening-activities-3701083/ |
+| pixabay | astronaut  spacesuit  spacecraft  space station  corridor  p | AdisResic | Pixabay Content License | https://pixabay.com/videos/id-218784/ |
+| pixabay | church  stained-glass  window  cathedral  colorful  religiou | caelan | Pixabay Content License | https://pixabay.com/videos/id-36992/ |
+| pexels |  | Polina ⠀ | Pexels License | https://www.pexels.com/video/a-plate-of-figs-and-stacked-pancakes-5430809/ |
+| pexels |  | Tuti Isnawati | Pexels License | https://www.pexels.com/video/traditional-cheese-making-in-rustic-setting-40961874/ |
+| pixabay | camera  vintage  film camera  medium format  photography  ph | FlickrVideos | Pixabay Content License | https://pixabay.com/videos/id-245/ |
+| pexels |  | PNW Production | Pexels License | https://www.pexels.com/video/a-woman-sitting-at-the-table-9218133/ |
+| pixabay | dollar  money  currency  finance  wealth  cash  banknotes  b | olenchic | Pixabay Content License | https://pixabay.com/videos/id-208082/ |
+| pixabay | hay  bale  round bale  straw  agriculture  farm  barn  stora | Kmeel_com | Pixabay Content License | https://pixabay.com/videos/id-124122/ |
+| pixabay | space  nebula  star  galaxy  cosmos  universe  astronomy  co | Mikkehouse | Pixabay Content License | https://pixabay.com/videos/id-67139/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/woman-looking-a-documents-8061364/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/woman-missing-the-person-in-photo-6943485/ |
+| pexels |  | Ketut Subiyanto | Pexels License | https://www.pexels.com/video/two-people-talking-outdoor-4927024/ |
+| pexels |  | fauxels | Pexels License | https://www.pexels.com/video/a-woman-talking-on-her-phone-on-speaker-when-approached-by-another-woman-3044991/ |
+| pexels |  | Abdullatif Mirza | Pexels License | https://www.pexels.com/video/playful-cats-interacting-outdoors-39562547/ |
+| pixabay | handwriting  notebook  writing  pen  paper  hand  text  mess | krzys16 | Pixabay Content License | https://pixabay.com/videos/id-8851/ |
+| pexels |  | Boris Pavlikovsky | Pexels License | https://www.pexels.com/video/putting-a-pen-on-top-of-a-notebook-5365258/ |
+| pixabay | clock  time  minute  loop  timer  second  timing  watch  ana | asabovebelowloa | Pixabay Content License | https://pixabay.com/videos/id-50803/ |
+| pexels |  | Gênesis Costa | Pexels License | https://www.pexels.com/video/close-up-video-of-a-dirty-styrofoam-net-floats-6185872/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/close-up-shot-of-a-rope-stretching-7678557/ |
+| pexels |  | Edmond Dantès | Pexels License | https://www.pexels.com/video/woman-wearing-hijab-talking-in-a-meeting-8643886/ |
+| pexels |  | fauxels | Pexels License | https://www.pexels.com/video/a-group-of-people-cheer-in-happiness-over-a-good-news-a-woman-breaks-3252776/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/a-man-making-a-business-presentation-7647623/ |
+| pexels |  | Teona Swift | Pexels License | https://www.pexels.com/video/a-woman-sitting-on-the-floor-with-shibori-kit-6841964/ |
+| pexels |  | Magda Ehlers | Pexels License | https://www.pexels.com/video/handweaving-with-loom-and-alpaca-wool-32655896/ |
+| pexels |  | kaboompics | Pexels License | https://www.pexels.com/video/person-working-on-a-loom-6653259/ |
+| pixabay | forest  stream  water  flowing-water  ripple  riverbank  woo | Matthias_Groeneveld | Pixabay Content License | https://pixabay.com/videos/id-189815/ |
+| pixabay | autumn  creek  forest  bridge  stream  rock  water  tree  fo | Joe_hackney | Pixabay Content License | https://pixabay.com/videos/id-84814/ |
+| pixabay | forest  autumn  creek  stream  footbridge  bridge  sunlight  | Joe_hackney | Pixabay Content License | https://pixabay.com/videos/id-137883/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/woman-receiving-gift-from-another-woman-8670752/ |
+| pexels |  | Ron Lach | Pexels License | https://www.pexels.com/video/people-doing-laundry-together-10398422/ |
+| pexels |  | Gustavo Fring | Pexels License | https://www.pexels.com/video/person-on-a-wheelchair-putting-clothes-inside-a-washing-machine-7423606/ |
+| pexels |  | TH-DARK Media | Pexels License | https://www.pexels.com/video/smoke-16488810/ |
+| pexels |  | Olena Dovgopolova | Pexels License | https://www.pexels.com/video/copenhill-18241843/ |
+| pexels |  | Ron Lach | Pexels License | https://www.pexels.com/video/an-orthodox-priest-holding-an-incense-burner-10628377/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/serious-woman-while-typing-6889670/ |
+| pexels |  | kaboompics | Pexels License | https://www.pexels.com/video/a-woman-drinking-coffee-7307815/ |
+| pixabay | laptop  computer  cocktail  mojito  mint  lime  ice  beverag | Engin_Akyurt | Pixabay Content License | https://pixabay.com/videos/id-122495/ |
+| pexels |  | Videas Cl | Pexels License | https://www.pexels.com/video/calm-ocean-waves-lapping-on-rocky-shore-39081626/ |
+| pexels |  | Hassan Ehsan | Pexels License | https://www.pexels.com/video/relaxing-beach-gathering-at-sunset-38535372/ |
+| pexels |  | Rodrigo Vasconcelos Pessanha | Pexels License | https://www.pexels.com/video/beautiful-morning-beachfront-drive-view-40136342/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-couple-on-vacation-7507156/ |
+| pexels |  | Yaroslav Shuraev | Pexels License | https://www.pexels.com/video/woman-looking-through-a-glass-window-8890683/ |
+| pexels |  | Yaroslav Shuraev | Pexels License | https://www.pexels.com/video/female-model-standing-on-the-couch-8090500/ |
+| pixabay | news  newspaper  article  press  media  information  journal | tommyvideo | Pixabay Content License | https://pixabay.com/videos/id-5398/ |
+| pexels |  | Efrem  Efre | Pexels License | https://www.pexels.com/video/aerial-view-of-lisbon-s-praca-do-comercio-41368160/ |
+| pexels |  | Kindel Media | Pexels License | https://www.pexels.com/video/video-of-a-person-s-hand-7298371/ |
+| pexels |  | Anna Shvets | Pexels License | https://www.pexels.com/video/a-person-planting-on-the-glass-pot-5910445/ |
+| pexels |  | Matthias Groeneveld | Pexels License | https://www.pexels.com/video/a-field-of-tulips-with-many-red-and-white-flowers-16681530/ |
+| pexels |  | Matthias Groeneveld | Pexels License | https://www.pexels.com/video/a-field-of-red-tulips-in-the-middle-of-a-field-24801708/ |
+| pexels |  | Kmeel.com Videos | Pexels License | https://www.pexels.com/video/rows-of-colorful-tulips-swaying-in-the-wind-12657354/ |
+| pixabay | man  silhouette  walking  motivation  inspiration  change  p | geralt | Pixabay Content License | https://pixabay.com/videos/id-799/ |
+| pixabay | gift  present  gift box  couple  man  woman  giving  receivi | DtheDelinquent | Pixabay Content License | https://pixabay.com/videos/id-50015/ |
+| pixabay | Christmas  woman  Santa hat  gift  present  giving  smile  C | Amorn_mimi | Pixabay Content License | https://pixabay.com/videos/id-186532/ |
+| pexels |  | Mike Kw | Pexels License | https://www.pexels.com/video/stunning-white-town-church-in-portugal-41559665/ |
+| pexels |  | Luz Calor Som | Pexels License | https://www.pexels.com/video/time-lapse-of-the-milky-way-12043830/ |
+| pexels |  | Colin Jones | Pexels License | https://www.pexels.com/video/stunning-abstract-starfield-in-deep-space-34614295/ |
+| pixabay | train station  traveler  crowd  pedestrian  rolling suitcase | wenjiang715 | Pixabay Content License | https://pixabay.com/videos/id-65384/ |
+| pixabay | street  city  luggage  winter  urban  traffic  people  trave | MuhammadAhmad10 | Pixabay Content License | https://pixabay.com/videos/id-377586/ |
+| pixabay | backpack  zipper  unzippering  hand  turquoise  luggage  bag | HumbertoFotoMX | Pixabay Content License | https://pixabay.com/videos/id-118047/ |
+| pexels |  | Uwe Martin | Pexels License | https://www.pexels.com/video/misty-forest-chapel-in-styria-austria-41760607/ |
+| pixabay | city  Dubrovnik  Croatia  aerial view  drone  coastline  Adr | mirkofirefox1 | Pixabay Content License | https://pixabay.com/videos/id-133553/ |
+| pexels |  | Nature       Feels | Pexels License | https://www.pexels.com/video/canadian-burnet-swaying-by-the-wind-8543771/ |
+| pixabay | bartender  cocktail  mixology  garnish  cocktail preparation | kurt_BID | Pixabay Content License | https://pixabay.com/videos/id-227113/ |
+| pixabay | Giethoorn  Netherlands  canal  boat  house  cottage  village | Matthias_Groeneveld | Pixabay Content License | https://pixabay.com/videos/id-227036/ |
+| pexels |  | Kindel Media | Pexels License | https://www.pexels.com/video/aquatic-plants-swaying-underwater-8823197/ |
+| pexels |  | AP Vibes | Pexels License | https://www.pexels.com/video/a-plant-in-front-of-a-wooden-door-28339276/ |
+| pixabay | tea  cup  give a  breakfast  hot drink  aroma  warmth  taste | MilanWulf | Pixabay Content License | https://pixabay.com/videos/id-8708/ |
+| pexels |  | Tom Jurman | Pexels License | https://www.pexels.com/video/serene-olive-grove-with-motorcycle-passage-36531962/ |
+| pixabay | forest  tree  tree canopy  deciduous  conifer  oak  greenery | Felix-Mittermeier | Pixabay Content License | https://pixabay.com/videos/id-172800/ |
+| pexels |  | utopia 36 | Pexels License | https://www.pexels.com/video/close-up-walk-in-autumn-park-with-leather-29570835/ |
+| pixabay | aerial view  drone  hotel  architecture  cityscape  night  l | D-GM | Pixabay Content License | https://pixabay.com/videos/id-172612/ |
+| pixabay | city  night  aerial  drone  Maspalomas  Gran Canaria  Spain  | Frabull | Pixabay Content License | https://pixabay.com/videos/id-213953/ |
+| pixabay | rocket launch  satellite  orbit  exploration  thrusters  nas | NASA-Imagery | Pixabay Content License | https://pixabay.com/videos/id-237/ |
+| pexels |  | Tom Fisk | Pexels License | https://www.pexels.com/video/a-drone-shot-of-mountains-and-villages-6542370/ |
+| pexels |  | FÁBIO REIS DE ABREU (PORTUGA) | Pexels License | https://www.pexels.com/video/volunteers-sorting-beach-litter-for-recycling-34809841/ |
+| pixabay | tea  tea-making  French-press  mug  pouring  hot-drink  beve | maksoy | Pixabay Content License | https://pixabay.com/videos/id-34971/ |
+| pixabay | coffee  french press  coffee maker  plunger  brewing  pressi | Phill_Dillow | Pixabay Content License | https://pixabay.com/videos/id-51136/ |
+| pexels |  | Evgenij Mikhailov | Pexels License | https://www.pexels.com/video/rustic-abandoned-train-interior-39623046/ |
+| pexels |  | Zlatin Georgiev | Pexels License | https://www.pexels.com/video/a-person-using-a-cellphone-7555163/ |
+| pexels |  | The4KTravelChannel Travel | Pexels License | https://www.pexels.com/video/geneva-switzerland-christmas-snow-scene-14410046/ |
+| pixabay | clinic  hospital  healthcare  medical  patient  woman  docto | blackmarketmusic | Pixabay Content License | https://pixabay.com/videos/id-144003/ |
+| pixabay | massage  massage-therapy  back  therapist  patient  woman  m | blackmarketmusic | Pixabay Content License | https://pixabay.com/videos/id-135155/ |
+| pixabay | christmas  winter  holidays  celebration  festive  new year  | BrunoBaly | Pixabay Content License | https://pixabay.com/videos/id-317921/ |
+| pixabay | christmas  xmas  winter  holidays  celebration  festive  new | BrunoBaly | Pixabay Content License | https://pixabay.com/videos/id-317930/ |
