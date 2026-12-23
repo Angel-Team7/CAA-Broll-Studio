@@ -37217,3 +37217,123 @@
 | pexels |  | Kelly | Pexels License | https://www.pexels.com/video/footage-of-a-running-water-3723679/ |
 | pexels |  | Pixabay | Pexels License | https://www.pexels.com/video/video-of-water-fountain-854938/ |
 | pixabay | radio  microphone  audio  recording  studio  equipment  soun | Bastien86 | Pixabay Content License | https://pixabay.com/videos/id-27465/ |
+| pexels |  | Monstera Production | Pexels License | https://www.pexels.com/video/tools-for-navigation-7431752/ |
+| pexels |  | Kelly | Pexels License | https://www.pexels.com/video/people-doing-welding-works-6046354/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/movers-carrying-a-sofa-7463950/ |
+| pixabay | garden  rain  raindrops  plant  foliage  green  nature  outd | TRAPHITHO | Pixabay Content License | https://pixabay.com/videos/id-18230/ |
+| pexels |  | David Pickup |  Advertising & Marketing  🇬🇧 | Pexels License | https://www.pexels.com/video/aerial-view-of-scenic-countryside-landscape-31107817/ |
+| pexels |  | Gabe Hollis | Pexels License | https://www.pexels.com/video/wide-angle-shot-of-squirrel-in-the-grass-6932253/ |
+| pexels |  | Samir Smier | Pexels License | https://www.pexels.com/video/aerial-view-of-distant-hills-and-forests-30595312/ |
+| pexels |  | Toàn BDS | Pexels License | https://www.pexels.com/video/aerial-view-of-industrial-sand-processing-plant-31007408/ |
+| pexels |  | Kelly | Pexels License | https://www.pexels.com/video/aerial-view-of-industrial-sand-mining-conveyor-30911535/ |
+| pexels |  | Toàn BDS | Pexels License | https://www.pexels.com/video/aerial-view-of-a-quarry-and-rocks-31100076/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/businessmen-handshaking-8426328/ |
+| pexels |  | Kelly | Pexels License | https://www.pexels.com/video/a-narrow-street-with-shops-and-people-walking-20606450/ |
+| pexels |  | Sururi Ballıdağ Director | Pexels License | https://www.pexels.com/video/charming-cobblestone-street-in-historic-town-37935067/ |
+| pexels |  | Okan Demiray | Pexels License | https://www.pexels.com/video/amasya-drone-goruntusu-27427761/ |
+| pexels |  | Los Muertos Crew | Pexels License | https://www.pexels.com/video/people-eating-nachos-with-salsa-7772231/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/family-having-picnic-together-8912880/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/two-persons-cooking-eggs-and-mushrooms-6003141/ |
+| pexels |  | Faisal Ibne Kalam | Pexels License | https://www.pexels.com/video/bustling-outdoor-market-scene-in-bangladesh-41337781/ |
+| pexels |  | Saad Bin  Hasan | Pexels License | https://www.pexels.com/video/busy-street-market-with-street-vendors-and-customers-39396824/ |
+| pexels |  | Tosin Ayano | Pexels License | https://www.pexels.com/video/lively-african-market-scene-with-vendors-39059039/ |
+| pexels |  | Altaf Shah | Pexels License | https://www.pexels.com/video/aerial-view-of-road-through-countryside-41520380/ |
+| pixabay | soccer field  football pitch  athletics track  drone  aerial | ThomaLutfpv | Pixabay Content License | https://pixabay.com/videos/id-208387/ |
+| pixabay | cow  cattle  grazing  pasture  meadow  livestock  farm  coun | joergip31 | Pixabay Content License | https://pixabay.com/videos/id-172768/ |
+| pixabay | clock  time  hour  minute  clock-hand  clock-face  analog  a | mothdevil | Pixabay Content License | https://pixabay.com/videos/id-151889/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/couple-posing-on-golf-cart-club-6255018/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/beautiful-women-leaning-on-a-metal-railing-having-a-conversation-9807341/ |
+| pexels |  | Theo  Decker | Pexels License | https://www.pexels.com/video/young-man-leaning-on-fence-5321790/ |
+| pexels |  | utopia 36 | Pexels License | https://www.pexels.com/video/drone-video-of-a-building-under-construction-14054965/ |
+| pexels |  | utopia 36 | Pexels License | https://www.pexels.com/video/unfinished-tall-building-14054980/ |
+| pexels |  | utopia 36 | Pexels License | https://www.pexels.com/video/brown-building-with-glass-windows-14143451/ |
+| pexels |  | George Morina | Pexels License | https://www.pexels.com/video/stores-and-shops-of-branded-products-3086917/ |
+| pexels |  | WeStarMoney  Rec | Pexels License | https://www.pexels.com/video/commercial-plaza-with-airplane-flyover-at-dusk-29733697/ |
+| pexels |  | Franz Hafner | Pexels License | https://www.pexels.com/video/drone-footage-of-a-cemetery-9179821/ |
+| pexels |  | Noel McShane | Pexels License | https://www.pexels.com/video/boat-docked-on-seashore-7913469/ |
+| pexels |  | Grisha Grishkoff | Pexels License | https://www.pexels.com/video/man-doing-rock-climbing-4463069/ |
+| pexels |  | kaboompics | Pexels License | https://www.pexels.com/video/a-woman-in-an-being-overworked-8554279/ |
+| pexels |  | ROMAN ODINTSOV | Pexels License | https://www.pexels.com/video/woman-wearing-dress-jumping-8347518/ |
+| pexels |  | Los Muertos Crew | Pexels License | https://www.pexels.com/video/close-up-of-people-walking-barefooted-on-a-rocky-beach-8866126/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/a-father-measuring-his-son-s-height-8188095/ |
+| pexels |  | Alan W | Pexels License | https://www.pexels.com/video/woman-walking-on-the-street-at-night-5686701/ |
+| pexels |  | Ionel Dunga | Pexels License | https://www.pexels.com/video/rustic-wooden-watermill-in-tranquil-nature-37932953/ |
+| pexels |  | Dan Bleden | Pexels License | https://www.pexels.com/video/aerial-view-on-vineyard-10367776/ |
+| pexels |  | Media Hopper Studio | Pexels License | https://www.pexels.com/video/scenic-spring-day-at-inverleith-park-edinburgh-41134747/ |
+| pexels |  | Nothing Ahead | Pexels License | https://www.pexels.com/video/walking-upstairs-among-trees-13254550/ |
+| pexels |  | Ketut Subiyanto | Pexels License | https://www.pexels.com/video/a-man-washing-his-hands-in-the-kitchen-sink-4333840/ |
+| pexels |  | kaboompics | Pexels License | https://www.pexels.com/video/a-woman-getting-a-back-massage-8926310/ |
+| pexels |  | Yan Krukau | Pexels License | https://www.pexels.com/video/children-playing-at-an-indoor-playground-8426763/ |
+| pexels |  | Mabel Amber | Pexels License | https://www.pexels.com/video/man-walking-on-ground-road-13598706/ |
+| pexels |  | Keijiro Takahashi | Pexels License | https://www.pexels.com/video/close-up-of-flowers-12008009/ |
+| pexels |  | Pixabay | Pexels License | https://www.pexels.com/video/flowering-tree-856158/ |
+| pexels |  | Aqeel The Traveller | Pexels License | https://www.pexels.com/video/close-up-video-of-pink-glowing-flower-983201/ |
+| pixabay | gift  gift box  surprise  couple  woman  man  giving  receiv | DtheDelinquent | Pixabay Content License | https://pixabay.com/videos/id-50013/ |
+| pexels |  | PNW Production | Pexels License | https://www.pexels.com/video/close-up-video-of-a-holding-hands-8997650/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/close-up-of-a-woman-in-black-clothes-8865498/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/chest-level-shot-of-women-holding-hands-6798931/ |
+| pixabay | subway  train  station  platform  underground  public-transp | wserrano | Pixabay Content License | https://pixabay.com/videos/id-33005/ |
+| pixabay | train  commuter-train  railway  station  platform  track  pu | ylva-aip | Pixabay Content License | https://pixabay.com/videos/id-49908/ |
+| pixabay | travel  suitcase  hotel  luggage  vacation  trip  journey  e | nurma90 | Pixabay Content License | https://pixabay.com/videos/id-361590/ |
+| pexels |  | Kelly | Pexels License | https://www.pexels.com/video/person-wearing-black-sandals-4451486/ |
+| pexels |  | WeStarMoney  Rec | Pexels License | https://www.pexels.com/video/close-up-shot-of-a-man-inside-the-car-4118559/ |
+| pexels |  | Jabir Visuals | Pexels License | https://www.pexels.com/video/father-and-child-by-serene-riverside-39182163/ |
+| pexels |  | Barbara Olsen | Pexels License | https://www.pexels.com/video/people-walking-together-in-jungle-7878884/ |
+| pexels |  | Grisha Grishkoff | Pexels License | https://www.pexels.com/video/a-man-playing-with-a-child-4321971/ |
+| pexels |  | Tom Shutkin | Pexels License | https://www.pexels.com/video/urban-basketball-game-under-palm-trees-41844830/ |
+| pexels |  | KoolShooters | Pexels License | https://www.pexels.com/video/a-woman-stretching-6077472/ |
+| pexels |  | Gustavo Fring | Pexels License | https://www.pexels.com/video/men-playing-basketball-8834659/ |
+| pexels |  | Gustavo Fring | Pexels License | https://www.pexels.com/video/women-talking-to-each-other-7423626/ |
+| pexels |  | Ron Lach | Pexels License | https://www.pexels.com/video/a-woman-whispering-to-her-friend-9577816/ |
+| pexels |  | Anastasia  Shuraeva | Pexels License | https://www.pexels.com/video/couple-looking-at-each-other-7279395/ |
+| pixabay | heart  atrial flutter  atrial fibrillation  arrhythmia  hear | F1Digitals | Pixabay Content License | https://pixabay.com/videos/id-4172/ |
+| pixabay | salon  hair  shampooing  hair wash  hairdresser  salon basin | chuduyen215 | Pixabay Content License | https://pixabay.com/videos/id-50736/ |
+| pixabay | contemplation  ideas  inspiration  women  thoughtful  4k  fi | HelpingHandFoundation | Pixabay Content License | https://pixabay.com/videos/id-257853/ |
+| pexels |  | George Pak | Pexels License | https://www.pexels.com/video/a-man-and-woman-having-conversation-at-the-cafe-7823724/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/man-and-woman-meeting-together-9761523/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/man-having-a-physical-therapy-6111091/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/man-having-a-physical-therapy-6111025/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/woman-sitting-on-a-couch-6686956/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/a-man-grinding-a-marijuana-7926594/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-couple-holding-hands-6531883/ |
+| pixabay | book  hand  finger  shelf  selection  browsing  library  boo | Mixmaster_Andy | Pixabay Content License | https://pixabay.com/videos/id-12802/ |
+| pixabay | woman  writing  handwriting  desk  home-office  studying  no | Amorn_mimi | Pixabay Content License | https://pixabay.com/videos/id-124254/ |
+| pixabay | archive  file  folder  document  record  library  shelf  sto | luciusfelix | Pixabay Content License | https://pixabay.com/videos/id-164603/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/an-elderly-psychologist-holding-hands-with-a-patient-8428347/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/a-woman-looking-at-a-camera-while-smiling-8170600/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/woman-smiling-while-listening-to-her-colleague-3201879/ |
+| pixabay | vintage  pickup truck  classic car  automobile  headlight  g | DistillVideos | Pixabay Content License | https://pixabay.com/videos/id-30/ |
+| pexels |  | Konsta Nurkkala | Pexels License | https://www.pexels.com/video/a-person-walking-on-a-snowy-road-at-night-15934024/ |
+| pexels |  | Alex Moliski | Pexels License | https://www.pexels.com/video/man-hiking-alone-in-serene-forest-scene-39802942/ |
+| pexels |  | Özgür Sürmeli | Pexels License | https://www.pexels.com/video/lonely-walk-along-a-winter-pathway-35735041/ |
+| pexels |  | khanhhoangminh | Pexels License | https://www.pexels.com/video/women-buying-fresh-fish-in-a-street-market-at-night-15777864/ |
+| pexels |  | Kaji Rimon | Pexels License | https://www.pexels.com/video/street-vendor-making-fresh-sugarcane-juice-40990905/ |
+| pexels |  | Adera Abdoulaye Dolo | Pexels License | https://www.pexels.com/video/butcher-preparing-meat-in-open-market-31856468/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/couple-standing-among-walking-people-in-white-suits-10622420/ |
+| pexels |  | Artem Podrez | Pexels License | https://www.pexels.com/video/a-happy-woman-talking-on-a-video-call-8512971/ |
+| pexels |  | MART  PRODUCTION | Pexels License | https://www.pexels.com/video/fashionable-woman-dancing-8431532/ |
+| pixabay | cash  banknote  Australian dollar  currency  counting  hand  | amylee69 | Pixabay Content License | https://pixabay.com/videos/id-27710/ |
+| pixabay | cash  banknote  money  hand  counting  currency  payment  we | u_mv4esujzr4 | Pixabay Content License | https://pixabay.com/videos/id-215096/ |
+| pixabay | cash  banknote  US dollar  hundred-dollar-bill  money  hand  | 34168960 | Pixabay Content License | https://pixabay.com/videos/id-153461/ |
+| pexels |  | MART  PRODUCTION | Pexels License | https://www.pexels.com/video/a-woman-using-a-cellphone-while-sitting-on-the-floor-7277927/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-woman-in-the-blinking-lights-7846334/ |
+| pexels |  | Дмитрий Кацера | Pexels License | https://www.pexels.com/video/a-man-in-sunglasses-sitting-in-an-armchair-in-a-dark-and-smoky-room-9480763/ |
+| pexels |  | FREE VIDEO HAPPY | Pexels License | https://www.pexels.com/video/busy-electronics-store-checkout-scene-41447945/ |
+| pexels |  | Nino Souza | Pexels License | https://www.pexels.com/video/people-running-on-the-sidewalk-3943397/ |
+| pexels |  | MART  PRODUCTION | Pexels License | https://www.pexels.com/video/close-up-video-of-shoes-7876586/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/a-person-running-in-the-street-4065482/ |
+| pexels |  | Ron Lach | Pexels License | https://www.pexels.com/video/a-shop-assistant-showing-dresses-to-a-customer-8387356/ |
+| pexels |  | Ron Lach | Pexels License | https://www.pexels.com/video/a-woman-browsing-at-a-boutique-8306453/ |
+| pixabay | fashion-model  runway  catwalk  silhouette  woman  dress  hi | patw64 | Pixabay Content License | https://pixabay.com/videos/id-75550/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/people-in-a-meeting-8731229/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/teammates-having-a-meeting-7883389/ |
+| pexels |  | Big Bag Films | Pexels License | https://www.pexels.com/video/people-listening-music-band-8513531/ |
+| pexels |  | Özgür Sürmeli | Pexels License | https://www.pexels.com/video/scenic-indoor-photography-setup-near-windows-40261727/ |
+| pixabay | robot  robotic arm  conveyor  package  cardboard box  wareho | padrinan | Pixabay Content License | https://pixabay.com/videos/id-149582/ |
+| pixabay | hud  imprint  scanner  scan  finger  access  code | olenchic | Pixabay Content License | https://pixabay.com/videos/id-122138/ |
+| pexels |  | Werner Pfennig | Pexels License | https://www.pexels.com/video/close-up-video-of-a-woman-6483197/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/close-up-view-of-mother-reading-a-book-to-her-child-6949124/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-family-looking-at-the-pictures-on-a-photo-album-6667312/ |
+| pexels |  | MART  PRODUCTION | Pexels License | https://www.pexels.com/video/close-up-shot-of-a-woman-wearing-eyeglasses-8431519/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/a-woman-talking-6964436/ |
+| pixabay | woman  car  red car  compact car  vehicle  parked  walking   | MabelAmber | Pixabay Content License | https://pixabay.com/videos/id-28132/ |
