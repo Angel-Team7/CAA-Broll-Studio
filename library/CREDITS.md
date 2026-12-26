@@ -38605,3 +38605,123 @@
 | pexels |  | Mirco Schroeder | Pexels License | https://www.pexels.com/video/at-the-edge-of-the-forest-drone-footage-18542199/ |
 | pixabay | chess  chessboard  chess-piece  pawn  king  queen  bishop  r | spoot | Pixabay Content License | https://pixabay.com/videos/id-28412/ |
 | pexels |  | Jack Kazanjyan | Pexels License | https://www.pexels.com/video/pov-shot-of-a-person-walking-on-a-small-wooden-bridge-8427264/ |
+| pexels |  | Sajal Niraula | Pexels License | https://www.pexels.com/video/clothes-drying-outdoors-in-sunlight-40897294/ |
+| pexels |  | Lisa Fotios | Pexels License | https://www.pexels.com/video/clothes-hanged-to-dry-1295231/ |
+| pexels |  | Teona Swift | Pexels License | https://www.pexels.com/video/laundry-hanging-on-a-clothesline-to-dry-6841963/ |
+| pexels |  | Gustavo Fring | Pexels License | https://www.pexels.com/video/person-rubbing-the-white-car-with-cloth-4822546/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-person-accidentally-dropping-books-while-cleaning-7703490/ |
+| pexels |  | KoolShooters | Pexels License | https://www.pexels.com/video/woman-wiping-glass-6628017/ |
+| pexels |  | Burak Bahadır  Büyükkılınç | Pexels License | https://www.pexels.com/video/man-walking-in-open-field-with-camera-34374537/ |
+| pexels |  | Kally Dru | Pexels License | https://www.pexels.com/video/tranquil-beachfront-walkway-with-straw-umbrellas-32132723/ |
+| pexels |  | Taryn Elliott | Pexels License | https://www.pexels.com/video/beach-hut-on-the-sea-5937431/ |
+| pexels |  | Aida Shukuhi | Pexels License | https://www.pexels.com/video/flame-of-cooking-20131338/ |
+| pexels |  | GRace Wu | Pexels License | https://www.pexels.com/video/a-person-slicing-sausages-5513026/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/a-couple-surfboarding-5679355/ |
+| pexels |  | August de Richelieu | Pexels License | https://www.pexels.com/video/couple-holding-hands-8179571/ |
+| pexels |  | Ron Lach | Pexels License | https://www.pexels.com/video/woman-drinking-wine-9243203/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/woman-in-a-group-having-a-drink-while-listening-3201742/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/kids-running-at-the-park-8951810/ |
+| pexels |  | Omar Ramadan | Pexels License | https://www.pexels.com/video/children-running-on-an-off-road-trail-7643705/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/kids-running-with-balloons-6299086/ |
+| pexels |  | Jolenne Trieu | Pexels License | https://www.pexels.com/video/crafting-ceramic-sculpture-with-precision-and-care-41860438/ |
+| pixabay | sunbeam  light  nature  summer  foliage  sun  green  tree  r | chayka1270 | Pixabay Content License | https://pixabay.com/videos/id-9491/ |
+| pexels |  | Geun Goh | Pexels License | https://www.pexels.com/video/beautiful-sunset-over-serene-river-landscape-41750326/ |
+| pexels |  | KoolShooters | Pexels License | https://www.pexels.com/video/a-video-of-a-woman-doing-home-gardening-6628022/ |
+| pexels |  | Gustavo Fring | Pexels License | https://www.pexels.com/video/woman-running-in-flower-garden-5450583/ |
+| pexels |  | How TO | Pexels License | https://www.pexels.com/video/lawn-chicken-in-lawn-4178404/ |
+| pexels |  | Tony Schnagl | Pexels License | https://www.pexels.com/video/profile-of-a-young-man-sitting-in-a-sofa-5527756/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/a-man-showing-his-smartwatch-while-sitting-on-a-couch-6612334/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/a-man-drinking-whiskey-in-the-bar-7426425/ |
+| pexels |  | Kmeel.com Videos | Pexels License | https://www.pexels.com/video/a-woman-in-a-black-hat-looking-down-from-a-footbridge-12810729/ |
+| pexels |  | Monirul Hoque Shraban | Pexels License | https://www.pexels.com/video/scenic-rural-footbridge-crossing-in-lush-greenery-41055976/ |
+| pexels |  | David Gallie | Pexels License | https://www.pexels.com/video/blue-suspended-pedestrian-bridge-over-river-38497323/ |
+| pexels |  | fauxels | Pexels License | https://www.pexels.com/video/a-man-with-cellphone-on-hand-walking-with-a-woman-in-a-trolley-inside-the-office-isle-3255328/ |
+| pexels |  | Felicity Tai | Pexels License | https://www.pexels.com/video/business-people-crossing-the-street-7963127/ |
+| pexels |  | Altaf Shah | Pexels License | https://www.pexels.com/video/aerial-view-of-grassy-paths-converging-at-bench-33124782/ |
+| pexels |  | Agung Pandit Wiguna | Pexels License | https://www.pexels.com/video/walking-through-a-green-field-landscape-30176610/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/soldiers-walking-with-a-dog-6200832/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/people-walking-together-with-dog-6200849/ |
+| pexels |  | Austria by Öffis | Pexels License | https://www.pexels.com/video/aerial-view-of-scenic-austrian-vineyards-33487742/ |
+| pexels |  | Sergey Guk | Pexels License | https://www.pexels.com/video/scenic-aerial-view-of-hungarian-vineyards-39114101/ |
+| pexels |  | Julien Goettelmann | Pexels License | https://www.pexels.com/video/aerial-view-of-verdant-valley-in-alsace-32313019/ |
+| pexels |  | Atif Dar | Pexels License | https://www.pexels.com/video/woman-in-abaya-and-hijab-walking-in-park-13378577/ |
+| pexels |  | Ivan Cuadra | Pexels License | https://www.pexels.com/video/lush-garden-with-orange-trees-in-late-afternoon-36026711/ |
+| pexels |  | aksinfo7 universe | Pexels License | https://www.pexels.com/video/solitary-night-walk-on-quiet-palm-lined-street-29629759/ |
+| pexels |  | Matthias Groeneveld | Pexels License | https://www.pexels.com/video/walking-on-footpath-among-bush-11408516/ |
+| pexels |  | Matthias Groeneveld | Pexels License | https://www.pexels.com/video/artworks-on-display-on-unit-doors-of-a-building-3037915/ |
+| pexels |  | Serkan  Gönültaş | Pexels License | https://www.pexels.com/video/malatya-arapgir-koru-koyu-evleri-27987395/ |
+| pexels |  | Matthias Groeneveld | Pexels License | https://www.pexels.com/video/a-narrow-street-decorated-with-murals-and-garlands-12886093/ |
+| pexels |  | Mohammad Naeem Hossain | Pexels License | https://www.pexels.com/video/bustling-market-scene-in-dhaka-bangladesh-41343909/ |
+| pexels |  | EqualStock IN | Pexels License | https://www.pexels.com/video/efficient-indian-textile-workers-in-factory-31657638/ |
+| pexels |  | ANTONI SHKRABA production | Pexels License | https://www.pexels.com/video/woman-getting-fired-from-a-job-8135741/ |
+| pexels |  | Deeana Arts 🇵🇷 | Pexels License | https://www.pexels.com/video/green-plants-4507936/ |
+| pexels |  | Travelling Tourist | Pexels License | https://www.pexels.com/video/scenic-muddy-path-through-rolling-hills-35445664/ |
+| pexels |  | Travelling Tourist | Pexels License | https://www.pexels.com/video/scenic-countryside-path-through-rolling-hills-32843912/ |
+| pexels |  | David  Davidson | Pexels License | https://www.pexels.com/video/a-dirt-road-with-clouds-in-the-sky-16874106/ |
+| pexels |  | José Carlos Alexandre | Pexels License | https://www.pexels.com/video/two-women-walking-on-a-dirt-road-at-sunset-12452639/ |
+| pexels |  | Paulo Renato | Pexels License | https://www.pexels.com/video/couples-holding-hands-while-walking-on-the-grass-field-4196177/ |
+| pexels |  | Yaroslav Shuraev | Pexels License | https://www.pexels.com/video/people-inside-a-office-7668494/ |
+| pexels |  | David Pickup |  Advertising & Marketing  🇬🇧 | Pexels License | https://www.pexels.com/video/drone-view-of-historic-countryside-estate-33403752/ |
+| pexels |  | David Pickup |  Advertising & Marketing  🇬🇧 | Pexels License | https://www.pexels.com/video/aerial-view-of-historic-estate-in-green-landscape-34000417/ |
+| pexels |  | David Pickup |  Advertising & Marketing  🇬🇧 | Pexels License | https://www.pexels.com/video/scenic-aerial-view-of-historic-mansion-and-gardens-34000708/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/people-drinking-coffee-while-talking-together-7845419/ |
+| pexels |  | Kuiyibo Campos | Pexels License | https://www.pexels.com/video/outdoor-barbecue-cooking-with-grill-and-bread-41161801/ |
+| pexels |  | FÁBIO REIS DE ABREU (PORTUGA) | Pexels License | https://www.pexels.com/video/beach-pollution-with-aluminum-can-tab-31285221/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/person-packing-glassware-7464097/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/couple-kitchen-apartment-box-4569532/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/women-holding-their-baby-bump-5853679/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/low-angle-of-models-posing-6220831/ |
+| pixabay | dandelion  flower  meadow  field  spring  yellow  green  tre | Zethian | Pixabay Content License | https://pixabay.com/videos/id-197228/ |
+| pixabay | wind turbine  wind farm  renewable energy  wind power  elect | Matthias_Groeneveld | Pixabay Content License | https://pixabay.com/videos/id-180976/ |
+| pexels |  | Taryn Elliott | Pexels License | https://www.pexels.com/video/man-walking-barefoot-on-desert-sand-3018500/ |
+| pexels |  | Alfo Medeiros | Pexels License | https://www.pexels.com/video/aerial-view-of-a-desert-with-trees-and-shrubs-19798900/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/business-people-having-a-meeting-8124280/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/a-man-presenting-in-front-of-people-7647785/ |
+| pexels |  | Mikael Blomkvist | Pexels License | https://www.pexels.com/video/a-woman-discussing-6558424/ |
+| pexels |  | Altaf Shah | Pexels License | https://www.pexels.com/video/aerial-view-of-industrial-riverside-area-34277590/ |
+| pexels |  | SHVETS production | Pexels License | https://www.pexels.com/video/woman-putting-metal-items-in-to-a-trash-bin-7551332/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/a-woman-writing-in-a-whiteboard-while-doing-a-presentation-8632198/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/man-explaining-on-whiteboard-6248643/ |
+| pexels |  | ROMAN ODINTSOV | Pexels License | https://www.pexels.com/video/close-up-view-of-a-person-cutting-a-meat-into-pieces-5666030/ |
+| pexels |  | Gustavo Fring | Pexels License | https://www.pexels.com/video/blood-being-collected-in-test-tube-6290542/ |
+| pexels |  | ROMAN ODINTSOV | Pexels License | https://www.pexels.com/video/close-up-view-of-a-person-cutting-a-raw-meat-5658155/ |
+| pexels |  | Werner Pfennig | Pexels License | https://www.pexels.com/video/a-group-of-people-talking-6952111/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/man-and-woman-having-a-conversation-7426423/ |
+| pexels |  | kaboompics | Pexels License | https://www.pexels.com/video/people-organizing-paperwork-7710497/ |
+| pexels |  | kaboompics | Pexels License | https://www.pexels.com/video/a-person-finding-a-document-7710456/ |
+| pexels |  | kaboompics | Pexels License | https://www.pexels.com/video/a-person-finding-a-document-7710452/ |
+| pexels |  | wowi allinsky | Pexels License | https://www.pexels.com/video/an-aerial-view-of-a-field-with-a-large-field-17353593/ |
+| pexels |  | Val А | Pexels License | https://www.pexels.com/video/yellow-road-roller-on-construction-site-35650213/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/woman-reading-book-9198260/ |
+| pexels |  | ArtHouse Studio | Pexels License | https://www.pexels.com/video/a-woman-using-laptop-8449542/ |
+| pexels |  | Artem Podrez | Pexels License | https://www.pexels.com/video/a-woman-typing-on-laptop-8512939/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/man-house-safe-apartment-4115163/ |
+| pixabay | suburb  neighborhood  aerial-view  drone  overhead  resident | JamesBarley1985 | Pixabay Content License | https://pixabay.com/videos/id-215290/ |
+| pixabay | aerial view  drone  canal  village  Giethoorn  Netherlands   | Matthias_Groeneveld | Pixabay Content License | https://pixabay.com/videos/id-227027/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/people-doing-high-five-at-the-office-8460998/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/friends-playing-beer-pong-6806105/ |
+| pexels |  | Mikael Blomkvist | Pexels License | https://www.pexels.com/video/team-doing-a-fist-bump-at-a-meeting-6558236/ |
+| pexels |  | Gabe Hollis | Pexels License | https://www.pexels.com/video/a-bird-perching-on-leaves-7027585/ |
+| pexels |  | New Zealand | Pexels License | https://www.pexels.com/video/aerial-view-of-serene-lake-in-new-zealand-34961707/ |
+| pexels |  | Valmir Zanellato | Pexels License | https://www.pexels.com/video/serene-lagoon-with-reflections-and-greenery-31533770/ |
+| pexels |  | ANTONI SHKRABA production | Pexels License | https://www.pexels.com/video/woman-wearing-hijab-talking-to-a-man-at-work-8685386/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/woman-closing-laptop-at-the-office-8873053/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/a-person-organizing-all-the-things-inside-the-drawer-8580895/ |
+| pexels |  | Onur Can Elma | Pexels License | https://www.pexels.com/video/pollution-in-wetland-garbage-and-debris-41901426/ |
+| pexels |  | Benjamin Kemgueu Sofack | Pexels License | https://www.pexels.com/video/african-farmers-harvesting-and-bagging-corn-36706953/ |
+| pexels |  | Gustavo Fring | Pexels License | https://www.pexels.com/video/women-putting-trash-in-a-plastic-bag-5391326/ |
+| pexels |  | Aamir Somewhere | Pexels License | https://www.pexels.com/video/woman-adjusting-curtains-in-hotel-room-34402451/ |
+| pexels |  | Michelangelo Buonarroti | Pexels License | https://www.pexels.com/video/a-person-doing-steam-sanitation-4201876/ |
+| pexels |  | Jay's Photography | Pexels License | https://www.pexels.com/video/lush-green-forest-drone-footage-in-ireland-33445025/ |
+| pexels |  | Alex Kad | Pexels License | https://www.pexels.com/video/dog-running-in-the-grass-field-4166345/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/man-making-a-mark-on-wood-4480441/ |
+| pexels |  | Taryn Elliott | Pexels License | https://www.pexels.com/video/a-bartender-mixing-cocktail-drinks-using-a-jigger-for-measurement-3783004/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-bartender-is-pouring-a-drink-into-a-glass-4667116/ |
+| pexels |  | Thiago Zanutim Lucas | Pexels License | https://www.pexels.com/video/bartenders-preparing-and-serving-cocktails-11268027/ |
+| pexels |  | Tom Fisk | Pexels License | https://www.pexels.com/video/swamp-on-field-13742499/ |
+| pexels |  | Đào Thân | Pexels License | https://www.pexels.com/video/scenic-aerial-view-of-serene-winding-river-32585522/ |
+| pexels |  | Marc Espejo | Pexels License | https://www.pexels.com/video/drone-view-of-a-new-housing-development-15283459/ |
+| pexels |  | Nothing Ahead | Pexels License | https://www.pexels.com/video/rainwater-puddles-in-a-muddy-pathway-39619866/ |
+| pexels |  | Serg Alesenko | Pexels License | https://www.pexels.com/video/a-bird-s-eye-view-of-a-dirt-road-16486652/ |
+| pexels |  | Alex Moliski | Pexels License | https://www.pexels.com/video/western-scrub-jay-foraging-in-utah-desert-36448070/ |
+| pixabay | SUV  off-road  desert  sand  sandy-track  all-terrain-vehicl | Espace-Aventures | Pixabay Content License | https://pixabay.com/videos/id-7599/ |
