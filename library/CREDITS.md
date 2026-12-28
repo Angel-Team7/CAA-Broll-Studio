@@ -39445,3 +39445,123 @@
 | pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/wheels-of-a-stretcher-8944481/ |
 | pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/people-enjoying-food-6948632/ |
 | pexels |  | Ivan S | Pexels License | https://www.pexels.com/video/two-people-talking-each-other-7624017/ |
+| pexels |  | Taryn Elliott | Pexels License | https://www.pexels.com/video/a-woman-wearing-boots-walking-7866330/ |
+| pexels |  | MART  PRODUCTION | Pexels License | https://www.pexels.com/video/pensive-woman-looking-through-window-7223709/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/woman-walking-on-red-poppy-flower-field-while-carrying-her-baby-4811933/ |
+| pexels |  | Amel Uzunovic | Pexels License | https://www.pexels.com/video/children-playing-in-sunny-garden-35461820/ |
+| pexels |  | Grisha Grishkoff | Pexels License | https://www.pexels.com/video/a-kid-and-his-dad-walking-around-the-yard-4321972/ |
+| pixabay | man  parking garage  underground  concrete  column  leaning  | josalem | Pixabay Content License | https://pixabay.com/videos/id-85430/ |
+| pexels |  | PNW Production | Pexels License | https://www.pexels.com/video/men-playing-basketball-8979048/ |
+| pexels |  | Yaroslav Shuraev | Pexels License | https://www.pexels.com/video/a-man-lifting-a-woman-to-shoot-a-ball-8692547/ |
+| pexels |  | Yaroslav Shuraev | Pexels License | https://www.pexels.com/video/people-playing-basketball-8693749/ |
+| pexels |  | Brecht Corbeel | Pexels License | https://www.pexels.com/video/creative-animation-of-compass-drawing-and-ball-movement-41821831/ |
+| pexels |  | CityXcape | Pexels License | https://www.pexels.com/video/bicycle-repair-in-professional-workshop-33325059/ |
+| pixabay | SUV  car  man  driver  exiting  vehicle  dirt-road  aerial-v | Pixabay | Pixabay Content License | https://pixabay.com/videos/id-15918/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/coworkers-talking-in-the-office-8102828/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/woman-books-laptop-internet-5183271/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/man-and-woman-having-a-conversation-6646697/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/couple-talking-while-sitting-in-dining-table-7554195/ |
+| pexels |  | Khanh Hoang Minh 2 | Pexels License | https://www.pexels.com/video/a-couple-sitting-at-a-table-with-a-blue-light-18513394/ |
+| pexels |  | Ron Lach | Pexels License | https://www.pexels.com/video/people-making-movie-scene-in-the-restaurant-9810699/ |
+| pexels |  | MART  PRODUCTION | Pexels License | https://www.pexels.com/video/an-emotional-woman-taking-pills-7279039/ |
+| pexels |  | Salim Da | Pexels License | https://www.pexels.com/video/silhouette-man-at-sunset-on-beach-34736307/ |
+| pexels |  | Monstera Production | Pexels License | https://www.pexels.com/video/a-man-looking-in-the-camera-while-taking-off-his-face-mask-6980345/ |
+| pexels |  | Polina Tankilevitch | Pexels License | https://www.pexels.com/video/a-woman-applying-face-powder-while-looking-at-mirror-5468869/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/close-up-of-a-man-cleaning-his-face-with-a-cotton-pad-12322708/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/a-woman-massaging-her-face-6762993/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/a-sad-woman-using-a-cellphone-8410090/ |
+| pexels |  | fatiha maarouf | Pexels License | https://www.pexels.com/video/woman-looking-at-laptop-and-smiling-9795289/ |
+| pexels |  | Vlada Karpovich | Pexels License | https://www.pexels.com/video/a-man-playing-chess-6058905/ |
+| pexels |  | Thirdman | Pexels License | https://www.pexels.com/video/man-exercising-while-listening-to-music-using-headphones-7226848/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/women-walking-together-while-looking-at-the-laptop-8102710/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/elderly-man-doing-yoga-7531576/ |
+| pexels |  | MART  PRODUCTION | Pexels License | https://www.pexels.com/video/man-walking-with-a-dog-on-leash-8433839/ |
+| pexels |  | Alex Moliski | Pexels License | https://www.pexels.com/video/serene-forest-pathway-in-wasatch-mountains-37130340/ |
+| pexels |  | Onkar Mehta | Pexels License | https://www.pexels.com/video/guy-sitting-in-dark-room-working-on-his-laptop-20563164/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/a-woman-running-8380505/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/woman-stretching-his-legs-8456666/ |
+| pexels |  | Engin Akyurt | Pexels License | https://www.pexels.com/video/a-woman-jogging-in-the-street-3991983/ |
+| pexels |  | Yaroslav Shuraev | Pexels License | https://www.pexels.com/video/a-person-browsing-a-cookbook-8851748/ |
+| pexels |  | Altea Alessandroni | Pexels License | https://www.pexels.com/video/woman-done-studying-4531675/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/woman-leaning-against-a-window-glass-8588456/ |
+| pexels |  | Anastasia  Shuraeva | Pexels License | https://www.pexels.com/video/woman-drinking-while-looking-outside-the-window-6007430/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/a-man-looking-out-of-a-window-7470347/ |
+| pexels |  | Ron Lach | Pexels License | https://www.pexels.com/video/video-of-man-applying-perfume-on-his-body-8160077/ |
+| pixabay | optometrist  eye-exam  phoropter  vision-test  ophthalmology | RafterJr72 | Pixabay Content License | https://pixabay.com/videos/id-21114/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/family-spending-time-together-7981263/ |
+| pexels |  | ArtHouse Studio | Pexels License | https://www.pexels.com/video/woman-having-a-face-paint-done-7538431/ |
+| pexels |  | Kindel Media | Pexels License | https://www.pexels.com/video/man-forehead-close-up-7298116/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-woman-in-a-blue-headscarf-with-blue-eyes-4646263/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/woman-reading-documents-outdoors-8052467/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/a-woman-drinking-water-while-working-7647796/ |
+| pexels |  | Zen Chung | Pexels License | https://www.pexels.com/video/two-ladies-reviewing-school-works-outdoors-5530400/ |
+| pexels |  | MART  PRODUCTION | Pexels License | https://www.pexels.com/video/emotional-woman-sitting-on-the-window-7280530/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/guy-using-chairs-as-prop-for-his-dance-6344438/ |
+| pexels |  | Ba Tik | Pexels License | https://www.pexels.com/video/woman-in-white-robe-blazer-posing-near-a-wall-3753692/ |
+| pexels |  | MART  PRODUCTION | Pexels License | https://www.pexels.com/video/woman-wearing-a-beanie-reading-braille-8322930/ |
+| pexels |  | SHVETS production | Pexels License | https://www.pexels.com/video/a-man-reading-a-book-6968279/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/man-finding-groceries-while-holding-a-list-8420777/ |
+| pixabay | podcasting  microphone  laptop  recording  man  radio  audio | Mohamed_hassan | Pixabay Content License | https://pixabay.com/videos/id-385766/ |
+| pixabay | call center  help desk  assistance  call  microphone  custom | izhar-ahamed | Pixabay Content License | https://pixabay.com/videos/id-286687/ |
+| pixabay | jesus  compassion  helping  support  community  faith  spiri | MothMountain | Pixabay Content License | https://pixabay.com/videos/id-373247/ |
+| pexels |  | Content Factory | Pexels License | https://www.pexels.com/video/female-athlete-resting-on-soccer-field-30147549/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/close-up-view-of-a-woman-posing-and-looking-at-the-camera-6293231/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/woman-wearing-sportswear-looking-at-camera-8344636/ |
+| pexels |  | Tom Shutkin | Pexels License | https://www.pexels.com/video/focused-man-working-late-night-at-home-office-35331898/ |
+| pexels |  | Ron Lach | Pexels License | https://www.pexels.com/video/adult-woman-working-from-home-7983117/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/woman-taking-an-online-class-in-bed-7594879/ |
+| pexels |  | Anna Shvets | Pexels License | https://www.pexels.com/video/woman-removing-her-balaclava-6904088/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/safe-face-smiling-health-3959614/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/a-woman-with-face-sticker-emotions-8627022/ |
+| pexels |  | JULLIAN PRODUCTION | Pexels License | https://www.pexels.com/video/cinematic-home-gym-workout-with-dumbbells-33261230/ |
+| pexels |  | Artem Podrez | Pexels License | https://www.pexels.com/video/woman-writing-on-a-notebook-7496056/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/a-woman-studying-using-a-notepad-7583732/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/elderly-woman-meditating-7500537/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/a-man-meditating-while-standing-6944441/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/a-woman-meditating-6944636/ |
+| pexels |  | Ahmet Yüksek ✪ | Pexels License | https://www.pexels.com/video/close-up-video-of-black-buffalo-with-curved-horns-41765541/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-female-model-posing-with-hands-in-her-back-pocket-6121046/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/a-man-is-writing-while-studying-7594949/ |
+| pexels |  | ArtHouse Studio | Pexels License | https://www.pexels.com/video/woman-teaching-friends-at-home-7935025/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/students-cheating-during-an-exam-7092085/ |
+| pexels |  | Konsta Nurkkala | Pexels License | https://www.pexels.com/video/buzzing-urban-library-workspace-37735421/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/a-group-of-people-trying-alternative-treatments-7521579/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/woman-wearing-eyeglasses-sitting-on-a-chair-9065061/ |
+| pexels |  | Antoni Shkraba | Pexels License | https://www.pexels.com/video/women-talking-and-discussing-7421688/ |
+| pexels |  | Jay's Photography | Pexels License | https://www.pexels.com/video/scenic-frosty-morning-aerial-view-of-irish-countryside-29486799/ |
+| pexels |  | Film  geek | Pexels License | https://www.pexels.com/video/woman-waking-up-and-falling-down-from-bed-11956333/ |
+| pexels |  | Hữu Thịnh 79 | Pexels License | https://www.pexels.com/video/fishing-boats-on-calm-ocean-at-sunrise-31684948/ |
+| pixabay | book  open book  page  page turn  turning  paper  reading  l | Tilixia-Summer | Pixabay Content License | https://pixabay.com/videos/id-141686/ |
+| pexels |  | KoolShooters | Pexels License | https://www.pexels.com/video/woman-massaging-her-face-8955785/ |
+| pexels |  | ArtHouse Studio | Pexels License | https://www.pexels.com/video/a-makeup-artist-applying-makeup-on-a-woman-7575398/ |
+| pexels |  | Sururi Ballıdağ Director | Pexels License | https://www.pexels.com/video/relaxed-writing-session-in-cozy-cafe-30575591/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/a-teacher-instructing-his-students-not-to-cheat-7092060/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/a-woman-doing-a-presentation-in-a-meeting-7647809/ |
+| pixabay | sadness  depression  loneliness  stress  man  frustration  m | DespiertaYa | Pixabay Content License | https://pixabay.com/videos/id-272650/ |
+| pixabay | man  thinking  confused  shrugging  casual  expression  yell | u_jkowftevtx | Pixabay Content License | https://pixabay.com/videos/id-284347/ |
+| pixabay | biology  neuron  brain  science  nerve  synapses  cell  thin | mirerek8 | Pixabay Content License | https://pixabay.com/videos/id-278388/ |
+| pexels |  | Ahmed Terzioğlu | Pexels License | https://www.pexels.com/video/open-quran-page-under-soft-lighting-37471902/ |
+| pexels |  | KoolShooters | Pexels License | https://www.pexels.com/video/a-video-of-a-woman-taking-out-a-vinyl-record-6627951/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/close-up-view-of-a-person-reading-a-braille-book-6610329/ |
+| pexels |  | Pavel Danilyuk | Pexels License | https://www.pexels.com/video/woman-using-mobile-phone-while-in-bed-6443869/ |
+| pexels |  | Los Muertos Crew | Pexels License | https://www.pexels.com/video/tilt-video-of-a-woman-sitting-in-front-of-a-tent-8849214/ |
+| pexels |  | kaboompics | Pexels License | https://www.pexels.com/video/person-stretching-legs-under-blanket-6638304/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/woman-reading-while-in-front-of-a-laptop-7594872/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/man-opening-his-journal-7585115/ |
+| pexels |  | khanhhoangminh | Pexels License | https://www.pexels.com/video/a-man-reading-a-book-in-a-window-16820075/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/a-woman-with-sadness-on-her-face-8865340/ |
+| pexels |  | Matthias Groeneveld | Pexels License | https://www.pexels.com/video/a-run-down-abandoned-house-2691467/ |
+| pexels |  | Aurelijus U. | Pexels License | https://www.pexels.com/video/drone-aerial-view-of-foggy-morning-landscape-33956760/ |
+| pexels |  | Diva Plavalaguna | Pexels License | https://www.pexels.com/video/man-wearing-face-mask-using-a-laptop-6194138/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/man-and-woman-practicing-judo-6767188/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/congratulations-from-a-girl-5905914/ |
+| pexels |  | Ali  Alcántara | Pexels License | https://www.pexels.com/video/a-child-kicking-a-ball-16436842/ |
+| pexels |  | Владимир Брызгин | Pexels License | https://www.pexels.com/video/man-walking-on-steps-in-public-park-in-winter-10709554/ |
+| pexels |  | Ono  Kosuki | Pexels License | https://www.pexels.com/video/back-view-of-a-woman-walking-on-a-sidewalk-5975263/ |
+| pixabay | sausage  hot dog  frankfurter  frying  pan  skillet  cooking | 19168820 | Pixabay Content License | https://pixabay.com/videos/id-221962/ |
+| pexels |  | Pixabay | Pexels License | https://www.pexels.com/video/paper-boats-856215/ |
+| pexels |  | Angela Roma | Pexels License | https://www.pexels.com/video/person-preparing-dumpling-7361669/ |
+| pexels |  | Yogendra  Singh | Pexels License | https://www.pexels.com/video/a-person-making-origami-6364305/ |
+| pexels |  | celal keser | Pexels License | https://www.pexels.com/video/rustic-bread-baking-in-wood-fired-oven-41825930/ |
+| pixabay | candle  flame  cupcake  birthday  celebration  burning  ligh | Engin_Akyurt | Pixabay Content License | https://pixabay.com/videos/id-145503/ |
+| pexels |  | Mikhail Nilov | Pexels License | https://www.pexels.com/video/woman-looking-at-the-camera-8943934/ |
