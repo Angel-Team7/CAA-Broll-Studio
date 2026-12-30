@@ -40244,3 +40244,45 @@
 | pixabay | engine  piston  crankshaft  connecting rod  crank mechanism  | tommyvideo | Pixabay Content License | https://pixabay.com/videos/id-55687/ |
 | pixabay | 3D animation  engine  motorcycle  inline-six  six-cylinder   | 2427999 | Pixabay Content License | https://pixabay.com/videos/id-11327/ |
 | pixabay | live production  video switcher  video mixer  control room   | ninosouza | Pixabay Content License | https://pixabay.com/videos/id-189998/ |
+| pexels |  | Ron Lach | Pexels License | https://www.pexels.com/video/volunteers-searching-together-in-the-forest-10365994/ |
+| pexels |  | Shanto Debnath | Pexels License | https://www.pexels.com/video/rural-farmers-working-in-green-field-34874979/ |
+| pexels |  | Mahidul Islam Nakib | Pexels License | https://www.pexels.com/video/rural-artisan-crafting-traditional-clay-pots-41853308/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/man-people-office-relationship-4100349/ |
+| pexels |  | Tom Shutkin | Pexels License | https://www.pexels.com/video/two-men-and-woman-walking-on-a-footbridge-at-sunset-5044648/ |
+| pexels |  | JULLIAN PRODUCTION | Pexels License | https://www.pexels.com/video/motivational-home-gym-workout-session-30557628/ |
+| pexels |  | Brecht Corbeel | Pexels License | https://www.pexels.com/video/robotic-arm-playing-chess-on-a-board-41916205/ |
+| pexels |  | ArtHouse Studio | Pexels License | https://www.pexels.com/video/a-person-by-the-window-7292647/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/young-woman-looking-at-camera-with-kaleidoscope-effect-6491258/ |
+| pexels |  | Bonus Studio | Pexels License | https://www.pexels.com/video/shrimps-on-plates-5488002/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/woman-exercising-on-elliptical-machine-6388863/ |
+| pexels |  | Ron Lach | Pexels License | https://www.pexels.com/video/a-man-adjusting-settings-on-an-analog-camera-10273122/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/man-dancing-with-hands-6322752/ |
+| pixabay | consultation  therapy  therapist  silhouette  people  psycho | Mohamed_hassan | Pixabay Content License | https://pixabay.com/videos/id-310727/ |
+| pexels |  | Ramon Hughley | Pexels License | https://www.pexels.com/video/close-up-on-hands-on-book-11139093/ |
+| pexels |  | Yan Krukau | Pexels License | https://www.pexels.com/video/reading-in-braille-7694475/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/an-empty-office-7844843/ |
+| pexels |  | Werner Pfennig | Pexels License | https://www.pexels.com/video/a-tilt-down-shot-of-and-empty-conference-room-6951297/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/a-man-doing-push-ups-on-concrete-fence-8402096/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/a-woman-running-beside-the-beach-8381073/ |
+| pexels |  | William Purgert | Pexels License | https://www.pexels.com/video/young-man-hiking-through-lush-forest-33780467/ |
+| pixabay | letters  fonts  alphabet  matrix  school  learning  animatio | tommyvideo | Pixabay Content License | https://pixabay.com/videos/id-5157/ |
+| pexels |  | ArtHouse Studio | Pexels License | https://www.pexels.com/video/woman-meditating-6258094/ |
+| pexels |  | Vlada Karpovich | Pexels License | https://www.pexels.com/video/a-woman-meditating-while-holding-an-incense-stick-6830905/ |
+| pexels |  | Monstera Production | Pexels License | https://www.pexels.com/video/young-man-looking-at-camera-5329265/ |
+| pexels |  | Efrem  Efre | Pexels License | https://www.pexels.com/video/black-and-white-holiday-ornament-decoration-41904250/ |
+| pexels |  | Nishant Das | Pexels License | https://www.pexels.com/video/contemplative-mood-portrait-with-dramatic-lighting-35897923/ |
+| pexels |  | Lina Fresco | Pexels License | https://www.pexels.com/video/close-up-footage-of-a-talking-woman-3819352/ |
+| pexels |  | Kelly | Pexels License | https://www.pexels.com/video/drone-footage-of-a-highway-between-body-of-water-and-a-hill-4035951/ |
+| pexels |  | Pimon Kumsri | Pexels License | https://www.pexels.com/video/romantic-beach-sunset-couple-silhouette-38013945/ |
+| pexels |  | RDNE Stock project | Pexels License | https://www.pexels.com/video/conference-room-7648348/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/man-lighting-a-cigarette-using-a-candle-6037420/ |
+| pexels |  | Altaf Shah | Pexels License | https://www.pexels.com/video/serene-black-and-white-beach-scene-40913596/ |
+| pexels |  | Адам Аушев | Pexels License | https://www.pexels.com/video/close-up-of-precision-metal-sanding-process-40318232/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/close-up-video-of-a-woman-screaming-8724218/ |
+| pexels |  | Brecht Corbeel | Pexels License | https://www.pexels.com/video/animated-suitcase-conveyor-belt-in-station-41893920/ |
+| pexels |  | Liliana Drew | Pexels License | https://www.pexels.com/video/a-woman-taking-off-and-checking-her-eyeglasses-8484753/ |
+| pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/woman-doing-stretching-exercises-2786543/ |
+| pexels |  | Tima Miroshnichenko | Pexels License | https://www.pexels.com/video/a-woman-sitting-while-heavy-breathing-in-the-locker-room-6389057/ |
+| pixabay | woman  meditation  yoga  mindfulness  wellness  relaxation   | Amorn_mimi | Pixabay Content License | https://pixabay.com/videos/id-184538/ |
+| pexels |  | Altaf Shah | Pexels License | https://www.pexels.com/video/outdoor-fitness-class-on-trampolines-41957929/ |
+| pixabay | stream  flowing-water  creek  rapid  forest  woodland  river | u_9qxksd71x1 | Pixabay Content License | https://pixabay.com/videos/id-163624/ |
