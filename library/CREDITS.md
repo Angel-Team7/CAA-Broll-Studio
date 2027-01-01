@@ -40886,3 +40886,38 @@
 | pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/mother-finding-condom-in-daughter-s-room-6473121/ |
 | pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/reflection-of-woman-looking-in-mirror-10069286/ |
 | pexels |  | cottonbro studio | Pexels License | https://www.pexels.com/video/a-woman-looking-at-the-camera-9750811/ |
+| pexels |  | Miriam Alonso | Pexels License | https://www.pexels.com/video/close-up-video-of-hands-7589743/ |
+| pexels |  | Gustavo Fring | Pexels License | https://www.pexels.com/video/nurse-preparing-patient-for-blood-collection-6290529/ |
+| pexels |  | Ono  Kosuki | Pexels License | https://www.pexels.com/video/back-view-of-an-office-worker-walking-on-the-street-5636186/ |
+| pexels |  | Saeideh Babashahi | Pexels License | https://www.pexels.com/video/serene-lake-in-autumn-forest-landscape-33360092/ |
+| pexels |  | kaboompics | Pexels License | https://www.pexels.com/video/person-watering-plants-4238308/ |
+| pexels |  | Erkan Avanoğlu | Pexels License | https://www.pexels.com/video/a-sad-looking-sheep-inside-a-fence-3167509/ |
+| pexels |  | Yue Song | Pexels License | https://www.pexels.com/video/a-snow-covered-ground-6173648/ |
+| pexels |  | Kelly | Pexels License | https://www.pexels.com/video/sunlight-peeking-through-trees-6093286/ |
+| pexels |  | Nothing Ahead | Pexels License | https://www.pexels.com/video/dappled-sunlight-on-ground-with-shadow-play-36906442/ |
+| pexels |  | Anup Narayan | Pexels License | https://www.pexels.com/video/man-walking-on-street-11351876/ |
+| pexels |  | Stephen Leonardi | Pexels License | https://www.pexels.com/video/busy-airport-tarmac-with-airplanes-and-crew-40974259/ |
+| pexels |  | Kelly | Pexels License | https://www.pexels.com/video/footage-of-people-working-at-the-airport-3701067/ |
+| pexels |  | Joe Valdes | Pexels License | https://www.pexels.com/video/pov-shot-of-a-person-walking-down-a-street-3874684/ |
+| pexels |  | George Morina | Pexels License | https://www.pexels.com/video/cars-stopping-at-traffic-light-5962883/ |
+| pexels |  | md Jahangir alam | Pexels License | https://www.pexels.com/video/busy-urban-road-at-dusk-with-passing-traffic-35176399/ |
+| pexels |  | Artem Podrez | Pexels License | https://www.pexels.com/video/a-group-of-young-professionals-having-a-meeting-5725961/ |
+| pexels |  | Pat Whelen | Pexels License | https://www.pexels.com/video/high-angle-shot-of-a-man-looking-on-the-tall-trees-5738703/ |
+| pexels |  | Havvanur Akın | Pexels License | https://www.pexels.com/video/majestic-trees-against-clear-blue-sky-40525986/ |
+| pexels |  | Maurice Supple | Pexels License | https://www.pexels.com/video/majestic-winter-trees-captured-from-below-31226078/ |
+| pexels |  | Gustavo Fring | Pexels License | https://www.pexels.com/video/a-man-walking-and-pushing-a-trolley-with-a-potted-plant-in-a-nursery-6286295/ |
+| pexels |  | Anastasia  Shuraeva | Pexels License | https://www.pexels.com/video/paint-tubes-and-paint-brushes-4472929/ |
+| pexels |  | Melike | Pexels License | https://www.pexels.com/video/person-admiring-ocean-wave-painting-indoors-41755177/ |
+| pexels |  | Kindel Media | Pexels License | https://www.pexels.com/video/mother-and-daughter-walking-on-the-path-8550996/ |
+| pexels |  | Kampus Production | Pexels License | https://www.pexels.com/video/female-barista-posing-looking-at-camera-6683746/ |
+| pexels |  | Kindel Media | Pexels License | https://www.pexels.com/video/time-lapse-video-of-a-person-in-the-grocery-9010437/ |
+| pexels |  | Vintage Lenses | Pexels License | https://www.pexels.com/video/a-woman-with-a-backpack-walks-through-a-crowded-train-station-19319670/ |
+| pexels |  | ROMAN ODINTSOV | Pexels License | https://www.pexels.com/video/love-padlocks-on-a-bridge-7437648/ |
+| pexels |  | Andrew Kota | Pexels License | https://www.pexels.com/video/point-of-view-of-a-person-walking-beside-metal-railings-3923882/ |
+| pexels |  | LayG Traveller | Pexels License | https://www.pexels.com/video/serene-walk-through-nanjing-s-tree-lined-avenue-39311414/ |
+| pexels |  | Brecht Corbeel | Pexels License | https://www.pexels.com/video/automated-robotic-conveyor-in-operation-41915853/ |
+| pexels |  | Vitaliy  Izonin | Pexels License | https://www.pexels.com/video/close-up-of-car-engine-in-workshop-32329385/ |
+| pexels |  | LayG Traveller | Pexels License | https://www.pexels.com/video/serene-forest-pathway-with-benches-in-guangzhou-39074517/ |
+| pexels |  | Ron Lach | Pexels License | https://www.pexels.com/video/a-man-tossing-a-cellphone-at-a-woman-sitting-on-a-bed-8071167/ |
+| pixabay | football  soccer  sports  drone  aerial  field  green  grass | LumJakupi | Pixabay Content License | https://pixabay.com/videos/id-158633/ |
+| pexels |  | Laker | Pexels License | https://www.pexels.com/video/feet-on-the-beach-5793143/ |
